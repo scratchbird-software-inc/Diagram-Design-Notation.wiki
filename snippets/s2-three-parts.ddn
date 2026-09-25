@@ -1,0 +1,28 @@
+ddn "0.5";
+module "wiki.three.parts";
+
+// PART 1 — DATA: what exists and how it connects.
+data team {
+    object coach "Coach" { kind: person; }
+    object captain "Captain" { kind: person; }
+    relation leads "leads" @coach -> @captain { kind: assoc; }
+}
+
+// PART 2 — FORMAT: how the drawing should look and behave.
+format look {
+    notation core;
+    style classic;
+    layout roomy { algorithm: grid; gap: 90px; }
+    bundle standard {
+        notation: @core;
+        style: @classic;
+        layout: @roomy;
+    }
+}
+
+// PART 3 — VIEW: draw this data, with this format, as this kind of picture.
+view hockey "One coach, one team" {
+    data: [@team];
+    format: @look.standard;
+    projection { kind: graph; profile: "ddn@1"; }
+}

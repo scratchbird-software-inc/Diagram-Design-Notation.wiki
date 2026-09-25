@@ -1,0 +1,27 @@
+ddn "0.5";
+module "wiki.charts.practice";
+
+// Minutes of practice per day, one record per day.
+data practice {
+    object mon "Mon" { kind: record; x_record: { day: "Mon", minutes: 20, unit: "min" }; }
+    object tue "Tue" { kind: record; x_record: { day: "Tue", minutes: 35, unit: "min" }; }
+    object wed "Wed" { kind: record; x_record: { day: "Wed", minutes: 15, unit: "min" }; }
+    object thu "Thu" { kind: record; x_record: { day: "Thu", minutes: 40, unit: "min" }; }
+    object fri "Fri" { kind: record; x_record: { day: "Fri", minutes: 25, unit: "min" }; }
+}
+
+view practice_chart "Practice minutes by day" {
+    data: [@practice];
+    projection {
+        kind: chart;
+        profile: "chart.basic@1";
+        records: [@practice.mon, @practice.tue, @practice.wed, @practice.thu, @practice.fri];
+        mark: line;
+        x: "x_record.day";
+        y: "x_record.minutes";
+        unit: "min";
+        width: 900px;
+        height: 560px;
+    }
+    publication { size: content; fit: none; }
+}

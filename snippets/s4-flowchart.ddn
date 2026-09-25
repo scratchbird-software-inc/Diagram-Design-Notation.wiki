@@ -1,0 +1,24 @@
+ddn "0.5";
+module "wiki.flowchart.returns";
+
+// Returning an online order: one decision, two paths.
+data returns {
+    object start "Parcel arrives" { kind: "flow.start"; }
+    object inspect "Inspect the item" { kind: "flow.process"; }
+    object ok "Item resellable?" { kind: "flow.decision"; }
+    object restock "Restock the shelf" { kind: "flow.process"; }
+    object refund_only "Refund, no restock" { kind: "flow.process"; }
+    object done "Customer refunded" { kind: "flow.end"; }
+    relation s1 "scan in" @start -> @inspect { kind: "flow.next"; }
+    relation s2 "check" @inspect -> @ok { kind: "flow.next"; }
+    relation s3 "yes" @ok -> @restock { kind: "flow.next"; x_diagram: { branch: "yes" }; }
+    relation s4 "no" @ok -> @refund_only { kind: "flow.next"; x_diagram: { branch: "no" }; }
+    relation s5 "back in stock" @restock -> @done { kind: "flow.next"; }
+    relation s6 "write-off" @refund_only -> @done { kind: "flow.next"; }
+}
+
+view returns_flow "Online returns desk" {
+    data: [@returns];
+    projection { kind: graph; profile: "flow.basic@1"; }
+    publication { size: content; fit: none; overflow: error; }
+}

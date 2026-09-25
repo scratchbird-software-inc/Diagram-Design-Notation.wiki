@@ -1,0 +1,17 @@
+ddn "0.5";
+module "wiki.first";
+
+// The smallest useful DDN file: a three-step flowchart.
+data steps {
+    object start "Kettle on" { kind: "flow.start"; }
+    object steep "Steep the tea" { kind: "flow.process"; }
+    object enjoy "Enjoy" { kind: "flow.end"; }
+    relation r1 "boils" @start -> @steep { kind: "flow.next"; }
+    relation r2 "ready" @steep -> @enjoy { kind: "flow.next"; }
+}
+
+view making_tea "Making tea" {
+    data: [@steps];
+    projection { kind: graph; profile: "flow.basic@1"; }
+    publication { size: content; fit: none; overflow: error; }
+}

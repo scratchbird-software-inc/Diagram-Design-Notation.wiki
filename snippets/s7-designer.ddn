@@ -1,0 +1,14 @@
+ddn "0.5";
+module "embed.designer.demo";
+
+data flow {
+    object start "Start" { kind: "flow.start"; }
+    object done "Done" { kind: "flow.end"; }
+    relation r1 "go" @start -> @done { kind: "flow.next"; }
+}
+
+view sketch "Sketch" {
+    data: [@flow];
+    projection { kind: graph; profile: "flow.basic@1"; }
+    publication { size: content; fit: none; overflow: error; }
+}
