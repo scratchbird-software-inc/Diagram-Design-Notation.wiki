@@ -9,6 +9,13 @@
 - [Designing visually](Guide-Designing-visually)
 - [Sharing and exporting](Guide-Sharing-and-exporting)
 
+**Authoring skills**
+- [Compact syntax](Guide-Compact-syntax)
+- [Reuse](Guide-Reuse)
+- [Layout and appearance](Guide-Layout-and-appearance)
+- [Live data](Guide-Live-data)
+- [Identity and renaming](Guide-Identity-and-renaming)
+
 **Diagram types**
 - [ER diagrams](Diagrams-ERD) · [Chen & keys](Diagrams-ERD-Notation)
 - [Flowcharts](Diagrams-Flowcharts) · [Decisions & loops](Diagrams-Flowcharts-Decisions)
@@ -33,8 +40,18 @@
 - [Passing data in and out](Dev-Passing-data-in-and-out)
 - [Embedding the designer](Dev-Embedding-the-designer)
 
+**Reference**
+- [Syntax summary](Ref-Syntax-summary)
+- [Diagram types (all 98 profiles)](Ref-Diagram-types)
+- [Error messages](Ref-Error-messages)
+- [URL parameters & stage controls](Ref-Keyboard-and-URL-parameters)
+
 **Help**
+- [FAQ](FAQ)
+- [Troubleshooting](Troubleshooting)
 - [Glossary](Glossary)
+- [Release notes](Release-notes)
+- [Contributing to the wiki](Contributing-to-the-wiki)
 
 **Elsewhere**
 - [Website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/)

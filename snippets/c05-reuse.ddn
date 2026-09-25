@@ -1,0 +1,47 @@
+ddn "0.5";
+module "wiki.reuse.team";
+
+// Templates defined once, applied with use: — expansion is exactly the
+// handwritten inline form.
+fields stamped {
+    created_on { datatype: "date"; }
+    created_by { datatype: "text"; }
+}
+
+relation_props governed {
+    enforcement: database;
+    x_owner: "team-registry";
+}
+
+fragment audit_table {
+    table audit_log "Audit log" {
+        fields {
+            created_on { datatype: "date"; }
+            event { datatype: "text"; }
+        }
+    }
+}
+
+data registry {
+    use: @audit_table;
+    table player "Player" {
+        fields {
+            use: @stamped;
+            player_id { key: primary; }
+            name;
+        }
+    }
+    table team "Team" {
+        fields {
+            use: @stamped;
+            team_id { key: primary; }
+            name;
+        }
+    }
+    ref plays_for "plays for" @player [zeromany] -> @team [one] { use: @governed; }
+    ref logs "logs to" @team [one] -> @audit_log [zeromany] { use: @governed; }
+}
+
+view registry_erd "Team registry / ERD": @registry as "erd.crowfoot@1" {
+    publication { size: content; fit: none; overflow: error; }
+}

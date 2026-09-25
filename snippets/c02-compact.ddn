@@ -1,0 +1,16 @@
+ddn "0.5";
+module "wiki.compact.demo";
+
+data sales {
+    table customer "Customer" {
+        fields { customer_id { key: primary; } name; }
+    }
+    table purchase "Purchase" {
+        fields { purchase_id { key: primary; } customer_id; }
+    }
+    ref places "places" @customer [one] -> @purchase [zeromany] { enforcement: database; }
+}
+
+view erd "Sales ERD": @sales as "erd.crowfoot@1" {
+    publication { size: content; fit: none; overflow: error; }
+}

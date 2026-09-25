@@ -1,0 +1,14 @@
+ddn "0.5";
+module "wiki.identity.demo";
+
+data team {
+    object coach "Coach" { kind: person; uid: "role-head-coach"; }
+    object captain "Captain" { kind: person; uid: "role-captain"; }
+    relation leads "leads" @coach -> @captain { kind: assoc; }
+}
+
+view hockey "Renames are safe" {
+    data: [@team];
+    projection { kind: graph; profile: "ddn@1"; }
+    publication { size: content; fit: none; overflow: error; }
+}

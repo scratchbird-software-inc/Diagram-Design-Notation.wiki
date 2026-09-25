@@ -1,1 +1,52 @@
-Welcome to the Diagram-Design-Notation wiki!
+# ScratchWeaver / DDN — the wiki
+
+This wiki is for everyone — people who have never drawn a diagram in their life, and experts who draw them every day. A diagram only works if the person looking at it understands it. So these pages don't just show you how to make each diagram — they explain what it's for, when to use it, and what its symbols mean, so the diagrams you make actually say something.
+
+## The 30-second pitch
+
+**DDN (Diagram Design Notation)** is a way of writing diagrams as plain text. You describe *what* things exist and *how* they connect. DDN works out the drawing — the boxes, the lines, the colours, the layout. Change the text, and the picture changes with it. No dragging boxes around by hand unless you want to.
+
+**ScratchWeaver** is the free tool that reads DDN and draws it. It runs in your browser, right now, with nothing to install. Everything happens on your own machine — your diagram text never leaves the page.
+
+Why bother writing a diagram as text? Because text is easy to copy, easy to email, easy to fix, and easy to keep next to the work it describes. And because one text file can give you *many* pictures of the same thing — a flowchart for the team, an ER diagram for the database crew — that never drift out of sync.
+
+## Three things you can do here
+
+1. **View** diagrams. Open the tool, pick an example, zoom around.
+2. **Author** diagrams. Write a few lines of DDN — or click things together in design mode — and watch the picture appear.
+3. **Embed** diagrams. Drop a live DDN diagram into your own web page or app.
+
+## See one right now
+
+Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
+
+![A crow's-foot ER diagram of customers, purchases, invoices and invoice lines](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/erd-crowfoot-1.svg)
+
+[Open this exact diagram in the live tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?src=../examples/basics/37-crows-foot-erd.ddn&mode=explore) — pan it, zoom it, open the source drawer and change a word. That's the whole idea.
+
+## Choose your path
+
+| I want to… | Start here |
+| --- | --- |
+| Make my first diagram in five minutes | [Your first diagram](Guide-Your-first-diagram) |
+| Understand how DDN thinks (data / format / view) | [The three parts](Guide-The-three-parts) |
+| Learn every button and drawer in the tool | [Using the tool](Guide-Using-the-tool) |
+| Draw by clicking, not typing | [Designing visually](Guide-Designing-visually) |
+| Put a diagram in my docs, slides, or wiki | [Sharing and exporting](Guide-Sharing-and-exporting) |
+| Learn what an ER diagram is really for | [ER diagrams](Diagrams-ERD) |
+| Learn when a flowchart is the right choice | [Flowcharts](Diagrams-Flowcharts) |
+| Turn numbers into bar, line, or pie charts | [Charts](Diagrams-Charts) |
+| Find the right diagram type for my job | [All 98 profiles](Ref-Diagram-types) |
+| Write less DDN for the same diagram | [Compact syntax](Guide-Compact-syntax) · [Reuse](Guide-Reuse) |
+| Make it look exactly right | [Layout and appearance](Guide-Layout-and-appearance) |
+| Keep a dashboard fresh | [Live data](Guide-Live-data) |
+| Put a live diagram in my own web page | [Dev quickstart](Dev-Quickstart) |
+| Look up syntax / an error code / a URL parameter | [Syntax summary](Ref-Syntax-summary) · [Error messages](Ref-Error-messages) · [URL parameters](Ref-Keyboard-and-URL-parameters) |
+| Get unstuck | [FAQ](FAQ) · [Troubleshooting](Troubleshooting) |
+| Look up a word I don't know | [Glossary](Glossary) |
+
+---
+
+*Status: the wiki now covers getting started, all twenty diagram-type pages, the authoring-skills guides, the developers section, reference and help. Something wrong or confusing? [Open an issue](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/issues).*
+
+Applies to DDN 0.7.x.

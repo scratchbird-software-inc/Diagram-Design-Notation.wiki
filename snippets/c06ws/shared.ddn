@@ -1,0 +1,13 @@
+ddn "0.5";
+module "wiki.multi.shared";
+
+format styles {
+    notation core;
+    style classic;
+    layout roomy { algorithm: grid; gap: 90px; }
+    bundle standard {
+        notation: @core;
+        style: @classic;
+        layout: @roomy;
+    }
+}

@@ -1,0 +1,15 @@
+ddn "0.5";
+import "shared.ddn" as shared;
+module "wiki.multi.main";
+
+data team {
+    object coach "Coach" { kind: person; }
+    object captain "Captain" { kind: person; }
+    relation leads "leads" @coach -> @captain { kind: assoc; }
+}
+
+view hockey "One coach, one team" {
+    data: [@team];
+    format: @shared.styles.standard;
+    projection { kind: graph; profile: "ddn@1"; }
+}

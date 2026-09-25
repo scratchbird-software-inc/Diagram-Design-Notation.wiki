@@ -1,0 +1,38 @@
+ddn "0.5";
+module "wiki.layout.demo";
+
+data flow {
+    object intake "Intake" { kind: activity; }
+    object review "Review" { kind: activity; }
+    object approve "Approve" { kind: activity; }
+    object archive "Archive" { kind: table; fields { field doc_id { key: primary; } } }
+    relation r1 "submit" @intake -> @review { kind: flow; }
+    relation r2 "pass on" @review -> @approve { kind: flow; }
+    relation r3 "file" @approve -> @archive { kind: flow; }
+}
+
+view auto "Automatic layout" {
+    data: [@flow];
+    spacing: loose;
+    projection { kind: graph; profile: "ddn@1"; }
+    publication { size: content; fit: none; overflow: error; }
+}
+
+view guided "Guided layout" {
+    data: [@flow];
+    layout { algorithm: layered; direction: right; gap: 70px; }
+    projection { kind: graph; profile: "ddn@1"; }
+    place @flow.intake { at: [0px, 0px]; }
+    route @flow.r3 { source_side: south; }
+    publication { size: content; fit: none; overflow: error; }
+}
+
+view styled "Hand-drawn dark" {
+    data: [@flow];
+    style { look: handDrawn; theme: night; font: handwriting; roughness: 1.6; hachure: true; }
+    legend: on;
+    title: on;
+    footer: off;
+    projection { kind: graph; profile: "ddn@1"; }
+    publication { size: content; fit: none; overflow: error; }
+}
