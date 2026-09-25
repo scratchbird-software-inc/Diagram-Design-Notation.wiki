@@ -1,0 +1,21 @@
+ddn "0.5";
+module "wiki.maps.fans";
+
+// One invented number per country, painted onto a world outline.
+data fans {
+    object c124 "Canada" { kind: record; x_record: { id: "124", value: 95, unit: "index" }; }
+    object c840 "United States" { kind: record; x_record: { id: "840", value: 70, unit: "index" }; }
+    object c752 "Sweden" { kind: record; x_record: { id: "752", value: 88, unit: "index" }; }
+    object c246 "Finland" { kind: record; x_record: { id: "246", value: 90, unit: "index" }; }
+    object c643 "Russia" { kind: record; x_record: { id: "643", value: 75, unit: "index" }; }
+    object c156 "China" { kind: record; x_record: { id: "156", value: 40, unit: "index" }; }
+    object c392 "Japan" { kind: record; x_record: { id: "392", value: 55, unit: "index" }; }
+    object c036 "Australia" { kind: record; x_record: { id: "036", value: 62, unit: "index" }; }
+    object c076 "Brazil" { kind: record; x_record: { id: "076", value: 48, unit: "index" }; }
+}
+
+view fan_map "Hockey fandom (invented) / choropleth" {
+    data: [@fans];
+    projection { kind: geo; profile: "geo.choropleth@1"; records: [@fans.c124, @fans.c840, @fans.c752, @fans.c246, @fans.c643, @fans.c156, @fans.c392, @fans.c036, @fans.c076]; mark: choropleth; geography: "assets/geo/world-110m.json"; method: equalEarth; x: "x_record.id"; value: "x_record.value"; unit: "index"; width: 1000px; height: 620px; }
+    publication { size: content; fit: none; overflow: error; minimum_text: 8pt; }
+}

@@ -1,0 +1,28 @@
+ddn "0.5";
+module "wiki.c4.shop";
+
+// A tiny online shop at two C4 zoom levels.
+data shop {
+    object customer "Customer" { kind: "c4.person"; }
+    object site "Online shop" { kind: "c4.system"; }
+    object mailer "Notification service" { kind: "c4.system"; }
+    object web "Web application" { kind: "c4.container"; }
+    object db "Orders database" { kind: "c4.store"; }
+    relation browses "Browses and buys" @customer -> @site { kind: "c4.rel"; }
+    relation notifies "Sends notifications" @site -> @mailer { kind: "c4.rel"; }
+    relation visits "Uses" @customer -> @web { kind: "c4.rel"; }
+    relation orders "Reads/writes orders" @web -> @db { kind: "c4.rel"; }
+}
+
+view context "Shop / system context" {
+    data: [@shop];
+    select: [@shop.customer, @shop.site, @shop.mailer];
+    projection { kind: graph; profile: "c4.context@1"; }
+    publication { size: content; fit: none; overflow: error; }
+}
+
+view container "Shop / containers" {
+    data: [@shop];
+    projection { kind: graph; profile: "c4.container@1"; }
+    publication { size: content; fit: none; overflow: error; }
+}

@@ -1,0 +1,29 @@
+ddn "0.5";
+module "wiki.matrix.rink";
+
+// Who does what when the rink hosts a tournament: a RACI matrix.
+data tasks {
+    object book "Book the ice" { kind: "analysis.task"; }
+    object refs "Hire referees" { kind: "analysis.task"; }
+    object score "Run the score table" { kind: "analysis.task"; }
+}
+data people {
+    object coordinator "Coordinator" { kind: "analysis.role"; }
+    object treasurer "Treasurer" { kind: "analysis.role"; }
+    object volunteer_lead "Volunteer lead" { kind: "analysis.role"; }
+}
+data duty {
+    relation a1 "books" @tasks.book -> @people.coordinator { kind: "analysis.assignment"; x_assignment: { code: "A" }; }
+    relation r1 "pays" @tasks.book -> @people.treasurer { kind: "analysis.assignment"; x_assignment: { code: "R" }; }
+    relation a2 "hires" @tasks.refs -> @people.coordinator { kind: "analysis.assignment"; x_assignment: { code: "A" }; }
+    relation r2 "phones" @tasks.refs -> @people.volunteer_lead { kind: "analysis.assignment"; x_assignment: { code: "R" }; }
+    relation a3 "owns" @tasks.score -> @people.coordinator { kind: "analysis.assignment"; x_assignment: { code: "A" }; }
+    relation r3 "staffs" @tasks.score -> @people.volunteer_lead { kind: "analysis.assignment"; x_assignment: { code: "R" }; }
+    relation c3 "advises" @tasks.score -> @people.treasurer { kind: "analysis.assignment"; x_assignment: { code: "C" }; }
+}
+
+view tournament_raci "Tournament / RACI" {
+    data: [@tasks, @people, @duty];
+    projection { kind: matrix; profile: "matrix.raci@1"; rows: [@tasks.book, @tasks.refs, @tasks.score]; columns: [@people.coordinator, @people.treasurer, @people.volunteer_lead]; relation: "analysis.assignment"; value: "x_assignment.code"; }
+    publication { size: content; fit: none; overflow: error; }
+}

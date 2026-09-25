@@ -1,0 +1,32 @@
+ddn "0.5";
+module "wiki.flow.loops";
+
+// Ordering coffee online: a decision, a retry loop, and motion on the flow.
+data order {
+    object start "Open the app" { kind: "flow.start"; }
+    object pick "Pick your drink" { kind: "flow.process"; }
+    object pay "Try payment" { kind: "flow.process"; }
+    object paid "Payment OK?" { kind: "flow.decision"; }
+    object fix "Fix card details" { kind: "flow.process"; }
+    object make "Barista makes it" { kind: "flow.process"; }
+    object done "Pick up your drink" { kind: "flow.end"; }
+    relation s1 "choose" @start -> @pick { kind: "flow.next"; }
+    relation s2 "checkout" @pick -> @pay { kind: "flow.next"; }
+    relation s2b "charge the card" @pay -> @paid { kind: "flow.next"; }
+    relation s3 "yes" @paid -> @make { kind: "flow.next"; x_diagram: { branch: "approved" }; }
+    relation s4 "no" @paid -> @fix { kind: "flow.next"; x_diagram: { branch: "declined" }; }
+    relation s5 "retry" @fix -> @pay { kind: "flow.next"; }
+    relation s6 "order up" @make -> @done { kind: "flow.next"; }
+}
+
+view coffee "Coffee order / decisions and loops" {
+    data: [@order];
+    projection { kind: graph; profile: "flow.basic@1"; }
+    publication { size: content; fit: none; overflow: error; }
+}
+
+view coffee_motion "Coffee order / with motion" {
+    data: [@order];
+    projection { kind: graph; profile: "flow.basic@1"; }
+    publication { size: content; fit: none; overflow: error; }
+}

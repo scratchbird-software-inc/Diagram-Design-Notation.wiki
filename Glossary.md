@@ -76,6 +76,106 @@ Plain-language meanings for the words DDN uses. If a wiki page uses one of these
 
 **Workspace** — the set of `.ddn` files currently loaded in the tool. A workspace can be one file or a whole folder's worth, saved together as a `.zip` or `.json`.
 
+**Arc diagram** — a network drawn with all nodes on one line and links as arcs above it. Long-distance connections and hubs stand out.
+
+**Attribute** — a fact about an entity in Chen notation (an oval): a name, an email. The field-level detail of a thing.
+
+**Box plot** — a statistical chart that draws the middle 50% of values as a box, the median as a line, whiskers to the typical extremes, and outliers as dots. Built for comparing spreads between groups.
+
+**C4** — a lightweight architecture-diagram method with zoom levels: context (the system among people and neighbours) → container (its runnable parts) → component → code.
+
+**Choropleth** — a map where regions are shaded by value: darker means more. Joins your records to a geography file by region id.
+
+**Circle packing** — a packed-tree layout: parent circles contain child circles, sized by value. Pretty; better for structure than precise comparison.
+
+**Composite state** — a state that contains its own little state machine (a frame of substates). Parallel regions inside it (dashed frames) run at the same time.
+
+**CRUD** — Create, Read, Update, Delete: a matrix showing which steps perform which operations on which data.
+
+**Density curve** — a smoothed estimate of a distribution's shape. Shows the shape; remember the smoothing is an estimate, not data.
+
+**Dependency (on a timeline)** — a "this before that" link between tasks. Dependencies are what turn one delay into a visible chain.
+
+**Depth (iso)** — the extrusion thickness of an isometric mark or node. Fixed in pixels, or bound to a data field so heights follow your numbers.
+
+**DFD (data flow diagram)** — a map of how data moves: external entities, processes, stores, and named data flows. No decisions, no sequence — just data in motion and at rest.
+
+**Distribution** — the shape of a pile of measurements: where they cluster, how far they spread. The subject of all statistical charts.
+
+**Edge bundling** — braiding similar network links into shared "cables" so a dense web reads as highways. Trades strand detail for structure.
+
+**Entity** — a kind of thing a model remembers (Customer, Order). A box in crow's foot, a rectangle in Chen.
+
+**Fishbone (Ishikawa)** — a cause-and-effect diagram: the problem at the head, category bones off the spine, possible causes off the bones. A brainstorm organizer, not a proof.
+
+**Force-directed layout** — a network layout where nodes repel and links pull, so clusters settle out by themselves. Distance means "less connected", not a measurement.
+
+**Foreign key** — a field holding another entity's primary key, used to point at it.
+
+**Frame** — a labelled region drawn around members in a view ("ON-PREMISES", "FULFILLMENT"). Grouping is presentation; the data doesn't change.
+
+**Gantt chart** — see *timeline chart*.
+
+**Heatmap** — a grid where colour intensity carries the value. Great for finding patterns (which hour × endpoint is hot), weaker for reading exact numbers.
+
+**Histogram** — a statistical chart that bins measurements into ranges and shows counts as bars. The first look at any distribution.
+
+**Hit policy** — a decision table's rule for rules: how many rows may answer one case. `unique` means exactly one — no overlaps.
+
+**Isometric (iso)** — the 3D-look rendering where marks and nodes extrude into prisms. Optional module (`ddn-iso`); missing it draws a coded placeholder, never a silent gap.
+
+**Lifeline** — the vertical line under a participant in a sequence diagram. Messages land on it in time order, top to bottom.
+
+**Median / quartile** — the middle value of a sorted pile (median); the values a quarter and three-quarters of the way through (quartiles). The numbers a box plot draws.
+
+**Mind map** — a loose tree for brainstorms: a central idea, themes branching out. Structure without the formality.
+
+**Motion / marker** — animation on a relation: a marker travelling the line (`motion: flow`) or the line pulsing (`motion: pulse`). SMIL-based; pausable and steppable in the tool.
+
+**Outlier** — a measurement far from the rest. Drawn as its own dot on a box plot — a story worth checking, not a mistake to delete.
+
+**Panel** — one titled slot in a dashboard grid, holding a complete view of its own. Dashboards compose panels; panels don't draw content themselves.
+
+**PERT / CPM** — schedule-analysis diagrams that compute the critical path and float, rather than just drawing bars on a calendar.
+
+**Primary key** — the field (or smallest set of fields) that identifies one row forever.
+
+**Q-Q plot** — a chart plotting your data's quantiles against a perfect normal distribution's. Points on the diagonal ≈ normal; an S-curve means heavier tails.
+
+**RACI** — Responsible (does it), Accountable (owns it — exactly one per row), Consulted (asked), Informed (told). A responsibility matrix; the one-A rule is enforced.
+
+**Radial tree** — a hierarchy fanned out in a circle: parents nearer the centre, leaves around the rim. Good for wide trees.
+
+**Record** — an object carrying a bundle of named values (`x_record`) — one row of data for charts, maps and networks.
+
+**Refresh (replaceData)** — the live-data move: a host swaps a data block's records (matched by key) and re-renders. Same values → byte-identical picture; new values → only the marks move.
+
+**Return (sequence)** — a dashed message arrow back to the caller (`x_return: true`), making request/response pairs explicit.
+
+**State / transition** — a situation a thing can rest in (state) and the event that moves it to another (transition). The two pieces of every state machine.
+
+**Sunburst** — a packed tree drawn as rings: centre is the root, each ring outward a deeper level, slice angle is share of the parent.
+
+**Symbol map** — a map that leaves regions alone and marks *points* (events, sites) with sized or coloured symbols.
+
+**Tidy tree** — the classic top-down hierarchy layout: parents above children, levels as ranks. The org-chart shape.
+
+**Timeline chart (gantt)** — tasks as bars on a calendar: positioned by start date, lengthened by duration, linked by dependencies.
+
+**Timing diagram** — one band per participant showing which state it's in at each moment on a shared (abstract) clock.
+
+**Trace** — a scripted event sequence simulated through a state machine, checking where it lands. A diagram that doubles as a test.
+
+**Transition** — see *state / transition*.
+
+**Treemap** — a packed tree drawn as nested rectangles, area proportional to value. The workhorse for budgets and disks.
+
+**Violin plot** — a box plot plus a mirrored density outline, showing where in the range the values actually pile up (including double peaks).
+
+**Weak entity** — a thing with no key of its own, identified through its owner (an Order line needs its Order). Double rectangle in Chen notation.
+
+**Zoom level (C4)** — which layer of a system a view shows: context, container, or component. Each C4 profile enforces its own participant set.
+
 ---
 
 Applies to DDN 0.7.x.

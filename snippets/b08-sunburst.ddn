@@ -1,0 +1,18 @@
+ddn "0.5";
+module "wiki.packed.budget";
+
+// A club budget as dotted paths: area.team.item.
+data budget {
+    object b1 "Ice.Winter.Ice rental" { kind: record; x_record: { path: "Ice.Winter.Ice rental", cost: 420, unit: "kCAD" }; }
+    object b2 "Ice.Winter.Zamboni" { kind: record; x_record: { path: "Ice.Winter.Zamboni", cost: 90, unit: "kCAD" }; }
+    object b3 "Ice.Summer.Ice rental" { kind: record; x_record: { path: "Ice.Summer.Ice rental", cost: 180, unit: "kCAD" }; }
+    object b4 "People.Coaches" { kind: record; x_record: { path: "People.Coaches", cost: 260, unit: "kCAD" }; }
+    object b5 "People.Staff" { kind: record; x_record: { path: "People.Staff", cost: 140, unit: "kCAD" }; }
+    object b6 "Gear" { kind: record; x_record: { path: "Gear", cost: 60, unit: "kCAD" }; }
+}
+
+view budget_sunburst "Club budget / sunburst" {
+    data: [@budget];
+    projection { kind: chart; profile: "chart.sunburst@1"; records: [@budget.b1, @budget.b2, @budget.b3, @budget.b4, @budget.b5, @budget.b6]; mark: sunburst; x: "x_record.path"; y: "x_record.cost"; unit: "kCAD"; width: 900px; height: 620px; }
+    publication { size: content; fit: none; }
+}

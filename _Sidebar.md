@@ -10,9 +10,22 @@
 - [Sharing and exporting](Guide-Sharing-and-exporting)
 
 **Diagram types**
-- [ER diagrams](Diagrams-ERD)
-- [Flowcharts](Diagrams-Flowcharts)
-- [Charts](Diagrams-Charts)
+- [ER diagrams](Diagrams-ERD) · [Chen & keys](Diagrams-ERD-Notation)
+- [Flowcharts](Diagrams-Flowcharts) · [Decisions & loops](Diagrams-Flowcharts-Decisions)
+- [Data flow (DFD)](Diagrams-Data-flow)
+- [Architecture (C4)](Diagrams-Architecture) · [Deployment & iso](Diagrams-Architecture-Advanced)
+- [Sequence & timing](Diagrams-Sequence)
+- [Trees](Diagrams-Trees) · [Packed trees](Diagrams-Trees-Packed)
+- [Charts](Diagrams-Charts) · [Statistical charts](Diagrams-Charts-Statistical)
+- [Dashboards](Diagrams-Dashboards)
+- [Maps](Diagrams-Maps)
+- [Isometric](Diagrams-Isometric)
+- [Matrices (RACI/CRUD)](Diagrams-Matrices)
+- [Decision tables](Diagrams-Decision-tables)
+- [Timelines & gantt](Diagrams-Timelines)
+- [Fishbone](Diagrams-Fishbone)
+- [State machines](Diagrams-States)
+- [Networks](Diagrams-Networks)
 
 **Developers**
 - [Quickstart](Dev-Quickstart)

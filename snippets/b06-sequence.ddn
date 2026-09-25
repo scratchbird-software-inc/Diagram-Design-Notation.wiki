@@ -1,0 +1,21 @@
+ddn "0.5";
+module "wiki.sequence.library";
+
+// Reserving a book online: three participants, one return, one self-message.
+data flow {
+    object member_app "Member app" { kind: application; }
+    object catalogue "Catalogue service" { kind: service; }
+    object notices "Notification service" { kind: service; }
+    relation search "Search catalogue" @member_app -> @catalogue { kind: "uml.message"; }
+    relation results "Matching books" @catalogue -> @member_app { kind: "uml.message"; x_return: true; }
+    relation reserve "Reserve book" @member_app -> @catalogue { kind: "uml.message"; }
+    relation hold "Place hold" @catalogue -> @catalogue { kind: "uml.message"; }
+    relation notify "Email member" @catalogue -> @notices { kind: "uml.message"; }
+    relation confirm "Reservation confirmed" @catalogue -> @member_app { kind: "uml.message"; x_return: true; }
+}
+
+view reserving "Reserving a book / sequence" {
+    data: [@flow];
+    projection { kind: sequence; profile: "uml.sequence@1"; }
+    publication { size: content; fit: none; overflow: error; minimum_text: 8pt; }
+}
