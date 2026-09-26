@@ -1,0 +1,1105 @@
+# Reference — Activity & process kinds
+
+These kinds describe *doing*: activities, pipelines, jobs, runs, schedules — and the classic flowchart shapes (start, process, decision) that profiles like `flow.basic@1` dress up. Use them whenever the diagram tells a story in time: steps, hand-offs, branches, retries.
+
+This page lists every **Activity** element kind in DDN — 33 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+
+Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Diagrams-Flowcharts-Decisions) · [Data flow](Diagrams-Data-flow) · [Architecture](Diagrams-Architecture). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
+
+**On this page:**
+
+- [Activity / transformation (`activity`)](#activity-/-transformation-activity)
+- [Pipeline / workflow (`pipeline`)](#pipeline-/-workflow-pipeline)
+- [Job definition (`job`)](#job-definition-job)
+- [Run / execution instance (`run`)](#run-/-execution-instance-run)
+- [Schedule / timer (`schedule`)](#schedule-/-timer-schedule)
+- [Application / data service (`application`)](#application-/-data-service-application)
+- [Query / read operation (`query_operation`)](#query-/-read-operation-query_operation)
+- [Write / mutation operation (`write_operation`)](#write-/-mutation-operation-write_operation)
+- [Checkpoint / progress marker (`checkpoint`)](#checkpoint-/-progress-marker-checkpoint)
+- [Validation / test execution (`test`)](#validation-/-test-execution-test)
+- [Manual data-handling activity (`manual_activity`)](#manual-data-handling-activity-manual_activity)
+- [Decision / routing activity (`gateway`)](#decision-/-routing-activity-gateway)
+- [Start (`flow.start`)](#start-flowstart)
+- [End (`flow.end`)](#end-flowend)
+- [Process (`flow.process`)](#process-flowprocess)
+- [Decision (`flow.decision`)](#decision-flowdecision)
+- [Input / output (`flow.io`)](#input-/-output-flowio)
+- [Document (`flow.document`)](#document-flowdocument)
+- [Predefined process (`flow.subprocess`)](#predefined-process-flowsubprocess)
+- [Activity / task (`analysis.task`)](#activity-/-task-analysistask)
+- [Connector (`flow.connector`)](#connector-flowconnector)
+- [Offpage (`flow.offpage`)](#offpage-flowoffpage)
+- [Annotation (`flow.annotation`)](#annotation-flowannotation)
+- [Storage (`flow.storage`)](#storage-flowstorage)
+- [Fork / join (`flow.forkjoin`)](#fork-/-join-flowforkjoin)
+- [System (`c4.system`)](#system-c4system)
+- [Container (app/service) (`c4.container`)](#container-app/service-c4container)
+- [Function (`epk.function`)](#function-epkfunction)
+- [Gateway (`flow.gateway`)](#gateway-flowgateway)
+- [Case stage (`cmmn.stage`)](#case-stage-cmmnstage)
+- [Case milestone (`cmmn.milestone`)](#case-milestone-cmmnmilestone)
+- [Case sentry (`cmmn.sentry`)](#case-sentry-cmmnsentry)
+- [Logic gate (`tree.gate`)](#logic-gate-treegate)
+
+---
+
+### Activity / transformation (`activity`)
+
+![The Activity / transformation symbol](assets/kinds/activity.svg)
+
+**What it looks like.** Drawn as a activity shape in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** An action definition with explicit inputs and outputs.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Activity / transformation (activity) on its own, drawn by the default graph view.
+data demo {
+    object example "Activity / transformation" { kind: activity; }
+}
+
+view picture "Activity / transformation" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Pipeline / workflow (`pipeline`)
+
+![The Pipeline / workflow symbol](assets/kinds/pipeline.svg)
+
+**What it looks like.** Drawn as a activity shape in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** A composed flow definition whose overview can expand into activities.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Pipeline / workflow (pipeline) on its own, drawn by the default graph view.
+data demo {
+    object example "Pipeline / workflow" { kind: pipeline; }
+}
+
+view picture "Pipeline / workflow" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Job definition (`job`)
+
+![The Job definition symbol](assets/kinds/job.svg)
+
+**What it looks like.** Drawn as a activity shape in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** A configured executable task independent of an individual run.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Job definition (job) on its own, drawn by the default graph view.
+data demo {
+    object example "Job definition" { kind: job; }
+}
+
+view picture "Job definition" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Run / execution instance (`run`)
+
+![The Run / execution instance symbol](assets/kinds/run.svg)
+
+**What it looks like.** Drawn as a activity shape in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** An observed or planned execution of a job or activity.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Run / execution instance (run) on its own, drawn by the default graph view.
+data demo {
+    object example "Run / execution instance" { kind: run; }
+}
+
+view picture "Run / execution instance" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Schedule / timer (`schedule`)
+
+![The Schedule / timer symbol](assets/kinds/schedule.svg)
+
+**What it looks like.** Drawn as a activity shape in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** A time-based trigger definition and its time-zone semantics.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Schedule / timer (schedule) on its own, drawn by the default graph view.
+data demo {
+    object example "Schedule / timer" { kind: schedule; }
+}
+
+view picture "Schedule / timer" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Application / data service (`application`)
+
+![The Application / data service symbol](assets/kinds/application.svg)
+
+**What it looks like.** Drawn as a titled card in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** A software component that produces, consumes or manages data.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Application / data service (application) on its own, drawn by the default graph view.
+data demo {
+    object example "Application / data service" { kind: application; }
+}
+
+view picture "Application / data service" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Query / read operation (`query_operation`)
+
+![The Query / read operation symbol](assets/kinds/query_operation.svg)
+
+**What it looks like.** Drawn as a activity shape in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** An operation that consumes a query interface and produces a result.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Query / read operation (query_operation) on its own, drawn by the default graph view.
+data demo {
+    object example "Query / read operation" { kind: query_operation; }
+}
+
+view picture "Query / read operation" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Write / mutation operation (`write_operation`)
+
+![The Write / mutation operation symbol](assets/kinds/write_operation.svg)
+
+**What it looks like.** Drawn as a activity shape in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** An operation that changes data with declared atomicity and authority.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Write / mutation operation (write_operation) on its own, drawn by the default graph view.
+data demo {
+    object example "Write / mutation operation" { kind: write_operation; }
+}
+
+view picture "Write / mutation operation" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Checkpoint / progress marker (`checkpoint`)
+
+![The Checkpoint / progress marker symbol](assets/kinds/checkpoint.svg)
+
+**What it looks like.** Drawn as a titled card in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** A recorded processing position; not automatically a data snapshot.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Checkpoint / progress marker (checkpoint) on its own, drawn by the default graph view.
+data demo {
+    object example "Checkpoint / progress marker" { kind: checkpoint; }
+}
+
+view picture "Checkpoint / progress marker" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Validation / test execution (`test`)
+
+![The Validation / test execution symbol](assets/kinds/test.svg)
+
+**What it looks like.** Drawn as a activity shape in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** An activity that checks specified assertions against defined inputs.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Validation / test execution (test) on its own, drawn by the default graph view.
+data demo {
+    object example "Validation / test execution" { kind: test; }
+}
+
+view picture "Validation / test execution" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Manual data-handling activity (`manual_activity`)
+
+![The Manual data-handling activity symbol](assets/kinds/manual_activity.svg)
+
+**What it looks like.** Drawn as a activity shape in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** An explicit human-operated collection, approval or correction step.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Manual data-handling activity (manual_activity) on its own, drawn by the default graph view.
+data demo {
+    object example "Manual data-handling activity" { kind: manual_activity; }
+}
+
+view picture "Manual data-handling activity" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Decision / routing activity (`gateway`)
+
+![The Decision / routing activity symbol](assets/kinds/gateway.svg)
+
+**What it looks like.** Drawn as a activity shape in the Activity family colour. Hand-drawn and neo styles redraw the same kind — style changes the look, never the meaning.
+
+**What it represents.** An explicit conditional route or switch, with labeled branch conditions.
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Decision / routing activity (gateway) on its own, drawn by the default graph view.
+data demo {
+    object example "Decision / routing activity" { kind: gateway; }
+}
+
+view picture "Decision / routing activity" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Start (`flow.start`)
+
+![The Start symbol](assets/kinds/flow-start.svg)
+
+**What it looks like.** Drawn as a stadium-shaped pill. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Start — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Start (flow.start) on its own, drawn by the default graph view.
+data demo {
+    object example "Start" { kind: "flow.start"; }
+}
+
+view picture "Start" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### End (`flow.end`)
+
+![The End symbol](assets/kinds/flow-end.svg)
+
+**What it looks like.** Drawn as a stadium-shaped pill. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** End — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One End (flow.end) on its own, drawn by the default graph view.
+data demo {
+    object example "End" { kind: "flow.end"; }
+}
+
+view picture "End" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Process (`flow.process`)
+
+![The Process symbol](assets/kinds/flow-process.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Process — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Process (flow.process) on its own, drawn by the default graph view.
+data demo {
+    object example "Process" { kind: "flow.process"; }
+}
+
+view picture "Process" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Decision (`flow.decision`)
+
+![The Decision symbol](assets/kinds/flow-decision.svg)
+
+**What it looks like.** Drawn as a diamond. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Decision — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Decision (flow.decision) on its own, drawn by the default graph view.
+data demo {
+    object example "Decision" { kind: "flow.decision"; }
+}
+
+view picture "Decision" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Input / output (`flow.io`)
+
+![The Input / output symbol](assets/kinds/flow-io.svg)
+
+**What it looks like.** Drawn as a slanted parallelogram. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Input / output — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Input / output (flow.io) on its own, drawn by the default graph view.
+data demo {
+    object example "Input / output" { kind: "flow.io"; }
+}
+
+view picture "Input / output" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Document (`flow.document`)
+
+![The Document symbol](assets/kinds/flow-document.svg)
+
+**What it looks like.** Drawn as a rectangle with a wavy bottom edge (a sheet of paper). The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Document — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Document (flow.document) on its own, drawn by the default graph view.
+data demo {
+    object example "Document" { kind: "flow.document"; }
+}
+
+view picture "Document" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Predefined process (`flow.subprocess`)
+
+![The Predefined process symbol](assets/kinds/flow-subprocess.svg)
+
+**What it looks like.** Drawn as a rectangle with double side bars. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Predefined process — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Predefined process (flow.subprocess) on its own, drawn by the default graph view.
+data demo {
+    object example "Predefined process" { kind: "flow.subprocess"; }
+}
+
+view picture "Predefined process" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Activity / task (`analysis.task`)
+
+![The Activity / task symbol](assets/kinds/analysis-task.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Activity / task — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Activity / task (analysis.task) on its own, drawn by the default graph view.
+data demo {
+    object example "Activity / task" { kind: "analysis.task"; }
+}
+
+view picture "Activity / task" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Connector (`flow.connector`)
+
+![The Connector symbol](assets/kinds/flow-connector.svg)
+
+**What it looks like.** Drawn as a small circle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Connector — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Connector (flow.connector) on its own, drawn by the default graph view.
+data demo {
+    object example "Connector" { kind: "flow.connector"; }
+}
+
+view picture "Connector" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Offpage (`flow.offpage`)
+
+![The Offpage symbol](assets/kinds/flow-offpage.svg)
+
+**What it looks like.** Drawn as a pentagon that points off the page. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Offpage — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Offpage (flow.offpage) on its own, drawn by the default graph view.
+data demo {
+    object example "Offpage" { kind: "flow.offpage"; }
+}
+
+view picture "Offpage" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Annotation (`flow.annotation`)
+
+![The Annotation symbol](assets/kinds/flow-annotation.svg)
+
+**What it looks like.** Drawn as a square bracket that hugs the element it explains. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Annotation — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Annotation (flow.annotation) on its own, drawn by the default graph view.
+data demo {
+    object example "Annotation" { kind: "flow.annotation"; }
+}
+
+view picture "Annotation" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Storage (`flow.storage`)
+
+![The Storage symbol](assets/kinds/flow-storage.svg)
+
+**What it looks like.** Drawn as a database cylinder. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Storage — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Storage (flow.storage) on its own, drawn by the default graph view.
+data demo {
+    object example "Storage" { kind: "flow.storage"; }
+}
+
+view picture "Storage" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Fork / join (`flow.forkjoin`)
+
+![The Fork / join symbol](assets/kinds/flow-forkjoin.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Fork / join — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Fork / join (flow.forkjoin) on its own, drawn by the default graph view.
+data demo {
+    object example "Fork / join" { kind: "flow.forkjoin"; }
+}
+
+view picture "Fork / join" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### System (`c4.system`)
+
+![The System symbol](assets/kinds/c4-system.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** System — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `c4.context@1`, `c4.container@1`, `c4.component@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One System (c4.system) on its own, drawn by the default graph view.
+data demo {
+    object example "System" { kind: "c4.system"; }
+}
+
+view picture "System" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Container (app/service) (`c4.container`)
+
+![The Container (app/service) symbol](assets/kinds/c4-container.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Container (app/service) — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `c4.context@1`, `c4.container@1`, `c4.component@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Container (app/service) (c4.container) on its own, drawn by the default graph view.
+data demo {
+    object example "Container (app/service)" { kind: "c4.container"; }
+}
+
+view picture "Container (app/service)" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Function (`epk.function`)
+
+![The Function symbol](assets/kinds/epk-function.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Function — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Function (epk.function) on its own, drawn by the default graph view.
+data demo {
+    object example "Function" { kind: "epk.function"; }
+}
+
+view picture "Function" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Gateway (`flow.gateway`)
+
+![The Gateway symbol](assets/kinds/flow-gateway.svg)
+
+**What it looks like.** Drawn as a diamond. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Gateway — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Gateway (flow.gateway) on its own, drawn by the default graph view.
+data demo {
+    object example "Gateway" { kind: "flow.gateway"; }
+}
+
+view picture "Gateway" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Case stage (`cmmn.stage`)
+
+![The Case stage symbol](assets/kinds/cmmn-stage.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Case stage — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Case stage (cmmn.stage) on its own, drawn by the default graph view.
+data demo {
+    object example "Case stage" { kind: "cmmn.stage"; }
+}
+
+view picture "Case stage" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Case milestone (`cmmn.milestone`)
+
+![The Case milestone symbol](assets/kinds/cmmn-milestone.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Case milestone — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Case milestone (cmmn.milestone) on its own, drawn by the default graph view.
+data demo {
+    object example "Case milestone" { kind: "cmmn.milestone"; }
+}
+
+view picture "Case milestone" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Case sentry (`cmmn.sentry`)
+
+![The Case sentry symbol](assets/kinds/cmmn-sentry.svg)
+
+**What it looks like.** Drawn as a diamond. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Case sentry — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Case sentry (cmmn.sentry) on its own, drawn by the default graph view.
+data demo {
+    object example "Case sentry" { kind: "cmmn.sentry"; }
+}
+
+view picture "Case sentry" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Logic gate (`tree.gate`)
+
+![The Logic gate symbol](assets/kinds/tree-gate.svg)
+
+**What it looks like.** Drawn as a diamond. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Logic gate — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Logic gate (tree.gate) on its own, drawn by the default graph view.
+data demo {
+    object example "Logic gate" { kind: "tree.gate"; }
+}
+
+view picture "Logic gate" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+---
+
+*Applies to DDN 0.7.0. Every example on this page passes the tool’s own check and render steps. Something unclear? [Open an issue](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/issues).*
