@@ -2,7 +2,7 @@
 
 Structural relations say two *things* belong together: a purchase belongs to a customer, a wheel is part of a car, a savings account is a kind of account. Nothing moves along these lines — they state how the world is arranged. This is the only relation family that may carry **cardinality marks** (crow’s feet, bars and circles) at its ends.
 
-This page lists every **Structural** relation in DDN — 19 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Structural** relation in DDN — 21 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Structural relations accept the participation marks `one`, `zeroone`, `many`, `zeromany` (crow’s-foot cardinality), plus `diamond` (containment — the diamond sits at the *container* end) and `triangle` (points at the more general type). Set them with `source_mark:` / `target_mark:`. Any other mark on a structural relation is an error (DDN114), and these marks on any *other* family are an error too.
 
@@ -21,6 +21,8 @@ Structural relations accept the participation marks `one`, `zeroone`, `many`, `z
 - [same business identity (`same`)](#same-business-identity-same)
 - [Association (`uml.association`)](#association-umlassociation)
 - [Generalization (`uml.generalization`)](#generalization-umlgeneralization)
+- [Provided interface (`uml.provided`)](#provided-interface-umlprovided)
+- [Required interface (`uml.required`)](#required-interface-umlrequired)
 - [Participates in (`uml.uses`)](#participates-in-umluses)
 - [Responsibility assignment (`analysis.assignment`)](#responsibility-assignment-analysisassignment)
 - [Data access (`analysis.access`)](#data-access-analysisaccess)
@@ -398,6 +400,74 @@ data demo {
 }
 
 view picture "Generalization" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Provided interface (`uml.provided`)
+
+![What the “Provided interface” line looks like](assets/relations/uml-provided.svg)
+
+**What it means.** Provides. It ends with a lollipop mark — read it in the arrow direction: “From → To”.
+
+**Endpoint options.** The example shows crow’s-foot marks (`zeromany` on the source, `one` on the target). Swap in `one`, `zeroone`, `many`, or use `diamond`/`triangle` for containment and generalization.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Provided interface (uml.provided) between two elements.
+data demo {
+    object from_side "From" { kind: "uml.class"; }
+    object to_side "To" { kind: "uml.interface"; }
+    relation shows "Provided interface" @from_side -> @to_side {
+        kind: "uml.provided";
+        source_mark: zeromany;
+        target_mark: one;
+    }
+}
+
+view picture "Provided interface" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Required interface (`uml.required`)
+
+![What the “Required interface” line looks like](assets/relations/uml-required.svg)
+
+**What it means.** Requires. It starts with a socket mark — read it in the arrow direction: “From → To”.
+
+**Endpoint options.** The example shows crow’s-foot marks (`zeromany` on the source, `one` on the target). Swap in `one`, `zeroone`, `many`, or use `diamond`/`triangle` for containment and generalization.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Required interface (uml.required) between two elements.
+data demo {
+    object from_side "From" { kind: "uml.class"; }
+    object to_side "To" { kind: "uml.interface"; }
+    relation shows "Required interface" @from_side -> @to_side {
+        kind: "uml.required";
+        source_mark: zeromany;
+        target_mark: one;
+    }
+}
+
+view picture "Required interface" {
     data: [@demo];
     publication { size: content; }
     legend: off;
