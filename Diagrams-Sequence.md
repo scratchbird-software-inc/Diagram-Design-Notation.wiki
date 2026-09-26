@@ -114,6 +114,21 @@ view crosswalk "Crosswalk / timing in seconds" {
 
 Every symbol on this page (and every variant of it) is explained in the reference: [interface & messaging kinds](Ref-Kinds-Interface) · [activity & process kinds](Ref-Kinds-Activity) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
 
+## UML 2.5.1 completeness (uml.sequence@2, B1-056 / RFC-120)
+
+`uml.sequence@2` adds the full UML 2.5.1 interaction surface; `uml.sequence@1` stays installed unchanged, and a view using none of the new properties renders byte-identically:
+
+- **Combined fragments** — `x_fragment` on the first covered message: `alt`, `opt`, `loop`, `break`, `par`, `neg`, `critical`, `seq`, `strict`, `ignore`, `consider`, `assert`, with per-operand guards, dashed separators and strict nesting (`DDN-PJ155`).
+- **Gates** — `x_message.gate: source|target` attaches that endpoint to the enclosing fragment's frame edge (`DDN-PJ156`).
+- **Creation & destruction** — `x_message.sort: create` draws the «create» arrow and the participant header at that row; `sort: delete` ends the lifeline with a ✕ (later messages to it are rejected).
+- **Arrowheads** — `sort: synch` filled (default) vs `asynch` open; `sort: reply` is the dashed-open reply (same as `x_return: true`).
+- **Lost & found** — `sort: lost|found`, self-anchored (`@a -> @a`) with the filled-circle free end.
+- **Authorable activations** — `x_activation: [ { from: @msg, to: @msg } ]` draws explicit execution occurrences (`DDN-PJ158`).
+- **State invariants** — `x_invariant: [ { after: @msg, label } ]` draws the stadium state symbol on the lifeline (`DDN-PJ157`).
+- **Time/duration constraints** — `x_message.time` / `duration` in `{…}` form (`DDN-PJ159`).
+
+Worked example: [basics/76-uml-sequence-complete.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-76-uml-sequence-complete.svg) ([profile plate](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-sequence-2.svg)). Deferred per RFC-120: region-local independent lifelines inside `par`, protocol verification, XMI.
+
 ## More like this
 
 - [Flowcharts](Diagrams-Flowcharts) · [State machines](Diagrams-States) · [Timelines and gantt](Diagrams-Timelines) · [Data flow diagrams](Diagrams-Data-flow)
