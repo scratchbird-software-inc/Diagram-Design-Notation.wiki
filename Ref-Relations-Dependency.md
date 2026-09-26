@@ -1,0 +1,522 @@
+# Reference — Dependency & reference relations
+
+Dependency relations say *needs*: this report needs that dataset, this service calls that API, this field uses that domain. A dependency does **not** say data moves — that’s what flow relations are for. Dependency lines are dashed with an open arrow, so a reader can tell “talks to” from “sends to” at a glance.
+
+This page lists every **Dependency** relation in DDN — 16 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+
+Dependency relations end in an **open arrow** — direction of need, read the verb. No cardinality marks. Labels name the nature of the need (“reads schema”, “onboarding queries”).
+
+**Routing, bends and crossings.** DDN routes relation lines for you. When a crossing bothers you, prefer a hint over a pin: `route { via: [ … ]; source_side: …; target_side: …; }` nudges a line’s path, and the view’s `layout { crossings: gap | bridge | square_bridge; }` picks how crossings are drawn. A crossing is **never** a connection — only a filled *junction* dot joins lines, and junctions are declared, never guessed. Full list: [Layout and appearance](Guide-Layout-and-appearance).
+
+**On this page:**
+
+- [depends on (`depends`)](#depends-on-depends)
+- [calls definition (`calls`)](#calls-definition-calls)
+- [queries interface of (`queries`)](#queries-interface-of-queries)
+- [refresh depends on (`refresh`)](#refresh-depends-on-refresh)
+- [looks up using (`lookup`)](#looks-up-using-lookup)
+- [uses resource (`uses`)](#uses-resource-uses)
+- [aliases (`aliases`)](#aliases-aliases)
+- [enforces constraint on (`enforces`)](#enforces-constraint-on-enforces)
+- [Realization (`uml.realization`)](#realization-umlrealization)
+- [Dependency (`uml.dependency`)](#dependency-umldependency)
+- [«include» (`uml.include`)](#«include»-umlinclude)
+- [«extend» (`uml.extend`)](#«extend»-umlextend)
+- [Satisfies (`req.satisfies`)](#satisfies-reqsatisfies)
+- [Verifies (`req.verifies`)](#verifies-reqverifies)
+- [Derived from (`req.derives`)](#derived-from-reqderives)
+- [Uses / interacts with (`c4.rel`)](#uses-/-interacts-with-c4rel)
+
+---
+
+### depends on (`depends`)
+
+![What the “depends on” line looks like](assets/relations/depends.svg)
+
+**What it means.** Dependent definition to the definition it requires. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// depends on (depends) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "depends on" @from_side -> @to_side {
+        kind: depends;
+    }
+}
+
+view picture "depends on" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### calls definition (`calls`)
+
+![What the “calls definition” line looks like](assets/relations/calls.svg)
+
+**What it means.** Calling definition to callable definition; not a runtime data-flow assertion. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// calls definition (calls) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "calls definition" @from_side -> @to_side {
+        kind: calls;
+    }
+}
+
+view picture "calls definition" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### queries interface of (`queries`)
+
+![What the “queries interface of” line looks like](assets/relations/queries.svg)
+
+**What it means.** Consumer definition to queried interface or dataset. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// queries interface of (queries) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "queries interface of" @from_side -> @to_side {
+        kind: queries;
+    }
+}
+
+view picture "queries interface of" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### refresh depends on (`refresh`)
+
+![What the “refresh depends on” line looks like](assets/relations/refresh.svg)
+
+**What it means.** Persisted query result to a required source or refresh definition. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// refresh depends on (refresh) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "refresh depends on" @from_side -> @to_side {
+        kind: refresh;
+    }
+}
+
+view picture "refresh depends on" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### looks up using (`lookup`)
+
+![What the “looks up using” line looks like](assets/relations/lookup.svg)
+
+**What it means.** Definition to lookup/reference representation it uses. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// looks up using (lookup) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "looks up using" @from_side -> @to_side {
+        kind: lookup;
+    }
+}
+
+view picture "looks up using" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### uses resource (`uses`)
+
+![What the “uses resource” line looks like](assets/relations/uses.svg)
+
+**What it means.** Software or activity definition to required resource. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// uses resource (uses) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "uses resource" @from_side -> @to_side {
+        kind: uses;
+    }
+}
+
+view picture "uses resource" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### aliases (`aliases`)
+
+![What the “aliases” line looks like](assets/relations/aliases.svg)
+
+**What it means.** Alias to its named referent. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// aliases (aliases) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "aliases" @from_side -> @to_side {
+        kind: aliases;
+    }
+}
+
+view picture "aliases" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### enforces constraint on (`enforces`)
+
+![What the “enforces constraint on” line looks like](assets/relations/enforces.svg)
+
+**What it means.** Enforcement object to the structure whose constraint it implements. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// enforces constraint on (enforces) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "enforces constraint on" @from_side -> @to_side {
+        kind: enforces;
+    }
+}
+
+view picture "enforces constraint on" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Realization (`uml.realization`)
+
+![What the “Realization” line looks like](assets/relations/uml-realization.svg)
+
+**What it means.** Realization. It ends with a triangle mark — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Realization (uml.realization) between two elements.
+data demo {
+    object from_side "From" { kind: "uml.class"; }
+    object to_side "To" { kind: "uml.interface"; }
+    relation shows "Realization" @from_side -> @to_side {
+        kind: "uml.realization";
+    }
+}
+
+view picture "Realization" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Dependency (`uml.dependency`)
+
+![What the “Dependency” line looks like](assets/relations/uml-dependency.svg)
+
+**What it means.** Dependency. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Dependency (uml.dependency) between two elements.
+data demo {
+    object from_side "From" { kind: "uml.class"; }
+    object to_side "To" { kind: "uml.class"; }
+    relation shows "Dependency" @from_side -> @to_side {
+        kind: "uml.dependency";
+    }
+}
+
+view picture "Dependency" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «include» (`uml.include`)
+
+![What the “«include»” line looks like](assets/relations/uml-include.svg)
+
+**What it means.** «include». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «include» (uml.include) between two elements.
+data demo {
+    object from_side "From" { kind: "uml.usecase"; }
+    object to_side "To" { kind: "uml.usecase"; }
+    relation shows "«include»" @from_side -> @to_side {
+        kind: "uml.include";
+    }
+}
+
+view picture "«include»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «extend» (`uml.extend`)
+
+![What the “«extend»” line looks like](assets/relations/uml-extend.svg)
+
+**What it means.** «extend». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «extend» (uml.extend) between two elements.
+data demo {
+    object from_side "From" { kind: "uml.usecase"; }
+    object to_side "To" { kind: "uml.usecase"; }
+    relation shows "«extend»" @from_side -> @to_side {
+        kind: "uml.extend";
+    }
+}
+
+view picture "«extend»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Satisfies (`req.satisfies`)
+
+![What the “Satisfies” line looks like](assets/relations/req-satisfies.svg)
+
+**What it means.** Satisfies. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Satisfies (req.satisfies) between two elements.
+data demo {
+    object from_side "From" { kind: "req.implementation"; }
+    object to_side "To" { kind: "req.requirement";
+        x_diagram: { code: "REQ-2"; text: "The system shall greet the user by name." };
+    }
+    relation shows "Satisfies" @from_side -> @to_side {
+        kind: "req.satisfies";
+    }
+}
+
+view picture "Satisfies" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Verifies (`req.verifies`)
+
+![What the “Verifies” line looks like](assets/relations/req-verifies.svg)
+
+**What it means.** Verifies. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Verifies (req.verifies) between two elements.
+data demo {
+    object from_side "From" { kind: "req.test"; }
+    object to_side "To" { kind: "req.requirement";
+        x_diagram: { code: "REQ-2"; text: "The system shall greet the user by name." };
+    }
+    relation shows "Verifies" @from_side -> @to_side {
+        kind: "req.verifies";
+    }
+}
+
+view picture "Verifies" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Derived from (`req.derives`)
+
+![What the “Derived from” line looks like](assets/relations/req-derives.svg)
+
+**What it means.** Derived from. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Derived from (req.derives) between two elements.
+data demo {
+    object from_side "From" { kind: "req.requirement";
+        x_diagram: { code: "REQ-1"; text: "The system shall greet the user by name." };
+    }
+    object to_side "To" { kind: "req.requirement";
+        x_diagram: { code: "REQ-2"; text: "The system shall greet the user by name." };
+    }
+    relation shows "Derived from" @from_side -> @to_side {
+        kind: "req.derives";
+    }
+}
+
+view picture "Derived from" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Uses / interacts with (`c4.rel`)
+
+![What the “Uses / interacts with” line looks like](assets/relations/c4-rel.svg)
+
+**What it means.** Uses / interacts with. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Uses / interacts with (c4.rel) between two elements.
+data demo {
+    object from_side "From" { kind: "c4.person"; }
+    object to_side "To" { kind: "c4.person"; }
+    relation shows "Uses / interacts with" @from_side -> @to_side {
+        kind: "c4.rel";
+    }
+}
+
+view picture "Uses / interacts with" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+---
+
+*Applies to DDN 0.7.0. Every example on this page passes the tool’s own check and render steps. Something unclear? [Open an issue](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/issues).*
