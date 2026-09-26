@@ -118,6 +118,10 @@ The profile `erd.crowfoot@1` is what turns plain boxes into an ERD — it requir
 - **No primary key.** Without `key: primary` you can't say which row you mean. Add it first, not later.
 - **One giant ERD of everything.** Past ~15 boxes, split by subject area into several views. DDN makes this cheap — same data file, several views.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [concept & model kinds](Ref-Kinds-Concept) · [relational (SQL) kinds](Ref-Kinds-Sql) · [data structure kinds](Ref-Kinds-Data) · [namespace & catalog kinds](Ref-Kinds-Namespace) · [structural relations (cardinality marks)](Ref-Relations-Structural) · [mapping & representation relations](Ref-Relations-Mapping) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Flowcharts](Diagrams-Flowcharts) · [Charts](Diagrams-Charts)

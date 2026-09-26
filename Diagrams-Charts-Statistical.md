@@ -93,6 +93,10 @@ view shift_spread "Shift lengths / box plot" {
 - **Treating the density curve as data.** It's a smooth *estimate*. Peaks near the edges of the data are especially untrustworthy.
 - **Heatmap rainbows.** Colour intensity should map to value monotonically; if you can't say "darker means more", recalibrate in the appearance drawer.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [analytics & reporting kinds](Ref-Kinds-Analytics) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Charts (basics)](Diagrams-Charts) · [Packed trees](Diagrams-Trees-Packed) · [Dashboards](Diagrams-Dashboards) · [Decision tables](Diagrams-Decision-tables)

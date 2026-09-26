@@ -77,6 +77,10 @@ view season "Season plan / timeline" {
 - **The pristine plan.** If the timeline never gets updated after week one, stop projecting it in meetings — a stale gantt actively misleads.
 - **Hours-long tasks on a year-long axis.** Scale mismatches flatten detail. Split: one view for the season, one for tournament week.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [time & lifecycle kinds](Ref-Kinds-Temporal) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Sequence and timing diagrams](Diagrams-Sequence) · [State machines](Diagrams-States) · [Flowcharts](Diagrams-Flowcharts) · [Matrices](Diagrams-Matrices)

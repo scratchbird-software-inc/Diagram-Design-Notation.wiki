@@ -79,6 +79,10 @@ view fan_map "Hockey fandom (invented) / choropleth" {
 - **Too many colour steps.** Five to seven shades is the readable limit; twenty steps is a screensaver.
 - **Symbol maps for regional stats.** If your data is per province, you want a choropleth of provinces, not dots at capital cities — dots imply *point* events.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [data structure kinds](Ref-Kinds-Data) · [analytics & reporting kinds](Ref-Kinds-Analytics) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Charts](Diagrams-Charts) · [Isometric](Diagrams-Isometric) · [Packed trees](Diagrams-Trees-Packed) · [Dashboards](Diagrams-Dashboards)

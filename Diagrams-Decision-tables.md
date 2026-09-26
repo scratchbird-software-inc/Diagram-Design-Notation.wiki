@@ -75,6 +75,10 @@ view fine_policy "Late returns / decision table" {
 - **Rules that need history.** "If they were late twice last year…" is not a decision table input; that's a [state](Diagrams-States) or data problem. Tables decide from *this* case alone.
 - **Eleven inputs.** Every input multiplies the case space. Past four or five, split the decision into staged tables.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [concept & model kinds](Ref-Kinds-Concept) · [evidence & documentation kinds](Ref-Kinds-Evidence) · [annotation relations](Ref-Relations-Annotation) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Flowcharts — decisions and loops](Diagrams-Flowcharts-Decisions) · [Matrices](Diagrams-Matrices) · [State machines](Diagrams-States) · [Statistical charts](Diagrams-Charts-Statistical)

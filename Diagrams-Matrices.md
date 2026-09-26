@@ -89,6 +89,10 @@ view tournament_raci "Tournament / RACI" {
 - **Matrices of everything.** Rows × columns grows fast. Twelve rows is a tool; forty is wallpaper.
 - **Letting the grid drift from the work.** Deriving it from the model (like the examples) means the flowchart and the RACI can't disagree — maintain *one* model, not two pictures.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [governance & responsibility kinds](Ref-Kinds-Governance) · [analytics & reporting kinds](Ref-Kinds-Analytics) · [governance relations](Ref-Relations-Governance) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Trees (org charts)](Diagrams-Trees) · [Decision tables](Diagrams-Decision-tables) · [Flowcharts](Diagrams-Flowcharts) · [ER diagrams](Diagrams-ERD)

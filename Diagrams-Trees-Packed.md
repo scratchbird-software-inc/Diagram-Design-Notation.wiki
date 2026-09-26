@@ -76,6 +76,10 @@ view budget_sunburst "Club budget / sunburst" {
 - **Negative or missing values.** Packing is *parts of a whole* — a negative cost has no honest slice. Clean the data first (and remember DDN's missing/null/undecided states: a hole is not a zero).
 - **Hiding the small stuff.** A thousand tiny rectangles become noise. Roll the tail into an "Other" path — it's data work, one line per record.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [governance & responsibility kinds](Ref-Kinds-Governance) · [concept & model kinds](Ref-Kinds-Concept) · [structural relations (cardinality marks)](Ref-Relations-Structural) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Trees](Diagrams-Trees) · [Charts](Diagrams-Charts) · [Statistical charts](Diagrams-Charts-Statistical) · [Dashboards](Diagrams-Dashboards)

@@ -97,6 +97,10 @@ view practice_chart "Practice minutes by day" {
 - **Charting the wrong number.** "Total sales per rep" hides the star with three giant clients and the struggler with forty small ones. Sometimes the spread matters more than the total — that's what histograms and box plots are for.
 - **Decorating.** 3D effects and rainbow palettes add ink, not information. If a colour doesn't mean something, let the palette choose it.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [analytics & reporting kinds](Ref-Kinds-Analytics) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Flowcharts](Diagrams-Flowcharts) · [ER diagrams](Diagrams-ERD)

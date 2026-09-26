@@ -42,6 +42,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | Keep a dashboard fresh | [Live data](Guide-Live-data) |
 | Put a live diagram in my own web page | [Dev quickstart](Dev-Quickstart) |
 | Look up syntax / an error code / a URL parameter | [Syntax summary](Ref-Syntax-summary) · [Error messages](Ref-Error-messages) · [URL parameters](Ref-Keyboard-and-URL-parameters) |
+| Look up a symbol or line — what it means, what it accepts | [Every element kind & relation](Ref-Element-reference) |
 | Get unstuck | [FAQ](FAQ) · [Troubleshooting](Troubleshooting) |
 | Look up a word I don't know | [Glossary](Glossary) |
 

@@ -79,6 +79,10 @@ view penalty_box "Two minutes for tripping / states" {
 - **The trap state.** No way out and not final? Users (and players) get stuck there. Walk every state's exits out loud.
 - **Drawing the happy path only.** The machine's value is the weird arrows: cancel after ship, refund twice, goal during a penalty. If every path is the sunny one, you drew marketing, not a model.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [concept & model kinds](Ref-Kinds-Concept) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Flowcharts](Diagrams-Flowcharts) · [Sequence and timing](Diagrams-Sequence) · [Timelines](Diagrams-Timelines) · [Decision tables](Diagrams-Decision-tables)

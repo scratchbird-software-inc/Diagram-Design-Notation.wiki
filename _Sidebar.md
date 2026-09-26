@@ -46,6 +46,14 @@
 - [Error messages](Ref-Error-messages)
 - [URL parameters & stage controls](Ref-Keyboard-and-URL-parameters)
 
+**Element & relation reference**
+- [Every kind & relation](Ref-Element-reference)
+- Kinds: [Concept](Ref-Kinds-Concept) · [SQL](Ref-Kinds-Sql) · [Data](Ref-Kinds-Data) · [Analytics](Ref-Kinds-Analytics) · [Interface](Ref-Kinds-Interface) · [Activity](Ref-Kinds-Activity)
+- [Namespace](Ref-Kinds-Namespace) · [Deployment](Ref-Kinds-Deployment) · [Distribution](Ref-Kinds-Distribution) · [Temporal](Ref-Kinds-Temporal) · [Governance](Ref-Kinds-Governance) · [Evidence](Ref-Kinds-Evidence)
+- [Relations overview](Ref-Relations-Home)
+- Relations: [Structural](Ref-Relations-Structural) · [Flow](Ref-Relations-Flow) · [Dependency](Ref-Relations-Dependency) · [Mapping](Ref-Relations-Mapping)
+- [Control](Ref-Relations-Control) · [Lineage](Ref-Relations-Lineage) · [Governance](Ref-Relations-Governance) · [Annotation](Ref-Relations-Annotation)
+
 **Help**
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)

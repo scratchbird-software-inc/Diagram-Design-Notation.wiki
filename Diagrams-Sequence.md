@@ -110,6 +110,10 @@ view crosswalk "Crosswalk / timing in seconds" {
 - **Sequence diagrams for everything.** One conversation per diagram. The tenth lifeline means you need two diagrams (or a [DFD](Diagrams-Data-flow)).
 - **Timing bands with fake precision.** If you don't know whether amber is 4 or 5 seconds, the timing diagram is fiction. Use it when the numbers are real (or deliberately proposed).
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [interface & messaging kinds](Ref-Kinds-Interface) · [activity & process kinds](Ref-Kinds-Activity) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Flowcharts](Diagrams-Flowcharts) · [State machines](Diagrams-States) · [Timelines and gantt](Diagrams-Timelines) · [Data flow diagrams](Diagrams-Data-flow)

@@ -75,6 +75,10 @@ view tier_towers "Tiers / iso bars with load depth" {
 - **Tiny multiples in iso.** Extrusion eats space. Past six or eight bars, iso charts crowd fast — go flat or go bigger.
 - **Forgetting the fallback.** If you embed iso charts, load `ddn-iso.js` — or budget time to explain the (very clear) `DDN-E010` placeholder to your users.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [deployment & infrastructure kinds](Ref-Kinds-Deployment) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Architecture — deployment and isometric](Diagrams-Architecture-Advanced) · [Charts](Diagrams-Charts) · [Dashboards](Diagrams-Dashboards) · [Maps](Diagrams-Maps)

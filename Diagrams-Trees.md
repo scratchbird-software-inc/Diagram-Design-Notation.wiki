@@ -85,6 +85,10 @@ view org_chart "Hockey club / org chart" {
 - **Ranks that aren't ranks.** If "level 3" means three different things in three branches, the tree is lying by shape. Fix the data, not the drawing.
 - **Mind-mapping in straightjackets.** A mind map with exactly three ideas per branch, all parallel in length, is an outline pretending. Let the branches be lopsided; prune later.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [governance & responsibility kinds](Ref-Kinds-Governance) · [concept & model kinds](Ref-Kinds-Concept) · [structural relations (cardinality marks)](Ref-Relations-Structural) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Packed trees — sunburst, circle packing, treemaps](Diagrams-Trees-Packed) · [Networks](Diagrams-Networks) · [Matrices](Diagrams-Matrices) · [Charts](Diagrams-Charts)

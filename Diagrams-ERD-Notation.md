@@ -105,6 +105,10 @@ view chen_erd "Shop / Chen notation" {
 - **Marking everything as a key.** A key is the *smallest* set of attributes that still identifies one row. `name` + `email` is not a key if `email` alone works.
 - **Confusing "required" with "key".** Every entity needs a key; not every attribute needs a value. Those are separate decisions, and Chen lets you say each one.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [concept & model kinds](Ref-Kinds-Concept) · [relational (SQL) kinds](Ref-Kinds-Sql) · [structural relations (cardinality marks)](Ref-Relations-Structural) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [ER diagrams (crow's foot)](Diagrams-ERD) · [Decision tables](Diagrams-Decision-tables) · [Matrices](Diagrams-Matrices)

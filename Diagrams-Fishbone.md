@@ -85,6 +85,10 @@ view powerplay "Cold power play / fishbone" {
 - **The vague head.** "Morale is low" can't be boned out; "power-play goals per game dropped from 0.8 to 0.2" can.
 - **Confusing brainstorm with proof.** The fishbone collects *candidates*. Circle the likely ones, then go get evidence — that's the next diagram's job.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [concept & model kinds](Ref-Kinds-Concept) · [evidence & documentation kinds](Ref-Kinds-Evidence) · [structural relations (cardinality marks)](Ref-Relations-Structural) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Flowcharts](Diagrams-Flowcharts) · [Decision tables](Diagrams-Decision-tables) · [Trees](Diagrams-Trees) · [Statistical charts](Diagrams-Charts-Statistical)

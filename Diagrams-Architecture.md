@@ -88,6 +88,10 @@ view container "Shop / containers" {
 - **Drawing the org chart.** Boxes are systems, not teams. Ownership is a label or a colour, not a box.
 - **Set-and-forget.** A context diagram that's two re-orgs old is worse than none. Keep it next to the code (it's text — version it with the code) and fix it in the same PR that changes the architecture.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [activity & process kinds](Ref-Kinds-Activity) · [interface & messaging kinds](Ref-Kinds-Interface) · [governance & responsibility kinds](Ref-Kinds-Governance) · [namespace & catalog kinds](Ref-Kinds-Namespace) · [dependency relations](Ref-Relations-Dependency) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Architecture — deployment and isometric](Diagrams-Architecture-Advanced) · [Data flow diagrams](Diagrams-Data-flow) · [Networks](Diagrams-Networks) · [Sequence diagrams](Diagrams-Sequence)

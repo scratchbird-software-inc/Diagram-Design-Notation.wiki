@@ -85,6 +85,10 @@ view dugout "Team dashboard" {
 - **Refresh theatre.** Updating every second when the decision is daily trains people to ignore the dashboard. Refresh at the speed of the slowest decision it feeds.
 - **Silent data gaps.** A missing feed must show as a hole, not as yesterday's numbers or a zero. DDN's missing/null states exist for this; use them in the records.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [analytics & reporting kinds](Ref-Kinds-Analytics) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Charts](Diagrams-Charts) · [Statistical charts](Diagrams-Charts-Statistical) · [Isometric](Diagrams-Isometric) · [Dev quickstart](Dev-Quickstart)

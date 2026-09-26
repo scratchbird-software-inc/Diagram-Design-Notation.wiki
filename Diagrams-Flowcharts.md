@@ -91,6 +91,10 @@ The `profile: "flow.basic@1"` line is what makes it a proper flowchart — the r
 - **Twenty boxes in one chart.** Split big flows at natural hand-offs; `flow.subprocess` points to the detail chart. Several small views beat one wall of boxes.
 - **Arrows everywhere.** If your chart is spaghetti, the *process* may be tangled, not the drawing. Straighten the steps first.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [activity & process kinds](Ref-Kinds-Activity) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [ER diagrams](Diagrams-ERD) · [Charts](Diagrams-Charts)

@@ -88,6 +88,10 @@ view buildings "Platform / isometric" {
 - **Unlabelled crossings.** A relation that crosses a placement boundary without a word about how (TLS? a VPN? a queue?) is the diagram dodging its most important job.
 - **Assuming iso means 3D routing.** Routes are computed flat, then projected. If a route looks odd in iso, check the flat view first — that's where layout decisions live.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [deployment & infrastructure kinds](Ref-Kinds-Deployment) · [distribution & replication kinds](Ref-Kinds-Distribution) · [structural relations (cardinality marks)](Ref-Relations-Structural) · [dependency relations](Ref-Relations-Dependency) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Architecture — C4](Diagrams-Architecture) · [Isometric charts](Diagrams-Isometric) · [Networks](Diagrams-Networks) · [Dashboards](Diagrams-Dashboards)

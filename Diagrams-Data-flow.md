@@ -79,6 +79,10 @@ view library_dfd "Library check-out / DFD" {
 - **A store that only gets written.** If nothing reads it, either the diagram is missing a flow or the system is hoarding data. Both are findings.
 - **One mega-diagram.** Real systems decompose: process 3 on the overview becomes its own child DFD (3.1, 3.2…). In DDN those are just more views.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [data structure kinds](Ref-Kinds-Data) · [interface & messaging kinds](Ref-Kinds-Interface) · [activity & process kinds](Ref-Kinds-Activity) · [flow relations (data movement)](Ref-Relations-Flow) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Flowcharts](Diagrams-Flowcharts) · [ER diagrams](Diagrams-ERD) · [Architecture (C4)](Diagrams-Architecture) · [Sequence diagrams](Diagrams-Sequence)

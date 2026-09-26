@@ -88,6 +88,10 @@ view coffee "Coffee order / decisions and loops" {
 - **Animating everything.** Motion is highlighter ink: one moving path says "watch this"; twelve moving paths say nothing. Animate the flow you're explaining.
 - **Fighting the checks.** `DDN-PF008/9/10` feel picky until the day they catch a real hole in a real process — then they're the whole point.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [activity & process kinds](Ref-Kinds-Activity) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Flowcharts (basics)](Diagrams-Flowcharts) · [State machines](Diagrams-States) · [Decision tables](Diagrams-Decision-tables) · [Data flow diagrams](Diagrams-Data-flow)

@@ -86,6 +86,10 @@ view passing_arc "Passing / arc diagram" {
 - **Bundling when individuals matter.** Bundles hide strands. If the question is "which exact service calls the database?", unbundle.
 - **Networks when a table would do.** Six nodes, eight links? A [matrix](Diagrams-Matrices) answers faster. Networks earn their keep at scale.
 
+## Elements & relations used
+
+Every symbol on this page (and every variant of it) is explained in the reference: [deployment & infrastructure kinds](Ref-Kinds-Deployment) · [structural relations (cardinality marks)](Ref-Relations-Structural) — or browse the [full element & relation catalogue](Ref-Element-reference).
+
 ## More like this
 
 - [Trees](Diagrams-Trees) · [Packed trees](Diagrams-Trees-Packed) · [Matrices](Diagrams-Matrices) · [Architecture (C4)](Diagrams-Architecture)
