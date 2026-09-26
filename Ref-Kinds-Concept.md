@@ -2,7 +2,7 @@
 
 These kinds are for the *meaning* layer — the business ideas a diagram talks about, before anybody decides how to store or build them. Use them when the argument is "what do we mean by a customer?" rather than "which table is that in?". A concept diagram stays true even when the database underneath changes, which is exactly why you would draw one.
 
-This page lists every **Concept** element kind in DDN — 36 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Concept** element kind in DDN — 44 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [ERD](Diagrams-ERD) · [ERD Notation](Diagrams-ERD-Notation) · [Fishbone](Diagrams-Fishbone) · [States](Diagrams-States) · [Decision tables](Diagrams-Decision-tables). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -36,6 +36,14 @@ Related diagrams: [ERD](Diagrams-ERD) · [ERD Notation](Diagrams-ERD-Notation) �
 - [Initial state marker (`state.initial`)](#initial-state-marker-stateinitial)
 - [Lifecycle state (`state.state`)](#lifecycle-state-statestate)
 - [Terminal state (`state.final`)](#terminal-state-statefinal)
+- [Shallow history pseudostate (`state.history_shallow`)](#shallow-history-pseudostate-statehistory_shallow)
+- [Deep history pseudostate (`state.history_deep`)](#deep-history-pseudostate-statehistory_deep)
+- [Junction pseudostate (`state.junction`)](#junction-pseudostate-statejunction)
+- [Choice pseudostate (`state.choice`)](#choice-pseudostate-statechoice)
+- [Entry point pseudostate (`state.entrypoint`)](#entry-point-pseudostate-stateentrypoint)
+- [Exit point pseudostate (`state.exitpoint`)](#exit-point-pseudostate-stateexitpoint)
+- [Fork/join synchronization bar (`state.forkjoin`)](#fork/join-synchronization-bar-stateforkjoin)
+- [Terminate pseudostate (`state.terminate`)](#terminate-pseudostate-stateterminate)
 - [Decision rule (`rule.row`)](#decision-rule-rulerow)
 - [Use-case subject (`uml.subject`)](#use-case-subject-umlsubject)
 - [Component (`c4.component`)](#component-c4component)
@@ -935,6 +943,262 @@ data demo {
 }
 
 view picture "Terminal state" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Shallow history pseudostate (`state.history_shallow`)
+
+![The Shallow history pseudostate symbol](assets/kinds/state-history_shallow.svg)
+
+**What it looks like.** Drawn as a history shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Shallow history pseudostate — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `state.flat@1`, `state.composite@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Shallow history pseudostate (state.history_shallow) on its own, drawn by the default graph view.
+data demo {
+    object example "Shallow history pseudostate" { kind: "state.history_shallow"; }
+}
+
+view picture "Shallow history pseudostate" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Deep history pseudostate (`state.history_deep`)
+
+![The Deep history pseudostate symbol](assets/kinds/state-history_deep.svg)
+
+**What it looks like.** Drawn as a history shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Deep history pseudostate — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `state.flat@1`, `state.composite@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Deep history pseudostate (state.history_deep) on its own, drawn by the default graph view.
+data demo {
+    object example "Deep history pseudostate" { kind: "state.history_deep"; }
+}
+
+view picture "Deep history pseudostate" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Junction pseudostate (`state.junction`)
+
+![The Junction pseudostate symbol](assets/kinds/state-junction.svg)
+
+**What it looks like.** Drawn as a junction shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Junction pseudostate — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `state.flat@1`, `state.composite@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Junction pseudostate (state.junction) on its own, drawn by the default graph view.
+data demo {
+    object example "Junction pseudostate" { kind: "state.junction"; }
+}
+
+view picture "Junction pseudostate" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Choice pseudostate (`state.choice`)
+
+![The Choice pseudostate symbol](assets/kinds/state-choice.svg)
+
+**What it looks like.** Drawn as a choice shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Choice pseudostate — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `state.flat@1`, `state.composite@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Choice pseudostate (state.choice) on its own, drawn by the default graph view.
+data demo {
+    object example "Choice pseudostate" { kind: "state.choice"; }
+}
+
+view picture "Choice pseudostate" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Entry point pseudostate (`state.entrypoint`)
+
+![The Entry point pseudostate symbol](assets/kinds/state-entrypoint.svg)
+
+**What it looks like.** Drawn as a entrypoint shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Entry point pseudostate — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `state.flat@1`, `state.composite@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Entry point pseudostate (state.entrypoint) on its own, drawn by the default graph view.
+data demo {
+    object example "Entry point pseudostate" { kind: "state.entrypoint"; }
+}
+
+view picture "Entry point pseudostate" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Exit point pseudostate (`state.exitpoint`)
+
+![The Exit point pseudostate symbol](assets/kinds/state-exitpoint.svg)
+
+**What it looks like.** Drawn as a exitpoint shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Exit point pseudostate — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `state.flat@1`, `state.composite@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Exit point pseudostate (state.exitpoint) on its own, drawn by the default graph view.
+data demo {
+    object example "Exit point pseudostate" { kind: "state.exitpoint"; }
+}
+
+view picture "Exit point pseudostate" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Fork/join synchronization bar (`state.forkjoin`)
+
+![The Fork/join synchronization bar symbol](assets/kinds/state-forkjoin.svg)
+
+**What it looks like.** Drawn as a forkbar shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Fork/join synchronization bar — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `state.flat@1`, `state.composite@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Fork/join synchronization bar (state.forkjoin) on its own, drawn by the default graph view.
+data demo {
+    object example "Fork/join synchronization bar" { kind: "state.forkjoin"; }
+}
+
+view picture "Fork/join synchronization bar" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Terminate pseudostate (`state.terminate`)
+
+![The Terminate pseudostate symbol](assets/kinds/state-terminate.svg)
+
+**What it looks like.** Drawn as a terminate shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Terminate pseudostate — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `state.flat@1`, `state.composite@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Terminate pseudostate (state.terminate) on its own, drawn by the default graph view.
+data demo {
+    object example "Terminate pseudostate" { kind: "state.terminate"; }
+}
+
+view picture "Terminate pseudostate" {
     data: [@demo];
     publication { size: content; }
     legend: off;

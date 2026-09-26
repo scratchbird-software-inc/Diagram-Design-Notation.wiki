@@ -1,6 +1,6 @@
 # Reference — every element kind and relation
 
-This is the complete shelf catalogue of DDN. Every **element kind** (the boxes and symbols you can place — 230 of them) and every **relation** (the lines between them — 124 of them) gets its symbol, a plain-language meaning, the extra information it accepts, and a small example you can paste into the [tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html) as-is.
+This is the complete shelf catalogue of DDN. Every **element kind** (the boxes and symbols you can place — 238 of them) and every **relation** (the lines between them — 124 of them) gets its symbol, a plain-language meaning, the extra information it accepts, and a small example you can paste into the [tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html) as-is.
 
 Why so many kinds? Because a diagram that says *exactly* what a thing is — a queue, not a box labelled "queue-ish" — never needs a footnote. You don't need to know them all. Skim the family that matches your job, steal an example, and come back when you meet something new.
 
@@ -8,7 +8,7 @@ Why so many kinds? Because a diagram that says *exactly* what a thing is — a q
 
 | Page | Kinds |
 | --- | --- |
-| [Concept & model kinds](Ref-Kinds-Concept) | 36 |
+| [Concept & model kinds](Ref-Kinds-Concept) | 44 |
 | [Relational (SQL) kinds](Ref-Kinds-Sql) | 20 |
 | [Data structure kinds](Ref-Kinds-Data) | 29 |
 | [Analytics & reporting kinds](Ref-Kinds-Analytics) | 12 |

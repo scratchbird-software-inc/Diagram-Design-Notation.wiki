@@ -83,6 +83,18 @@ view penalty_box "Two minutes for tripping / states" {
 
 Every symbol on this page (and every variant of it) is explained in the reference: [concept & model kinds](Ref-Kinds-Concept) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
 
+## UML 2.5.1 completeness (uml.statemachine@1, B1-057 / RFC-121)
+
+`uml.statemachine@1` adds the full UML 2.5.1 state-machine surface; `state.flat@1`/`state.composite@1` stay installed unchanged:
+
+- **Activities & internal transitions** — `x_state: { entry, exit, do, internal: […] }` renders the compartment under the state name; activity text is display text, never executed.
+- **Pseudostates** — `state.history_shallow` (H), `state.history_deep` (H*), `state.junction` (dot), `state.choice` (diamond), `state.entrypoint` / `state.exitpoint` (border ring / ring-✕), `state.forkjoin` (bar), `state.terminate` (✕), with endpoint rules (`DDN-PJ161`) and frame-membership checks.
+- **Full transition syntax** — `x_transition: { event, guard, effect }` renders `trigger [guard] / effect`; guards may be strings or lifecycle predicates; time triggers `after(…)`, `at(…)`, `when(…)` (`DDN-PJ162`).
+- **Submachines** — `x_state.submachine: @ref` binds a state to another machine's top state, with «submachine» marking and entry/exit-point binding.
+- Trace evaluation stays `state.flat@1`-only (`DDN-Q005`); executable actions, SCXML and formal conformance remain out of scope.
+
+Worked example: [basics/77-uml-statemachine-complete.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-77-uml-statemachine-complete.svg) ([profile plate](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-statemachine-1.svg)).
+
 ## More like this
 
 - [Flowcharts](Diagrams-Flowcharts) · [Sequence and timing](Diagrams-Sequence) · [Timelines](Diagrams-Timelines) · [Decision tables](Diagrams-Decision-tables)
