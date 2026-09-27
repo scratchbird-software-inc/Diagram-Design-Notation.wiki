@@ -2,7 +2,7 @@
 
 These kinds describe the places where systems *talk*: APIs, endpoints, topics, queues, messages, webhooks. An interface kind is a promise about shape and behaviour, not a running server — deployment is drawn separately with the deployment kinds. Use these for integration diagrams and event-driven designs.
 
-This page lists every **Interface** element kind in DDN — 23 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Interface** element kind in DDN — 25 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Architecture](Diagrams-Architecture) · [Data flow](Diagrams-Data-flow) · [Sequence](Diagrams-Sequence). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -31,6 +31,8 @@ Related diagrams: [Architecture](Diagrams-Architecture) · [Data flow](Diagrams-
 - [Wireframe image placeholder (`ui.image`)](#wireframe-image-placeholder-uiimage)
 - [Wireframe checkbox (`ui.checkbox`)](#wireframe-checkbox-uicheckbox)
 - [Wireframe list (`ui.list`)](#wireframe-list-uilist)
+- [Value type (`sysml.valuetype`)](#value-type-sysmlvaluetype)
+- [Interface block (`sysml.interfaceblock`)](#interface-block-sysmlinterfaceblock)
 
 ---
 
@@ -762,6 +764,70 @@ data demo {
 }
 
 view picture "Wireframe list" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Value type (`sysml.valuetype`)
+
+![The Value type symbol](assets/kinds/sysml-valuetype.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Value type — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `sysml.bdd@1`, `sysml.ibd@1`, `sysml.parametric@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Value type (sysml.valuetype) on its own, drawn by the default graph view.
+data demo {
+    object example "Value type" { kind: "sysml.valuetype"; }
+}
+
+view picture "Value type" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Interface block (`sysml.interfaceblock`)
+
+![The Interface block symbol](assets/kinds/sysml-interfaceblock.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Interface block — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `sysml.bdd@1`, `sysml.ibd@1`, `sysml.parametric@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Interface block (sysml.interfaceblock) on its own, drawn by the default graph view.
+data demo {
+    object example "Interface block" { kind: "sysml.interfaceblock"; }
+}
+
+view picture "Interface block" {
     data: [@demo];
     publication { size: content; }
     legend: off;

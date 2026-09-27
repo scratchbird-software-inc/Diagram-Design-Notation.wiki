@@ -2,7 +2,7 @@
 
 These kinds name the *who and the rules*: organizations, teams, roles, contracts, policies, classifications, entitlements. Governance relations (who owns what, which policy applies where) turn a picture of boxes into a picture of accountability.
 
-This page lists every **Governance** element kind in DDN — 22 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Governance** element kind in DDN — 23 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Matrices](Diagrams-Matrices) · [Architecture](Diagrams-Architecture) · [Trees](Diagrams-Trees). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -30,6 +30,7 @@ Related diagrams: [Matrices](Diagrams-Matrices) · [Architecture](Diagrams-Archi
 - [Business process (`archi.business_process`)](#business-process-archibusiness_process)
 - [Business service (`archi.business_service`)](#business-service-archibusiness_service)
 - [Business interface (`archi.business_interface`)](#business-interface-archibusiness_interface)
+- [Test case (`sysml.testcase`)](#test-case-sysmltestcase)
 
 ---
 
@@ -731,6 +732,38 @@ data demo {
 }
 
 view picture "Business interface" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Test case (`sysml.testcase`)
+
+![The Test case symbol](assets/kinds/sysml-testcase.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Test case — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `sysml.bdd@1`, `sysml.ibd@1`, `sysml.parametric@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Test case (sysml.testcase) on its own, drawn by the default graph view.
+data demo {
+    object example "Test case" { kind: "sysml.testcase"; }
+}
+
+view picture "Test case" {
     data: [@demo];
     publication { size: content; }
     legend: off;

@@ -2,7 +2,7 @@
 
 Dependency relations say *needs*: this report needs that dataset, this service calls that API, this field uses that domain. A dependency does **not** say data moves — that’s what flow relations are for. Dependency lines are dashed with an open arrow, so a reader can tell “talks to” from “sends to” at a glance.
 
-This page lists every **Dependency** relation in DDN — 25 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Dependency** relation in DDN — 33 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Dependency relations end in an **open arrow** — direction of need, read the verb. No cardinality marks. Labels name the nature of the need (“reads schema”, “onboarding queries”).
 
@@ -35,6 +35,14 @@ Dependency relations end in an **open arrow** — direction of need, read the ve
 - [Dependency (`cmmn.dependency`)](#dependency-cmmndependency)
 - [Uses / interacts with (`c4.rel`)](#uses-/-interacts-with-c4rel)
 - [Data association (`bpmn.association`)](#data-association-bpmnassociation)
+- [«deriveReqt» (`sysml.derive`)](#«derivereqt»-sysmlderive)
+- [«satisfy» (`sysml.satisfy`)](#«satisfy»-sysmlsatisfy)
+- [«verify» (`sysml.verify`)](#«verify»-sysmlverify)
+- [«refine» (`sysml.refine`)](#«refine»-sysmlrefine)
+- [«trace» (`sysml.trace`)](#«trace»-sysmltrace)
+- [«copy» (`sysml.copy`)](#«copy»-sysmlcopy)
+- [«master» (`sysml.master`)](#«master»-sysmlmaster)
+- [«allocate» (`sysml.allocate`)](#«allocate»-sysmlallocate)
 
 ---
 
@@ -790,6 +798,246 @@ data demo {
 }
 
 view picture "Data association" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «deriveReqt» (`sysml.derive`)
+
+![What the “«deriveReqt»” line looks like](assets/relations/sysml-derive.svg)
+
+**What it means.** «deriveReqt». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «deriveReqt» (sysml.derive) between two elements.
+data demo {
+    object from_side "From" { kind: "req.requirement"; x_diagram: { code: "REQ-1"; text: "The pump shall sustain rated flow." };}
+    object to_side "To" { kind: "req.requirement"; x_diagram: { code: "REQ-2"; text: "The pump shall reach rated flow in 500 ms." };}
+    relation shows "«deriveReqt»" @from_side -> @to_side {
+        kind: "sysml.derive";
+    }
+}
+
+view picture "«deriveReqt»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «satisfy» (`sysml.satisfy`)
+
+![What the “«satisfy»” line looks like](assets/relations/sysml-satisfy.svg)
+
+**What it means.** «satisfy». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «satisfy» (sysml.satisfy) between two elements.
+data demo {
+    object from_side "From" { kind: "sysml.block"; }
+    object to_side "To" { kind: "req.requirement"; x_diagram: { code: "REQ-2"; text: "The pump shall sustain rated flow." };}
+    relation shows "«satisfy»" @from_side -> @to_side {
+        kind: "sysml.satisfy";
+    }
+}
+
+view picture "«satisfy»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «verify» (`sysml.verify`)
+
+![What the “«verify»” line looks like](assets/relations/sysml-verify.svg)
+
+**What it means.** «verify». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «verify» (sysml.verify) between two elements.
+data demo {
+    object from_side "From" { kind: "sysml.testcase"; }
+    object to_side "To" { kind: "req.requirement"; x_diagram: { code: "REQ-2"; text: "The pump shall sustain rated flow." };}
+    relation shows "«verify»" @from_side -> @to_side {
+        kind: "sysml.verify";
+    }
+}
+
+view picture "«verify»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «refine» (`sysml.refine`)
+
+![What the “«refine»” line looks like](assets/relations/sysml-refine.svg)
+
+**What it means.** «refine». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «refine» (sysml.refine) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "«refine»" @from_side -> @to_side {
+        kind: "sysml.refine";
+    }
+}
+
+view picture "«refine»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «trace» (`sysml.trace`)
+
+![What the “«trace»” line looks like](assets/relations/sysml-trace.svg)
+
+**What it means.** «trace». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «trace» (sysml.trace) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "«trace»" @from_side -> @to_side {
+        kind: "sysml.trace";
+    }
+}
+
+view picture "«trace»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «copy» (`sysml.copy`)
+
+![What the “«copy»” line looks like](assets/relations/sysml-copy.svg)
+
+**What it means.** «copy». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «copy» (sysml.copy) between two elements.
+data demo {
+    object from_side "From" { kind: "req.requirement"; x_diagram: { code: "REQ-1"; text: "The pump shall sustain rated flow." };}
+    object to_side "To" { kind: "req.requirement"; x_diagram: { code: "REQ-2"; text: "The pump shall sustain rated flow." };}
+    relation shows "«copy»" @from_side -> @to_side {
+        kind: "sysml.copy";
+    }
+}
+
+view picture "«copy»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «master» (`sysml.master`)
+
+![What the “«master»” line looks like](assets/relations/sysml-master.svg)
+
+**What it means.** «master». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «master» (sysml.master) between two elements.
+data demo {
+    object from_side "From" { kind: "req.requirement"; x_diagram: { code: "REQ-1"; text: "The pump shall sustain rated flow." };}
+    object to_side "To" { kind: "req.requirement"; x_diagram: { code: "REQ-2"; text: "The pump shall sustain rated flow." };}
+    relation shows "«master»" @from_side -> @to_side {
+        kind: "sysml.master";
+    }
+}
+
+view picture "«master»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «allocate» (`sysml.allocate`)
+
+![What the “«allocate»” line looks like](assets/relations/sysml-allocate.svg)
+
+**What it means.** «allocate». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «allocate» (sysml.allocate) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "«allocate»" @from_side -> @to_side {
+        kind: "sysml.allocate";
+    }
+}
+
+view picture "«allocate»" {
     data: [@demo];
     publication { size: content; }
     legend: off;
