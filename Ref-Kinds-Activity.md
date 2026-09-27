@@ -2,7 +2,7 @@
 
 These kinds describe *doing*: activities, pipelines, jobs, runs, schedules — and the classic flowchart shapes (start, process, decision) that profiles like `flow.basic@1` dress up. Use them whenever the diagram tells a story in time: steps, hand-offs, branches, retries.
 
-This page lists every **Activity** element kind in DDN — 33 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Activity** element kind in DDN — 38 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Diagrams-Flowcharts-Decisions) · [Data flow](Diagrams-Data-flow) · [Architecture](Diagrams-Architecture). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -33,6 +33,11 @@ Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Di
 - [Annotation (`flow.annotation`)](#annotation-flowannotation)
 - [Storage (`flow.storage`)](#storage-flowstorage)
 - [Fork / join (`flow.forkjoin`)](#fork-/-join-flowforkjoin)
+- [Merge (`flow.merge`)](#merge-flowmerge)
+- [Send signal (`flow.sendsignal`)](#send-signal-flowsendsignal)
+- [Accept signal (`flow.acceptsignal`)](#accept-signal-flowacceptsignal)
+- [Time event (`flow.timeevent`)](#time-event-flowtimeevent)
+- [Flow final (`flow.flowfinal`)](#flow-final-flowflowfinal)
 - [System (`c4.system`)](#system-c4system)
 - [Container (app/service) (`c4.container`)](#container-app/service-c4container)
 - [Function (`epk.function`)](#function-epkfunction)
@@ -836,6 +841,166 @@ data demo {
 }
 
 view picture "Fork / join" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Merge (`flow.merge`)
+
+![The Merge symbol](assets/kinds/flow-merge.svg)
+
+**What it looks like.** Drawn as a diamond. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Merge — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Merge (flow.merge) on its own, drawn by the default graph view.
+data demo {
+    object example "Merge" { kind: "flow.merge"; }
+}
+
+view picture "Merge" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Send signal (`flow.sendsignal`)
+
+![The Send signal symbol](assets/kinds/flow-sendsignal.svg)
+
+**What it looks like.** Drawn as a sendpent shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Send signal — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Send signal (flow.sendsignal) on its own, drawn by the default graph view.
+data demo {
+    object example "Send signal" { kind: "flow.sendsignal"; }
+}
+
+view picture "Send signal" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Accept signal (`flow.acceptsignal`)
+
+![The Accept signal symbol](assets/kinds/flow-acceptsignal.svg)
+
+**What it looks like.** Drawn as a acceptpent shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Accept signal — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Accept signal (flow.acceptsignal) on its own, drawn by the default graph view.
+data demo {
+    object example "Accept signal" { kind: "flow.acceptsignal"; }
+}
+
+view picture "Accept signal" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Time event (`flow.timeevent`)
+
+![The Time event symbol](assets/kinds/flow-timeevent.svg)
+
+**What it looks like.** Drawn as a hourglass shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Time event — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Time event (flow.timeevent) on its own, drawn by the default graph view.
+data demo {
+    object example "Time event" { kind: "flow.timeevent"; }
+}
+
+view picture "Time event" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Flow final (`flow.flowfinal`)
+
+![The Flow final symbol](assets/kinds/flow-flowfinal.svg)
+
+**What it looks like.** Drawn as a flowfinal shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Flow final — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Flow final (flow.flowfinal) on its own, drawn by the default graph view.
+data demo {
+    object example "Flow final" { kind: "flow.flowfinal"; }
+}
+
+view picture "Flow final" {
     data: [@demo];
     publication { size: content; }
     legend: off;

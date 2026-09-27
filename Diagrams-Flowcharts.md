@@ -95,6 +95,19 @@ The `profile: "flow.basic@1"` line is what makes it a proper flowchart — the r
 
 Every symbol on this page (and every variant of it) is explained in the reference: [activity & process kinds](Ref-Kinds-Activity) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
 
+## UML activity diagrams (uml.activity@2, B1-060 / RFC-124)
+
+`uml.activity@2` adds the full UML 2.5.1 activity surface; `uml.activity@1` stays installed unchanged:
+
+- **Decision vs merge** — `flow.merge` is a separate diamond (≥2 in, exactly 1 out; `DDN-PJ167`); decisions keep named branches.
+- **Pins** — ports on actions with `x_pin: { set, streaming }`: attached pins draw at edge endpoints, border pins draw unattached, streaming pins filled, parameter-set names beside.
+- **Signals & time** — `flow.sendsignal` (convex pentagon), `flow.acceptsignal` (concave pentagon), `flow.timeevent` (hourglass).
+- **Flow final** — `flow.flowfinal` (⊗) distinct from the activity final.
+- **Interruptible regions** — frames with `x_interruptible: true` (dashed roundrect); interrupting edges (`x_interrupt: true`) and exception handlers (`x_exception: true`) draw as lightning bolts.
+- **Structured/expansion regions** — frames with `x_structured: { mode: structured|iterative|parallel }` («mode» keyword); connector circles are the existing `flow.connector`.
+
+Worked example: [basics/80-uml-activity.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-80-uml-activity.svg) ([profile plate](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-2.svg)).
+
 ## More like this
 
 - [ER diagrams](Diagrams-ERD) · [Charts](Diagrams-Charts)
