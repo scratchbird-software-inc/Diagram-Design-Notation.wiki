@@ -94,6 +94,8 @@ Every symbol on this page (and every variant of it) is explained in the referenc
 
 ## More like this
 
+- **[BPMN — all four families](Diagrams-BPMN)**
+
 - [Flowcharts (basics)](Diagrams-Flowcharts) · [State machines](Diagrams-States) · [Decision tables](Diagrams-Decision-tables) · [Data flow diagrams](Diagrams-Data-flow)
 
 ---

@@ -110,6 +110,8 @@ Worked example: [basics/80-uml-activity.ddn](https://scratchbird-software-inc.gi
 
 ## More like this
 
+- **[BPMN — all four families](Diagrams-BPMN)**
+
 - **[UML — all fourteen families](Diagrams-UML)** · [What DDN doesn't do with UML yet](UML-not-supported)
 
 - [ER diagrams](Diagrams-ERD) · [Charts](Diagrams-Charts)

@@ -1,6 +1,6 @@
 # Reference — every element kind and relation
 
-This is the complete shelf catalogue of DDN. Every **element kind** (the boxes and symbols you can place — 250 of them) and every **relation** (the lines between them — 136 of them) gets its symbol, a plain-language meaning, the extra information it accepts, and a small example you can paste into the [tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html) as-is.
+This is the complete shelf catalogue of DDN. Every **element kind** (the boxes and symbols you can place — 260 of them) and every **relation** (the lines between them — 138 of them) gets its symbol, a plain-language meaning, the extra information it accepts, and a small example you can paste into the [tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html) as-is.
 
 Why so many kinds? Because a diagram that says *exactly* what a thing is — a queue, not a box labelled "queue-ish" — never needs a footnote. You don't need to know them all. Skim the family that matches your job, steal an example, and come back when you meet something new.
 
@@ -10,10 +10,10 @@ Why so many kinds? Because a diagram that says *exactly* what a thing is — a q
 | --- | --- |
 | [Concept & model kinds](Ref-Kinds-Concept) | 51 |
 | [Relational (SQL) kinds](Ref-Kinds-Sql) | 20 |
-| [Data structure kinds](Ref-Kinds-Data) | 29 |
+| [Data structure kinds](Ref-Kinds-Data) | 33 |
 | [Analytics & reporting kinds](Ref-Kinds-Analytics) | 12 |
 | [Interface & messaging kinds](Ref-Kinds-Interface) | 23 |
-| [Activity & process kinds](Ref-Kinds-Activity) | 38 |
+| [Activity & process kinds](Ref-Kinds-Activity) | 44 |
 | [Namespace & catalog kinds](Ref-Kinds-Namespace) | 8 |
 | [Deployment & infrastructure kinds](Ref-Kinds-Deployment) | 20 |
 | [Distribution & replication kinds](Ref-Kinds-Distribution) | 10 |
@@ -25,9 +25,9 @@ Why so many kinds? Because a diagram that says *exactly* what a thing is — a q
 
 | Page | Relations |
 | --- | --- |
-| [Structural relations](Ref-Relations-Structural) | 26 |
+| [Structural relations](Ref-Relations-Structural) | 27 |
 | [Flow (data movement) relations](Ref-Relations-Flow) | 20 |
-| [Dependency & reference relations](Ref-Relations-Dependency) | 23 |
+| [Dependency & reference relations](Ref-Relations-Dependency) | 24 |
 | [Mapping & representation relations](Ref-Relations-Mapping) | 16 |
 | [Control & orchestration relations](Ref-Relations-Control) | 18 |
 | [Lineage & derivation relations](Ref-Relations-Lineage) | 11 |

@@ -2,7 +2,7 @@
 
 These kinds describe how data is *shaped* — records, documents, arrays, maps, time series, files, buckets. They sit between the business concepts and any one database: a `record` shape can be true of a JSON payload, a table row and a message all at once. Reach for these when the question is "what does this data look like?"
 
-This page lists every **Data** element kind in DDN — 29 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Data** element kind in DDN — 33 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [ERD](Diagrams-ERD) · [Data flow](Diagrams-Data-flow). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -37,6 +37,10 @@ Related diagrams: [ERD](Diagrams-ERD) · [Data flow](Diagrams-Data-flow). The re
 - [External participant (`dfd.external`)](#external-participant-dfdexternal)
 - [Object node (`flow.objectnode`)](#object-node-flowobjectnode)
 - [Data store (`c4.store`)](#data-store-c4store)
+- [Data object (`flow.dataobject`)](#data-object-flowdataobject)
+- [Data input (`flow.datainput`)](#data-input-flowdatainput)
+- [Data output (`flow.dataoutput`)](#data-output-flowdataoutput)
+- [Data store (`flow.datastore`)](#data-store-flowdatastore)
 
 ---
 
@@ -957,6 +961,134 @@ module "wiki.ref.kinds";
 // One Data store (c4.store) on its own, drawn by the default graph view.
 data demo {
     object example "Data store" { kind: "c4.store"; }
+}
+
+view picture "Data store" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Data object (`flow.dataobject`)
+
+![The Data object symbol](assets/kinds/flow-dataobject.svg)
+
+**What it looks like.** Drawn as a dataobject shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Data object — a data kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Data object (flow.dataobject) on its own, drawn by the default graph view.
+data demo {
+    object example "Data object" { kind: "flow.dataobject"; }
+}
+
+view picture "Data object" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Data input (`flow.datainput`)
+
+![The Data input symbol](assets/kinds/flow-datainput.svg)
+
+**What it looks like.** Drawn as a datainput shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Data input — a data kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Data input (flow.datainput) on its own, drawn by the default graph view.
+data demo {
+    object example "Data input" { kind: "flow.datainput"; }
+}
+
+view picture "Data input" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Data output (`flow.dataoutput`)
+
+![The Data output symbol](assets/kinds/flow-dataoutput.svg)
+
+**What it looks like.** Drawn as a dataoutput shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Data output — a data kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Data output (flow.dataoutput) on its own, drawn by the default graph view.
+data demo {
+    object example "Data output" { kind: "flow.dataoutput"; }
+}
+
+view picture "Data output" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Data store (`flow.datastore`)
+
+![The Data store symbol](assets/kinds/flow-datastore.svg)
+
+**What it looks like.** Drawn as a database cylinder. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Data store — a data kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Data store (flow.datastore) on its own, drawn by the default graph view.
+data demo {
+    object example "Data store" { kind: "flow.datastore"; }
 }
 
 view picture "Data store" {

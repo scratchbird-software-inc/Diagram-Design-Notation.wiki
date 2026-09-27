@@ -35,6 +35,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | Put a diagram in my docs, slides, or wiki | [Sharing and exporting](Guide-Sharing-and-exporting) |
 | Learn what an ER diagram is really for | [ER diagrams](Diagrams-ERD) |
 | See the full UML 2.5.1 coverage (all 14 families) | [UML diagrams](Diagrams-UML) · [exclusions](UML-not-supported) |
+| Draw BPMN 2.0.2 (process, collaboration, choreography, conversation) | [BPMN diagrams](Diagrams-BPMN) |
 | Learn when a flowchart is the right choice | [Flowcharts](Diagrams-Flowcharts) |
 | Turn numbers into bar, line, or pie charts | [Charts](Diagrams-Charts) |
 | Find the right diagram type for my job | [All 98 profiles](Ref-Diagram-types) |

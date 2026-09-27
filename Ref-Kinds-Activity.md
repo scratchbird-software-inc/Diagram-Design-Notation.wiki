@@ -2,7 +2,7 @@
 
 These kinds describe *doing*: activities, pipelines, jobs, runs, schedules — and the classic flowchart shapes (start, process, decision) that profiles like `flow.basic@1` dress up. Use them whenever the diagram tells a story in time: steps, hand-offs, branches, retries.
 
-This page lists every **Activity** element kind in DDN — 38 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Activity** element kind in DDN — 44 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Diagrams-Flowcharts-Decisions) · [Data flow](Diagrams-Data-flow) · [Architecture](Diagrams-Architecture). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -42,6 +42,12 @@ Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Di
 - [Container (app/service) (`c4.container`)](#container-app/service-c4container)
 - [Function (`epk.function`)](#function-epkfunction)
 - [Gateway (`flow.gateway`)](#gateway-flowgateway)
+- [Intermediate event (`flow.intermediate`)](#intermediate-event-flowintermediate)
+- [Group (`flow.group`)](#group-flowgroup)
+- [Choreography task (`flow.choreotask`)](#choreography-task-flowchoreotask)
+- [Conversation (`flow.conversation`)](#conversation-flowconversation)
+- [Sub-conversation (`flow.subconversation`)](#sub-conversation-flowsubconversation)
+- [Call conversation (`flow.callconversation`)](#call-conversation-flowcallconversation)
 - [Case stage (`cmmn.stage`)](#case-stage-cmmnstage)
 - [Case milestone (`cmmn.milestone`)](#case-milestone-cmmnmilestone)
 - [Case sentry (`cmmn.sentry`)](#case-sentry-cmmnsentry)
@@ -1129,6 +1135,198 @@ data demo {
 }
 
 view picture "Gateway" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Intermediate event (`flow.intermediate`)
+
+![The Intermediate event symbol](assets/kinds/flow-intermediate.svg)
+
+**What it looks like.** Drawn as a intermediate shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Intermediate event — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Intermediate event (flow.intermediate) on its own, drawn by the default graph view.
+data demo {
+    object example "Intermediate event" { kind: "flow.intermediate"; }
+}
+
+view picture "Intermediate event" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Group (`flow.group`)
+
+![The Group symbol](assets/kinds/flow-group.svg)
+
+**What it looks like.** Drawn as a groupbox shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Group — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Group (flow.group) on its own, drawn by the default graph view.
+data demo {
+    object example "Group" { kind: "flow.group"; }
+}
+
+view picture "Group" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Choreography task (`flow.choreotask`)
+
+![The Choreography task symbol](assets/kinds/flow-choreotask.svg)
+
+**What it looks like.** Drawn as a choreotask shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Choreography task — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Choreography task (flow.choreotask) on its own, drawn by the default graph view.
+data demo {
+    object example "Choreography task" { kind: "flow.choreotask"; }
+}
+
+view picture "Choreography task" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Conversation (`flow.conversation`)
+
+![The Conversation symbol](assets/kinds/flow-conversation.svg)
+
+**What it looks like.** Drawn as a hexagon. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Conversation — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Conversation (flow.conversation) on its own, drawn by the default graph view.
+data demo {
+    object example "Conversation" { kind: "flow.conversation"; }
+}
+
+view picture "Conversation" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Sub-conversation (`flow.subconversation`)
+
+![The Sub-conversation symbol](assets/kinds/flow-subconversation.svg)
+
+**What it looks like.** Drawn as a hexagon. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Sub-conversation — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Sub-conversation (flow.subconversation) on its own, drawn by the default graph view.
+data demo {
+    object example "Sub-conversation" { kind: "flow.subconversation"; }
+}
+
+view picture "Sub-conversation" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Call conversation (`flow.callconversation`)
+
+![The Call conversation symbol](assets/kinds/flow-callconversation.svg)
+
+**What it looks like.** Drawn as a hexagon. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Call conversation — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Call conversation (flow.callconversation) on its own, drawn by the default graph view.
+data demo {
+    object example "Call conversation" { kind: "flow.callconversation"; }
+}
+
+view picture "Call conversation" {
     data: [@demo];
     publication { size: content; }
     legend: off;
