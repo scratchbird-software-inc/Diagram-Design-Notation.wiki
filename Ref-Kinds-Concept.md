@@ -2,7 +2,7 @@
 
 These kinds are for the *meaning* layer — the business ideas a diagram talks about, before anybody decides how to store or build them. Use them when the argument is "what do we mean by a customer?" rather than "which table is that in?". A concept diagram stays true even when the database underneath changes, which is exactly why you would draw one.
 
-This page lists every **Concept** element kind in DDN — 44 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Concept** element kind in DDN — 48 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [ERD](Diagrams-ERD) · [ERD Notation](Diagrams-ERD-Notation) · [Fishbone](Diagrams-Fishbone) · [States](Diagrams-States) · [Decision tables](Diagrams-Decision-tables). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -25,6 +25,10 @@ Related diagrams: [ERD](Diagrams-ERD) · [ERD Notation](Diagrams-ERD-Notation) �
 - [Enumeration (`uml.enumeration`)](#enumeration-umlenumeration)
 - [Package (`uml.package`)](#package-umlpackage)
 - [Component (`uml.component`)](#component-umlcomponent)
+- [Node (`uml.node`)](#node-umlnode)
+- [Device (`uml.device`)](#device-umldevice)
+- [Execution environment (`uml.executionenv`)](#execution-environment-umlexecutionenv)
+- [Artifact (`uml.artifact`)](#artifact-umlartifact)
 - [Actor (`uml.actor`)](#actor-umlactor)
 - [Use case (`uml.usecase`)](#use-case-umlusecase)
 - [Entity (`chen.entity`)](#entity-chenentity)
@@ -447,7 +451,7 @@ view picture "Business identity definition" {
 
 **What it represents.** Class — a concept kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.usecase@1`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
 
 **What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
 
@@ -479,7 +483,7 @@ view picture "Class" {
 
 **What it represents.** Interface — a concept kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.usecase@1`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
 
 **What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
 
@@ -511,7 +515,7 @@ view picture "Interface" {
 
 **What it represents.** Enumeration — a concept kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.usecase@1`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
 
 **What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
 
@@ -543,7 +547,7 @@ view picture "Enumeration" {
 
 **What it represents.** Package — a concept kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.usecase@1`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
 
 **What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
 
@@ -575,7 +579,7 @@ view picture "Package" {
 
 **What it represents.** Component — a concept kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.usecase@1`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
 
 **What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
 
@@ -599,6 +603,134 @@ view picture "Component" {
 }
 ```
 
+### Node (`uml.node`)
+
+![The Node symbol](assets/kinds/uml-node.svg)
+
+**What it looks like.** Drawn as a node3d shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Node — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Node (uml.node) on its own, drawn by the default graph view.
+data demo {
+    object example "Node" { kind: "uml.node"; }
+}
+
+view picture "Node" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Device (`uml.device`)
+
+![The Device symbol](assets/kinds/uml-device.svg)
+
+**What it looks like.** Drawn as a node3d shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Device — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Device (uml.device) on its own, drawn by the default graph view.
+data demo {
+    object example "Device" { kind: "uml.device"; }
+}
+
+view picture "Device" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Execution environment (`uml.executionenv`)
+
+![The Execution environment symbol](assets/kinds/uml-executionenv.svg)
+
+**What it looks like.** Drawn as a node3d shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Execution environment — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Execution environment (uml.executionenv) on its own, drawn by the default graph view.
+data demo {
+    object example "Execution environment" { kind: "uml.executionenv"; }
+}
+
+view picture "Execution environment" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Artifact (`uml.artifact`)
+
+![The Artifact symbol](assets/kinds/uml-artifact.svg)
+
+**What it looks like.** Drawn as a artifact shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Artifact — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Artifact (uml.artifact) on its own, drawn by the default graph view.
+data demo {
+    object example "Artifact" { kind: "uml.artifact"; }
+}
+
+view picture "Artifact" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
 ### Actor (`uml.actor`)
 
 ![The Actor symbol](assets/kinds/uml-actor.svg)
@@ -607,7 +739,7 @@ view picture "Component" {
 
 **What it represents.** Actor — a concept kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.usecase@1`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
 
 **What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
 
@@ -639,7 +771,7 @@ view picture "Actor" {
 
 **What it represents.** Use case — a concept kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.usecase@1`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
 
 **What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
 
@@ -1247,7 +1379,7 @@ view picture "Decision rule" {
 
 **What it represents.** Use-case subject — a concept kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.usecase@1`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
 
 **What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
 

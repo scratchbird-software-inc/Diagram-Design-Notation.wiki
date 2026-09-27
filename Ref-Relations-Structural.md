@@ -2,7 +2,7 @@
 
 Structural relations say two *things* belong together: a purchase belongs to a customer, a wheel is part of a car, a savings account is a kind of account. Nothing moves along these lines — they state how the world is arranged. This is the only relation family that may carry **cardinality marks** (crow’s feet, bars and circles) at its ends.
 
-This page lists every **Structural** relation in DDN — 21 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Structural** relation in DDN — 22 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Structural relations accept the participation marks `one`, `zeroone`, `many`, `zeromany` (crow’s-foot cardinality), plus `diamond` (containment — the diamond sits at the *container* end) and `triangle` (points at the more general type). Set them with `source_mark:` / `target_mark:`. Any other mark on a structural relation is an error (DDN114), and these marks on any *other* family are an error too.
 
@@ -23,6 +23,7 @@ Structural relations accept the participation marks `one`, `zeroone`, `many`, `z
 - [Generalization (`uml.generalization`)](#generalization-umlgeneralization)
 - [Provided interface (`uml.provided`)](#provided-interface-umlprovided)
 - [Required interface (`uml.required`)](#required-interface-umlrequired)
+- [Communication path (`uml.commpath`)](#communication-path-umlcommpath)
 - [Participates in (`uml.uses`)](#participates-in-umluses)
 - [Responsibility assignment (`analysis.assignment`)](#responsibility-assignment-analysisassignment)
 - [Data access (`analysis.access`)](#data-access-analysisaccess)
@@ -468,6 +469,40 @@ data demo {
 }
 
 view picture "Required interface" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Communication path (`uml.commpath`)
+
+![What the “Communication path” line looks like](assets/relations/uml-commpath.svg)
+
+**What it means.** Connects. It has no arrowheads — the relation is symmetric in meaning; the label does the talking.
+
+**Endpoint options.** The example shows crow’s-foot marks (`zeromany` on the source, `one` on the target). Swap in `one`, `zeroone`, `many`, or use `diamond`/`triangle` for containment and generalization.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Communication path (uml.commpath) between two elements.
+data demo {
+    object from_side "From" { kind: "uml.node"; }
+    object to_side "To" { kind: "uml.node"; }
+    relation shows "Communication path" @from_side -> @to_side {
+        kind: "uml.commpath";
+        source_mark: zeromany;
+        target_mark: one;
+    }
+}
+
+view picture "Communication path" {
     data: [@demo];
     publication { size: content; }
     legend: off;

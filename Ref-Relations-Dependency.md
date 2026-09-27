@@ -2,7 +2,7 @@
 
 Dependency relations say *needs*: this report needs that dataset, this service calls that API, this field uses that domain. A dependency does **not** say data moves — that’s what flow relations are for. Dependency lines are dashed with an open arrow, so a reader can tell “talks to” from “sends to” at a glance.
 
-This page lists every **Dependency** relation in DDN — 16 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Dependency** relation in DDN — 18 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Dependency relations end in an **open arrow** — direction of need, read the verb. No cardinality marks. Labels name the nature of the need (“reads schema”, “onboarding queries”).
 
@@ -19,6 +19,8 @@ Dependency relations end in an **open arrow** — direction of need, read the ve
 - [aliases (`aliases`)](#aliases-aliases)
 - [enforces constraint on (`enforces`)](#enforces-constraint-on-enforces)
 - [Realization (`uml.realization`)](#realization-umlrealization)
+- [«deploy» (`uml.deploy`)](#«deploy»-umldeploy)
+- [«manifest» (`uml.manifest`)](#«manifest»-umlmanifest)
 - [Dependency (`uml.dependency`)](#dependency-umldependency)
 - [«include» (`uml.include`)](#«include»-umlinclude)
 - [«extend» (`uml.extend`)](#«extend»-umlextend)
@@ -291,6 +293,66 @@ data demo {
 }
 
 view picture "Realization" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «deploy» (`uml.deploy`)
+
+![What the “«deploy»” line looks like](assets/relations/uml-deploy.svg)
+
+**What it means.** Deploys. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «deploy» (uml.deploy) between two elements.
+data demo {
+    object from_side "From" { kind: "uml.artifact"; }
+    object to_side "To" { kind: "uml.node"; }
+    relation shows "«deploy»" @from_side -> @to_side {
+        kind: "uml.deploy";
+    }
+}
+
+view picture "«deploy»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «manifest» (`uml.manifest`)
+
+![What the “«manifest»” line looks like](assets/relations/uml-manifest.svg)
+
+**What it means.** Manifests. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «manifest» (uml.manifest) between two elements.
+data demo {
+    object from_side "From" { kind: "uml.artifact"; }
+    object to_side "To" { kind: "uml.artifact"; }
+    relation shows "«manifest»" @from_side -> @to_side {
+        kind: "uml.manifest";
+    }
+}
+
+view picture "«manifest»" {
     data: [@demo];
     publication { size: content; }
     legend: off;

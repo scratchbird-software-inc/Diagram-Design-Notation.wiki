@@ -92,6 +92,17 @@ view container "Shop / containers" {
 
 Every symbol on this page (and every variant of it) is explained in the reference: [activity & process kinds](Ref-Kinds-Activity) · [interface & messaging kinds](Ref-Kinds-Interface) · [governance & responsibility kinds](Ref-Kinds-Governance) · [namespace & catalog kinds](Ref-Kinds-Namespace) · [dependency relations](Ref-Relations-Dependency) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
 
+## Deployment diagrams (uml.deployment@1, B1-058 / RFC-122)
+
+The `uml.deployment@1` profile covers UML 2.5.1 deployment diagrams:
+
+- **Nodes** — `uml.node`, `uml.device` («device»), `uml.executionenv` («execution environment»), drawn as 3D boxes; nodes nest inside nodes via frames scoped to the enclosing node.
+- **Artifacts** — `uml.artifact` («artifact», dog-eared document); deployed components come from the `uml.component` vocabulary.
+- **Dependencies** — `uml.deploy` and `uml.manifest` (dashed «deploy»/«manifest» arrows; endpoint contracts require node-kind deploy targets and artifact manifest sources, DDN102).
+- **Communication paths** — `uml.commpath`, solid links between nodes with RFC-119 multiplicity end labels (qualifiers stay association-only, `DDN-PJ164`).
+
+Worked example: [basics/78-uml-deployment.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-78-uml-deployment.svg) ([profile plate](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-deployment-1.svg)). Out of scope: middleware-specific deployment models, artifact content descriptors, topology discovery.
+
 ## More like this
 
 - [Architecture — deployment and isometric](Diagrams-Architecture-Advanced) · [Data flow diagrams](Diagrams-Data-flow) · [Networks](Diagrams-Networks) · [Sequence diagrams](Diagrams-Sequence)
