@@ -129,6 +129,14 @@ Every symbol on this page (and every variant of it) is explained in the referenc
 
 Worked example: [basics/76-uml-sequence-complete.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-76-uml-sequence-complete.svg) ([profile plate](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-sequence-2.svg)). Deferred per RFC-120: region-local independent lifelines inside `par`, protocol verification, XMI.
 
+## Communication, timing & interaction overview updates (B1-061 / RFC-125)
+
+- **uml.communication@2** — combined fragments (`x_fragment` frames with operator pentagon over message routes) and `{…}` time/duration constraints beside message labels (DDN-PJ172).
+- **uml.timing@2** — duration/slew annotations on states, `x_timeconstraint` constraints under lifelines, state compaction, and `uml.message` arrows between lifelines at `x_message.at` (DDN-PJ173).
+- **uml.interaction_overview@2** — referenced interactions expand inline in the node; interaction-use gates/arguments via `x_use` (DDN-PJ174).
+
+Worked example: [basics/81-uml-remainder.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-81-uml-remainder.svg).
+
 ## More like this
 
 - [Flowcharts](Diagrams-Flowcharts) · [State machines](Diagrams-States) · [Timelines and gantt](Diagrams-Timelines) · [Data flow diagrams](Diagrams-Data-flow)

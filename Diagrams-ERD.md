@@ -122,6 +122,10 @@ The profile `erd.crowfoot@1` is what turns plain boxes into an ERD — it requir
 
 Every symbol on this page (and every variant of it) is explained in the reference: [concept & model kinds](Ref-Kinds-Concept) · [relational (SQL) kinds](Ref-Kinds-Sql) · [data structure kinds](Ref-Kinds-Data) · [namespace & catalog kinds](Ref-Kinds-Namespace) · [structural relations (cardinality marks)](Ref-Relations-Structural) · [mapping & representation relations](Ref-Relations-Mapping) — or browse the [full element & relation catalogue](Ref-Element-reference).
 
+## Object diagrams at uml.object@2 (B1-061 / RFC-125)
+
+Instance titles (`name : Classifier`) render underlined; slot values are datatype-checked against the classifier (DDN-PJ170); instance links use the new `uml.link` relation with multiplicity end labels. Worked example: [basics/81-uml-remainder.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-81-uml-remainder.svg).
+
 ## More like this
 
 - [Flowcharts](Diagrams-Flowcharts) · [Charts](Diagrams-Charts)

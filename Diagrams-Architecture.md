@@ -116,6 +116,10 @@ The `uml.composite@1` profile covers UML 2.5.1 component and composite-structure
 
 Worked example: [basics/79-uml-composite.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-79-uml-composite.svg) ([profile plate](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-composite-1.svg)). Out of scope: port protocol state machines, interface type-checking of assembly pairings.
 
+## Package & profile diagrams (B1-061 / RFC-125)
+
+Package dependencies — `uml.import` («import»), `uml.access` («access»), `uml.merge` («merge») — land on the structure vocabulary, with packaged-element visibility (`x_pack: { visibility }` → +/− prefixes, DDN-PJ171). The `uml.profile@1` profile covers UML profile diagrams: `uml.metaclass` / `uml.stereotype` classifiers, `uml.extension` (filled-triangle arrow) and `uml.application` («apply»). Worked example: [basics/81-uml-remainder.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-81-uml-remainder.svg).
+
 ## More like this
 
 - [Architecture — deployment and isometric](Diagrams-Architecture-Advanced) · [Data flow diagrams](Diagrams-Data-flow) · [Networks](Diagrams-Networks) · [Sequence diagrams](Diagrams-Sequence)
