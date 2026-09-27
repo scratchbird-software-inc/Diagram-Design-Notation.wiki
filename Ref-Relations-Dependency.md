@@ -2,7 +2,7 @@
 
 Dependency relations say *needs*: this report needs that dataset, this service calls that API, this field uses that domain. A dependency does **not** say data moves — that’s what flow relations are for. Dependency lines are dashed with an open arrow, so a reader can tell “talks to” from “sends to” at a glance.
 
-This page lists every **Dependency** relation in DDN — 24 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Dependency** relation in DDN — 25 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Dependency relations end in an **open arrow** — direction of need, read the verb. No cardinality marks. Labels name the nature of the need (“reads schema”, “onboarding queries”).
 
@@ -32,6 +32,7 @@ Dependency relations end in an **open arrow** — direction of need, read the ve
 - [Satisfies (`req.satisfies`)](#satisfies-reqsatisfies)
 - [Verifies (`req.verifies`)](#verifies-reqverifies)
 - [Derived from (`req.derives`)](#derived-from-reqderives)
+- [Dependency (`cmmn.dependency`)](#dependency-cmmndependency)
 - [Uses / interacts with (`c4.rel`)](#uses-/-interacts-with-c4rel)
 - [Data association (`bpmn.association`)](#data-association-bpmnassociation)
 
@@ -699,6 +700,36 @@ data demo {
 }
 
 view picture "Derived from" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Dependency (`cmmn.dependency`)
+
+![What the “Dependency” line looks like](assets/relations/cmmn-dependency.svg)
+
+**What it means.** Depends. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Dependency (cmmn.dependency) between two elements.
+data demo {
+    object from_side "From" { kind: "cmmn.task"; }
+    object to_side "To" { kind: "cmmn.task"; }
+    relation shows "Dependency" @from_side -> @to_side {
+        kind: "cmmn.dependency";
+    }
+}
+
+view picture "Dependency" {
     data: [@demo];
     publication { size: content; }
     legend: off;

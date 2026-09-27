@@ -2,7 +2,7 @@
 
 These kinds describe *doing*: activities, pipelines, jobs, runs, schedules — and the classic flowchart shapes (start, process, decision) that profiles like `flow.basic@1` dress up. Use them whenever the diagram tells a story in time: steps, hand-offs, branches, retries.
 
-This page lists every **Activity** element kind in DDN — 44 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Activity** element kind in DDN — 52 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Diagrams-Flowcharts-Decisions) · [Data flow](Diagrams-Data-flow) · [Architecture](Diagrams-Architecture). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -51,6 +51,14 @@ Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Di
 - [Case stage (`cmmn.stage`)](#case-stage-cmmnstage)
 - [Case milestone (`cmmn.milestone`)](#case-milestone-cmmnmilestone)
 - [Case sentry (`cmmn.sentry`)](#case-sentry-cmmnsentry)
+- [Case plan model (`cmmn.caseplan`)](#case-plan-model-cmmncaseplan)
+- [Task (`cmmn.task`)](#task-cmmntask)
+- [Human task (`cmmn.humantask`)](#human-task-cmmnhumantask)
+- [Process task (`cmmn.processtask`)](#process-task-cmmnprocesstask)
+- [Decision task (`cmmn.decisiontask`)](#decision-task-cmmndecisiontask)
+- [Timer event listener (`cmmn.timerevent`)](#timer-event-listener-cmmntimerevent)
+- [User event listener (`cmmn.userevent`)](#user-event-listener-cmmnuserevent)
+- [Case file item (`cmmn.casefile`)](#case-file-item-cmmncasefile)
 - [Logic gate (`tree.gate`)](#logic-gate-treegate)
 
 ---
@@ -1343,7 +1351,7 @@ view picture "Call conversation" {
 
 **What it represents.** Case stage — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1375,7 +1383,7 @@ view picture "Case stage" {
 
 **What it represents.** Case milestone — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1407,7 +1415,7 @@ view picture "Case milestone" {
 
 **What it represents.** Case sentry — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1423,6 +1431,262 @@ data demo {
 }
 
 view picture "Case sentry" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Case plan model (`cmmn.caseplan`)
+
+![The Case plan model symbol](assets/kinds/cmmn-caseplan.svg)
+
+**What it looks like.** Drawn as a caseplan shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Case plan model — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Case plan model (cmmn.caseplan) on its own, drawn by the default graph view.
+data demo {
+    object example "Case plan model" { kind: "cmmn.caseplan"; }
+}
+
+view picture "Case plan model" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Task (`cmmn.task`)
+
+![The Task symbol](assets/kinds/cmmn-task.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Task — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Task (cmmn.task) on its own, drawn by the default graph view.
+data demo {
+    object example "Task" { kind: "cmmn.task"; }
+}
+
+view picture "Task" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Human task (`cmmn.humantask`)
+
+![The Human task symbol](assets/kinds/cmmn-humantask.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Human task — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Human task (cmmn.humantask) on its own, drawn by the default graph view.
+data demo {
+    object example "Human task" { kind: "cmmn.humantask"; }
+}
+
+view picture "Human task" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Process task (`cmmn.processtask`)
+
+![The Process task symbol](assets/kinds/cmmn-processtask.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Process task — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Process task (cmmn.processtask) on its own, drawn by the default graph view.
+data demo {
+    object example "Process task" { kind: "cmmn.processtask"; }
+}
+
+view picture "Process task" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Decision task (`cmmn.decisiontask`)
+
+![The Decision task symbol](assets/kinds/cmmn-decisiontask.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Decision task — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Decision task (cmmn.decisiontask) on its own, drawn by the default graph view.
+data demo {
+    object example "Decision task" { kind: "cmmn.decisiontask"; }
+}
+
+view picture "Decision task" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Timer event listener (`cmmn.timerevent`)
+
+![The Timer event listener symbol](assets/kinds/cmmn-timerevent.svg)
+
+**What it looks like.** Drawn as a hourglass shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Timer event listener — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Timer event listener (cmmn.timerevent) on its own, drawn by the default graph view.
+data demo {
+    object example "Timer event listener" { kind: "cmmn.timerevent"; }
+}
+
+view picture "Timer event listener" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### User event listener (`cmmn.userevent`)
+
+![The User event listener symbol](assets/kinds/cmmn-userevent.svg)
+
+**What it looks like.** Drawn as a userevent shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** User event listener — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One User event listener (cmmn.userevent) on its own, drawn by the default graph view.
+data demo {
+    object example "User event listener" { kind: "cmmn.userevent"; }
+}
+
+view picture "User event listener" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Case file item (`cmmn.casefile`)
+
+![The Case file item symbol](assets/kinds/cmmn-casefile.svg)
+
+**What it looks like.** Drawn as a dataobject shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Case file item — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `cmmn.basic@1`, `cmmn.complete@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Case file item (cmmn.casefile) on its own, drawn by the default graph view.
+data demo {
+    object example "Case file item" { kind: "cmmn.casefile"; }
+}
+
+view picture "Case file item" {
     data: [@demo];
     publication { size: content; }
     legend: off;

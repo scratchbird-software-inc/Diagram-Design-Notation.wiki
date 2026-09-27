@@ -2,7 +2,7 @@
 
 Control relations say *what happens next*: triggers, schedules, precedes, retries, cancels. These are the arrows of flowcharts, state machines and job orchestration. They move *control*, not data — an order to start, a signal that something finished.
 
-This page lists every **Control** relation in DDN — 18 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Control** relation in DDN — 19 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Control relations end in a **filled arrow** (forward control). Flowchart branches off a decision must be labelled — that’s a profile rule (`flow.basic@1`, error DDN-PF009), because an unlabelled exit is where processes go to be misunderstood.
 
@@ -21,6 +21,7 @@ Control relations end in a **filled arrow** (forward control). Flowchart branche
 - [activates failover to (`failover`)](#activates-failover-to-failover)
 - [Control passes to (`flow.next`)](#control-passes-to-flownext)
 - [Must finish before (`analysis.precedes`)](#must-finish-before-analysisprecedes)
+- [Sentry on-part (`cmmn.sentryref`)](#sentry-on-part-cmmnsentryref)
 - [Event transition (`state.transition`)](#event-transition-statetransition)
 - [Continues at (`flow.continues`)](#continues-at-flowcontinues)
 - [Control passes to (`epk.next`)](#control-passes-to-epknext)
@@ -353,6 +354,36 @@ data demo {
 }
 
 view picture "Must finish before" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Sentry on-part (`cmmn.sentryref`)
+
+![What the “Sentry on-part” line looks like](assets/relations/cmmn-sentryref.svg)
+
+**What it means.** Triggers. It has no arrowheads — the relation is symmetric in meaning; the label does the talking.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Sentry on-part (cmmn.sentryref) between two elements.
+data demo {
+    object from_side "From" { kind: "cmmn.timerevent"; }
+    object to_side "To" { kind: "cmmn.sentry"; }
+    relation shows "Sentry on-part" @from_side -> @to_side {
+        kind: "cmmn.sentryref";
+    }
+}
+
+view picture "Sentry on-part" {
     data: [@demo];
     publication { size: content; }
     legend: off;

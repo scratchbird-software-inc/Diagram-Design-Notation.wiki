@@ -36,7 +36,7 @@ If you hit a wall not listed here, that's a bug — [file it](https://github.com
 
 UML is one letter in the OMG alphabet, and DDN already ships profiles for its neighbours: **SysML**-style block definition, internal block and parametric diagrams; **BPMN**-style process maps; and **CMMN**-style case models. The goal is to keep widening that coverage with the same rule everywhere: real notation, real validation, and an honest page like this one for whatever isn't there yet.
 
-**BPMN note:** all four BPMN 2.0.2 diagram families (process, collaboration, choreography, conversation) are covered by named profiles — see [BPMN diagrams](Diagrams-BPMN). The BPMN exclusions are the same shape as UML's: no BPMN XML/DI interchange, no process execution, no OMG certification.
+**BPMN note:** all four BPMN 2.0.2 diagram families (process, collaboration, choreography, conversation) are covered by named profiles — see [BPMN diagrams](Diagrams-BPMN). The BPMN exclusions are the same shape as UML's: no BPMN XML/DI interchange, no process execution, no OMG certification. **CMMN note:** the full CMMN 1.1 case-diagram notation ships too — see [CMMN case diagrams](Diagrams-CMMN); excluded are CMMN XML interchange, case execution, and OMG certification.
 
 ## More like this
 
