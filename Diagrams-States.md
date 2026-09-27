@@ -97,6 +97,8 @@ Worked example: [basics/77-uml-statemachine-complete.ddn](https://scratchbird-so
 
 ## More like this
 
+- **[UML — all fourteen families](Diagrams-UML)** · [What DDN doesn't do with UML yet](UML-not-supported)
+
 - [Flowcharts](Diagrams-Flowcharts) · [Sequence and timing](Diagrams-Sequence) · [Timelines](Diagrams-Timelines) · [Decision tables](Diagrams-Decision-tables)
 
 ---

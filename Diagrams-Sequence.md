@@ -139,6 +139,8 @@ Worked example: [basics/81-uml-remainder.ddn](https://scratchbird-software-inc.g
 
 ## More like this
 
+- **[UML — all fourteen families](Diagrams-UML)** · [What DDN doesn't do with UML yet](UML-not-supported)
+
 - [Flowcharts](Diagrams-Flowcharts) · [State machines](Diagrams-States) · [Timelines and gantt](Diagrams-Timelines) · [Data flow diagrams](Diagrams-Data-flow)
 
 ---

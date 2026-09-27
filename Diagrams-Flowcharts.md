@@ -110,6 +110,8 @@ Worked example: [basics/80-uml-activity.ddn](https://scratchbird-software-inc.gi
 
 ## More like this
 
+- **[UML — all fourteen families](Diagrams-UML)** · [What DDN doesn't do with UML yet](UML-not-supported)
+
 - [ER diagrams](Diagrams-ERD) · [Charts](Diagrams-Charts)
 - [Designing visually](Guide-Designing-visually) — flowcharts are the nicest thing to build by clicking.
 

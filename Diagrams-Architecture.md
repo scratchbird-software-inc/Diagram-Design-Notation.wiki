@@ -122,6 +122,8 @@ Package dependencies — `uml.import` («import»), `uml.access` («access»), `
 
 ## More like this
 
+- **[UML — all fourteen families](Diagrams-UML)** · [What DDN doesn't do with UML yet](UML-not-supported)
+
 - [Architecture — deployment and isometric](Diagrams-Architecture-Advanced) · [Data flow diagrams](Diagrams-Data-flow) · [Networks](Diagrams-Networks) · [Sequence diagrams](Diagrams-Sequence)
 
 ---

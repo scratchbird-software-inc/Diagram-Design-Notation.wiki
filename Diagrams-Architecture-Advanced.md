@@ -94,6 +94,8 @@ Every symbol on this page (and every variant of it) is explained in the referenc
 
 ## More like this
 
+- **[UML — all fourteen families](Diagrams-UML)** · [What DDN doesn't do with UML yet](UML-not-supported)
+
 - [Architecture — C4](Diagrams-Architecture) · [Isometric charts](Diagrams-Isometric) · [Networks](Diagrams-Networks) · [Dashboards](Diagrams-Dashboards)
 
 ---
