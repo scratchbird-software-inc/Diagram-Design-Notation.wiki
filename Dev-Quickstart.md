@@ -7,7 +7,7 @@ This section is for people building web pages and apps. Still plain language, bu
 Two ways to put DDN in a page:
 
 1. **The runtime (libraries).** You load a JavaScript bundle, hand it DDN source as a string, get SVG back. Total control; you build the chrome.
-2. **The tool (iframe).** You embed the whole ScratchWeaver tool and drive it through URL parameters and a small API (`DDNTool`). Less code, and your users get pan/zoom/drawers/export for free.
+2. **The tool (iframe).** You embed the whole DDN tool and drive it through URL parameters and a small API (`DDNTool`). Less code, and your users get pan/zoom/drawers/export for free.
 
 This page covers the runtime. The tool pages are [Embedding the viewer](Dev-Embedding-the-viewer), [Passing data in and out](Dev-Passing-data-in-and-out), and [Embedding the designer](Dev-Embedding-the-designer).
 

@@ -8,7 +8,7 @@ Because the fastest way to "get" DDN is to see text turn into a picture once. Af
 
 ## Step 1 — open the tool
 
-Click here: **[open ScratchWeaver](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html)**. It runs in your browser. Nothing is uploaded anywhere — the whole tool is one page that works on your machine.
+Click here: **[open the DDN tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html)**. It runs in your browser. Nothing is uploaded anywhere — the whole tool is one page that works on your machine.
 
 ## Step 2 — open the source drawer
 

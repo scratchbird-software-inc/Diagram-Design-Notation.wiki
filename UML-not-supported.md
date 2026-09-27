@@ -32,6 +32,10 @@ If you hit a wall not listed here, that's a bug — [file it](https://github.com
 
 - **Formal OMG conformance** — DDN covers the UML 2.5.1 *diagram surface* with named, tested profiles, verified end-to-end by an example per family. It does not implement the UML metamodel's semantics, so it makes no conformance certification claim. The same honesty applies to the other OMG-family profiles below.
 
+## Where the engines live
+
+Everything on this page is about *drawing and checking* diagrams. Back-end evaluation — running rules, scoring, simulation engines such as **KEEL** — is not part of DDN, the viewer, or the designer, and never will be. That lives in **ScratchRobin**, the commercial database console and analytics package. The full diagramming suite (deeper editing, larger work) is **ScratchWeaver**, a subscription product built on DDN as its file format. This wiki covers the free, open-source DDN project only.
+
 ## The bigger OMG family
 
 UML is one letter in the OMG alphabet, and DDN already ships profiles for its neighbours: **SysML** 1.6 — all nine diagram families (see [SysML diagrams](Diagrams-SysML)); **BPMN**-style process maps; and **CMMN**-style case models. The goal is to keep widening that coverage with the same rule everywhere: real notation, real validation, and an honest page like this one for whatever isn't there yet.

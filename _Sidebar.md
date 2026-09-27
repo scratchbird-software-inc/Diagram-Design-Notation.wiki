@@ -1,4 +1,4 @@
-**ScratchWeaver / DDN wiki**
+**DDN wiki**
 
 [Home](Home)
 

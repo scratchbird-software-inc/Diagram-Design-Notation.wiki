@@ -134,7 +134,7 @@ Plain-language meanings for the words DDN uses. If a wiki page uses one of these
 
 **Return (sequence)** — a dashed message arrow back to the caller (`x_return: true`), making request/response pairs explicit.
 
-**ScratchWeaver** — the name of the tool and the project around DDN. The browser tool, the viewer, the designer — that's ScratchWeaver.
+**ScratchWeaver** — the *commercial* subscription diagramming suite built on DDN (with some on-site licensing). It is NOT the free tool in this wiki — the free tools are the DDN viewer and the DDN designer. The other commercial sibling is **ScratchRobin**, the database console/BI package that owns backend engines like KEEL.
 
 **Source** — the DDN text itself. The "source drawer" is where you read and edit it in the tool.
 

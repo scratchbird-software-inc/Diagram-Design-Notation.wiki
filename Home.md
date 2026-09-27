@@ -1,4 +1,4 @@
-# ScratchWeaver / DDN — the wiki
+# DDN — the wiki
 
 This wiki is for everyone — people who have never drawn a diagram in their life, and experts who draw them every day. A diagram only works if the person looking at it understands it. So these pages don't just show you how to make each diagram — they explain what it's for, when to use it, and what its symbols mean, so the diagrams you make actually say something.
 
@@ -6,7 +6,7 @@ This wiki is for everyone — people who have never drawn a diagram in their lif
 
 **DDN (Diagram Design Notation)** is a way of writing diagrams as plain text. You describe *what* things exist and *how* they connect. DDN works out the drawing — the boxes, the lines, the colours, the layout. Change the text, and the picture changes with it. No dragging boxes around by hand unless you want to.
 
-**ScratchWeaver** is the free tool that reads DDN and draws it. It runs in your browser, right now, with nothing to install. Everything happens on your own machine — your diagram text never leaves the page.
+**The DDN viewer** is the free tool that reads DDN and draws it — display and simple verification, nothing more. Its sibling, the **free designer**, does simple edits and small diagrams. Both run in your browser, right now, with nothing to install; everything happens on your own machine — your diagram text never leaves the page. Both use the complete notation and rendering core — only the tool depth differs from the commercial products: **ScratchWeaver** (the subscription full diagramming suite, some on-site licensing) and **ScratchRobin** (the commercial database console and analytics package that owns back-end engines like KEEL, which will never be part of DDN).
 
 Why bother writing a diagram as text? Because text is easy to copy, easy to email, easy to fix, and easy to keep next to the work it describes. And because one text file can give you *many* pictures of the same thing — a flowchart for the team, an ER diagram for the database crew — that never drift out of sync.
 
