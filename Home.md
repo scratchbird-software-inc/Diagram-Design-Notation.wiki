@@ -37,6 +37,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | See the full UML 2.5.1 coverage (all 14 families) | [UML diagrams](Diagrams-UML) · [exclusions](UML-not-supported) |
 | Draw BPMN 2.0.2 (process, collaboration, choreography, conversation) | [BPMN diagrams](Diagrams-BPMN) · [CMMN cases](Diagrams-CMMN) |
 | Model a system in SysML 1.6 (all nine diagram families) | [SysML diagrams](Diagrams-SysML) |
+| Map business decisions and their rules (DMN 1.4) | [DMN diagrams](Diagrams-DMN) · [Decision tables](Diagrams-Decision-tables) |
 | Learn when a flowchart is the right choice | [Flowcharts](Diagrams-Flowcharts) |
 | Turn numbers into bar, line, or pie charts | [Charts](Diagrams-Charts) |
 | Find the right diagram type for my job | [All 98 profiles](Ref-Diagram-types) |

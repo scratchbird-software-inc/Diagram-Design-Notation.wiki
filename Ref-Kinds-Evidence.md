@@ -2,7 +2,7 @@
 
 These kinds are the honest margin notes of a model: notes, samples, fixtures, decisions, open issues, observations. They matter because diagrams lie by omission — an `issue` box says "this is *not* decided yet" in a way a missing box never can.
 
-This page lists every **Evidence** element kind in DDN — 9 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Evidence** element kind in DDN — 10 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Fishbone](Diagrams-Fishbone) · [Decision tables](Diagrams-Decision-tables). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -17,6 +17,7 @@ Related diagrams: [Fishbone](Diagrams-Fishbone) · [Decision tables](Diagrams-De
 - [Change / migration proposal (`change`)](#change-/-migration-proposal-change)
 - [Diagram / saved view (`saved_view`)](#diagram-/-saved-view-saved_view)
 - [Extension / unknown-kind fallback (`extension`)](#extension-/-unknown-kind-fallback-extension)
+- [Knowledge source (`dmn.knowledgesource`)](#knowledge-source-dmnknowledgesource)
 
 ---
 
@@ -300,6 +301,38 @@ data demo {
 }
 
 view picture "Extension / unknown-kind fallback" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Knowledge source (`dmn.knowledgesource`)
+
+![The Knowledge source symbol](assets/kinds/dmn-knowledgesource.svg)
+
+**What it looks like.** Drawn as a rectangle with a wavy bottom edge (a sheet of paper). The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Knowledge source — a evidence kind..
+
+**Where it shows up.** diagram pages: [Fishbone](Diagrams-Fishbone), [Decision tables](Diagrams-Decision-tables); profiles such as `dmn.drd@1`.
+
+**What you can add.** Everything optional: `source`, `observed_at`, `confidence`, `expected` (for fixtures), `state`, and for samples the required `columns:` / `rows:` grid, plus `description` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Knowledge source (dmn.knowledgesource) on its own, drawn by the default graph view.
+data demo {
+    object example "Knowledge source" { kind: "dmn.knowledgesource"; }
+}
+
+view picture "Knowledge source" {
     data: [@demo];
     publication { size: content; }
     legend: off;

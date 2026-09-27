@@ -2,7 +2,7 @@
 
 Relations are the lines. In DDN every line is *typed*: it declares what kind of connection it is, and the drawing follows from that — dashed open arrows for dependencies, solid filled arrows for flows and control, crow's feet for structural cardinality. You never draw an arrowhead by hand; you say what the connection *means*.
 
-Pick a family to browse all 149 relation kinds:
+Pick a family to browse all 152 relation kinds:
 
 | Family | Relations | One-line gist |
 | --- | --- | --- |
@@ -10,7 +10,7 @@ Pick a family to browse all 149 relation kinds:
 | [Flow (data movement) relations](Ref-Relations-Flow) | 20 | data moves this way |
 | [Dependency & reference relations](Ref-Relations-Dependency) | 33 | this needs that — no data implied |
 | [Mapping & representation relations](Ref-Relations-Mapping) | 16 | this stands for that |
-| [Control & orchestration relations](Ref-Relations-Control) | 19 | what happens next |
+| [Control & orchestration relations](Ref-Relations-Control) | 22 | what happens next |
 | [Lineage & derivation relations](Ref-Relations-Lineage) | 11 | where this came from |
 | [Governance & responsibility relations](Ref-Relations-Governance) | 14 | who owns it, which rules apply |
 | [Annotation relations](Ref-Relations-Annotation) | 8 | margin notes attached to the model |

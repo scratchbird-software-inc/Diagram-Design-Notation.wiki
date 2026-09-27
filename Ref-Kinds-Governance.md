@@ -2,7 +2,7 @@
 
 These kinds name the *who and the rules*: organizations, teams, roles, contracts, policies, classifications, entitlements. Governance relations (who owns what, which policy applies where) turn a picture of boxes into a picture of accountability.
 
-This page lists every **Governance** element kind in DDN — 23 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Governance** element kind in DDN — 26 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Matrices](Diagrams-Matrices) · [Architecture](Diagrams-Architecture) · [Trees](Diagrams-Trees). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -31,6 +31,9 @@ Related diagrams: [Matrices](Diagrams-Matrices) · [Architecture](Diagrams-Archi
 - [Business service (`archi.business_service`)](#business-service-archibusiness_service)
 - [Business interface (`archi.business_interface`)](#business-interface-archibusiness_interface)
 - [Test case (`sysml.testcase`)](#test-case-sysmltestcase)
+- [Decision (`dmn.decision`)](#decision-dmndecision)
+- [Business knowledge model (`dmn.bkm`)](#business-knowledge-model-dmnbkm)
+- [Decision service (`dmn.decisionservice`)](#decision-service-dmndecisionservice)
 
 ---
 
@@ -764,6 +767,102 @@ data demo {
 }
 
 view picture "Test case" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Decision (`dmn.decision`)
+
+![The Decision symbol](assets/kinds/dmn-decision.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Decision — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `dmn.drd@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Decision (dmn.decision) on its own, drawn by the default graph view.
+data demo {
+    object example "Decision" { kind: "dmn.decision"; }
+}
+
+view picture "Decision" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Business knowledge model (`dmn.bkm`)
+
+![The Business knowledge model symbol](assets/kinds/dmn-bkm.svg)
+
+**What it looks like.** Drawn as a clippedcorner shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Business knowledge model — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `dmn.drd@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Business knowledge model (dmn.bkm) on its own, drawn by the default graph view.
+data demo {
+    object example "Business knowledge model" { kind: "dmn.bkm"; }
+}
+
+view picture "Business knowledge model" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Decision service (`dmn.decisionservice`)
+
+![The Decision service symbol](assets/kinds/dmn-decisionservice.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Decision service — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `dmn.drd@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Decision service (dmn.decisionservice) on its own, drawn by the default graph view.
+data demo {
+    object example "Decision service" { kind: "dmn.decisionservice"; }
+}
+
+view picture "Decision service" {
     data: [@demo];
     publication { size: content; }
     legend: off;

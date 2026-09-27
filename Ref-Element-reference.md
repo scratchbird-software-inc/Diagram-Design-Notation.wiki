@@ -1,6 +1,6 @@
 # Reference — every element kind and relation
 
-This is the complete shelf catalogue of DDN. Every **element kind** (the boxes and symbols you can place — 272 of them) and every **relation** (the lines between them — 149 of them) gets its symbol, a plain-language meaning, the extra information it accepts, and a small example you can paste into the [tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html) as-is.
+This is the complete shelf catalogue of DDN. Every **element kind** (the boxes and symbols you can place — 277 of them) and every **relation** (the lines between them — 152 of them) gets its symbol, a plain-language meaning, the extra information it accepts, and a small example you can paste into the [tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html) as-is.
 
 Why so many kinds? Because a diagram that says *exactly* what a thing is — a queue, not a box labelled "queue-ish" — never needs a footnote. You don't need to know them all. Skim the family that matches your job, steal an example, and come back when you meet something new.
 
@@ -10,7 +10,7 @@ Why so many kinds? Because a diagram that says *exactly* what a thing is — a q
 | --- | --- |
 | [Concept & model kinds](Ref-Kinds-Concept) | 52 |
 | [Relational (SQL) kinds](Ref-Kinds-Sql) | 20 |
-| [Data structure kinds](Ref-Kinds-Data) | 33 |
+| [Data structure kinds](Ref-Kinds-Data) | 34 |
 | [Analytics & reporting kinds](Ref-Kinds-Analytics) | 12 |
 | [Interface & messaging kinds](Ref-Kinds-Interface) | 25 |
 | [Activity & process kinds](Ref-Kinds-Activity) | 52 |
@@ -18,8 +18,8 @@ Why so many kinds? Because a diagram that says *exactly* what a thing is — a q
 | [Deployment & infrastructure kinds](Ref-Kinds-Deployment) | 20 |
 | [Distribution & replication kinds](Ref-Kinds-Distribution) | 10 |
 | [Time & lifecycle kinds](Ref-Kinds-Temporal) | 8 |
-| [Governance & responsibility kinds](Ref-Kinds-Governance) | 23 |
-| [Evidence & documentation kinds](Ref-Kinds-Evidence) | 9 |
+| [Governance & responsibility kinds](Ref-Kinds-Governance) | 26 |
+| [Evidence & documentation kinds](Ref-Kinds-Evidence) | 10 |
 
 ## Relations by family
 
@@ -29,7 +29,7 @@ Why so many kinds? Because a diagram that says *exactly* what a thing is — a q
 | [Flow (data movement) relations](Ref-Relations-Flow) | 20 |
 | [Dependency & reference relations](Ref-Relations-Dependency) | 33 |
 | [Mapping & representation relations](Ref-Relations-Mapping) | 16 |
-| [Control & orchestration relations](Ref-Relations-Control) | 19 |
+| [Control & orchestration relations](Ref-Relations-Control) | 22 |
 | [Lineage & derivation relations](Ref-Relations-Lineage) | 11 |
 | [Governance & responsibility relations](Ref-Relations-Governance) | 14 |
 | [Annotation relations](Ref-Relations-Annotation) | 8 |

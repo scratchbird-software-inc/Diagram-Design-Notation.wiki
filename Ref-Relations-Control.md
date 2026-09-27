@@ -2,7 +2,7 @@
 
 Control relations say *what happens next*: triggers, schedules, precedes, retries, cancels. These are the arrows of flowcharts, state machines and job orchestration. They move *control*, not data — an order to start, a signal that something finished.
 
-This page lists every **Control** relation in DDN — 19 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Control** relation in DDN — 22 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Control relations end in a **filled arrow** (forward control). Flowchart branches off a decision must be labelled — that’s a profile rule (`flow.basic@1`, error DDN-PF009), because an unlabelled exit is where processes go to be misunderstood.
 
@@ -29,6 +29,9 @@ Control relations end in a **filled arrow** (forward control). Flowchart branche
 - [Activity edge (`uml.flow`)](#activity-edge-umlflow)
 - [Message flow (`bpmn.messageflow`)](#message-flow-bpmnmessageflow)
 - [has input (`tree.input`)](#has-input-treeinput)
+- [Information requirement (`dmn.inforeq`)](#information-requirement-dmninforeq)
+- [Knowledge requirement (`dmn.knowledgereq`)](#knowledge-requirement-dmnknowledgereq)
+- [Authority requirement (`dmn.authorityreq`)](#authority-requirement-dmnauthorityreq)
 
 ---
 
@@ -594,6 +597,96 @@ data demo {
 }
 
 view picture "has input" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Information requirement (`dmn.inforeq`)
+
+![What the “Information requirement” line looks like](assets/relations/dmn-inforeq.svg)
+
+**What it means.** Requires information. It ends with a filled arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Information requirement (dmn.inforeq) — information flows into the decision.
+data demo {
+    object from_side "From" { kind: "dmn.inputdata"; }
+    object to_side "To" { kind: "dmn.decision"; }
+    relation shows "Information requirement" @from_side -> @to_side {
+        kind: "dmn.inforeq";
+    }
+}
+
+view picture "Information requirement" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Knowledge requirement (`dmn.knowledgereq`)
+
+![What the “Knowledge requirement” line looks like](assets/relations/dmn-knowledgereq.svg)
+
+**What it means.** Requires knowledge. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Knowledge requirement (dmn.knowledgereq) — a business knowledge model the decision calls on.
+data demo {
+    object from_side "From" { kind: "dmn.bkm"; }
+    object to_side "To" { kind: "dmn.decision"; }
+    relation shows "Knowledge requirement" @from_side -> @to_side {
+        kind: "dmn.knowledgereq";
+    }
+}
+
+view picture "Knowledge requirement" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Authority requirement (`dmn.authorityreq`)
+
+![What the “Authority requirement” line looks like](assets/relations/dmn-authorityreq.svg)
+
+**What it means.** Has authority. It starts with a circle mark and ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Authority requirement (dmn.authorityreq) — the knowledge source governing the decision.
+data demo {
+    object from_side "From" { kind: "dmn.knowledgesource"; }
+    object to_side "To" { kind: "dmn.decision"; }
+    relation shows "Authority requirement" @from_side -> @to_side {
+        kind: "dmn.authorityreq";
+    }
+}
+
+view picture "Authority requirement" {
     data: [@demo];
     publication { size: content; }
     legend: off;
