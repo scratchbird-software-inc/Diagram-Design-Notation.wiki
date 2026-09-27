@@ -2,7 +2,7 @@
 
 These kinds are for the *meaning* layer — the business ideas a diagram talks about, before anybody decides how to store or build them. Use them when the argument is "what do we mean by a customer?" rather than "which table is that in?". A concept diagram stays true even when the database underneath changes, which is exactly why you would draw one.
 
-This page lists every **Concept** element kind in DDN — 48 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Concept** element kind in DDN — 49 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [ERD](Diagrams-ERD) · [ERD Notation](Diagrams-ERD-Notation) · [Fishbone](Diagrams-Fishbone) · [States](Diagrams-States) · [Decision tables](Diagrams-Decision-tables). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -29,6 +29,7 @@ Related diagrams: [ERD](Diagrams-ERD) · [ERD Notation](Diagrams-ERD-Notation) �
 - [Device (`uml.device`)](#device-umldevice)
 - [Execution environment (`uml.executionenv`)](#execution-environment-umlexecutionenv)
 - [Artifact (`uml.artifact`)](#artifact-umlartifact)
+- [Collaboration (`uml.collaboration`)](#collaboration-umlcollaboration)
 - [Actor (`uml.actor`)](#actor-umlactor)
 - [Use case (`uml.usecase`)](#use-case-umlusecase)
 - [Entity (`chen.entity`)](#entity-chenentity)
@@ -723,6 +724,38 @@ data demo {
 }
 
 view picture "Artifact" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Collaboration (`uml.collaboration`)
+
+![The Collaboration symbol](assets/kinds/uml-collaboration.svg)
+
+**What it looks like.** Drawn as a collab shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Collaboration — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `uml.structure@1`, `uml.structure@2`, `uml.deployment@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Collaboration (uml.collaboration) on its own, drawn by the default graph view.
+data demo {
+    object example "Collaboration" { kind: "uml.collaboration"; }
+}
+
+view picture "Collaboration" {
     data: [@demo];
     publication { size: content; }
     legend: off;

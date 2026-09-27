@@ -103,6 +103,19 @@ The `uml.deployment@1` profile covers UML 2.5.1 deployment diagrams:
 
 Worked example: [basics/78-uml-deployment.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-78-uml-deployment.svg) ([profile plate](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-deployment-1.svg)). Out of scope: middleware-specific deployment models, artifact content descriptors, topology discovery.
 
+## Component & composite-structure diagrams (uml.composite@1, B1-059 / RFC-123)
+
+The `uml.composite@1` profile covers UML 2.5.1 component and composite-structure diagrams:
+
+- **Ports** — `ports { port x { direction: in|out|inout; } }` on components/classes, drawn as boundary squares where connectors attach.
+- **Assembly connectors** — `uml.assembly`, the ball-and-socket junction (socket at the requiring end, lollipop at the providing end).
+- **Delegation connectors** — `uml.delegation`, dashed arrow from a boundary port inward to a part or port.
+- **Plain connectors** — `uml.connector` with RFC-119 role names and multiplicity at the ends.
+- **Internal parts** — fields with `x_part: { classifier, multiplicity }`, rendered as `role: Classifier [mult]` rows inside the classifier.
+- **Collaboration occurrences** — `uml.collaboration`, a dashed ellipse with «collaboration» keyword and role bindings inside.
+
+Worked example: [basics/79-uml-composite.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-79-uml-composite.svg) ([profile plate](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-composite-1.svg)). Out of scope: port protocol state machines, interface type-checking of assembly pairings.
+
 ## More like this
 
 - [Architecture — deployment and isometric](Diagrams-Architecture-Advanced) · [Data flow diagrams](Diagrams-Data-flow) · [Networks](Diagrams-Networks) · [Sequence diagrams](Diagrams-Sequence)

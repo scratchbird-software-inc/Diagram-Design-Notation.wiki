@@ -2,7 +2,7 @@
 
 Dependency relations say *needs*: this report needs that dataset, this service calls that API, this field uses that domain. A dependency does **not** say data moves — that’s what flow relations are for. Dependency lines are dashed with an open arrow, so a reader can tell “talks to” from “sends to” at a glance.
 
-This page lists every **Dependency** relation in DDN — 18 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Dependency** relation in DDN — 19 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Dependency relations end in an **open arrow** — direction of need, read the verb. No cardinality marks. Labels name the nature of the need (“reads schema”, “onboarding queries”).
 
@@ -21,6 +21,7 @@ Dependency relations end in an **open arrow** — direction of need, read the ve
 - [Realization (`uml.realization`)](#realization-umlrealization)
 - [«deploy» (`uml.deploy`)](#«deploy»-umldeploy)
 - [«manifest» (`uml.manifest`)](#«manifest»-umlmanifest)
+- [Delegation connector (`uml.delegation`)](#delegation-connector-umldelegation)
 - [Dependency (`uml.dependency`)](#dependency-umldependency)
 - [«include» (`uml.include`)](#«include»-umlinclude)
 - [«extend» (`uml.extend`)](#«extend»-umlextend)
@@ -353,6 +354,38 @@ data demo {
 }
 
 view picture "«manifest»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Delegation connector (`uml.delegation`)
+
+![What the “Delegation connector” line looks like](assets/relations/uml-delegation.svg)
+
+**What it means.** Delegates. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Delegation connector (uml.delegation) from a boundary port to an internal part.
+data demo {
+    object box "Box" { kind: "uml.component";
+        ports { port api { direction: in; } }
+        fields { field engine { x_part: { classifier: "Engine" }; } }
+    }
+    relation shows "Delegation connector" @box.api -> @box.engine {
+        kind: "uml.delegation";
+    }
+}
+
+view picture "Delegation connector" {
     data: [@demo];
     publication { size: content; }
     legend: off;
