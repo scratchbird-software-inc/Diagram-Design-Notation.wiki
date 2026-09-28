@@ -1,6 +1,6 @@
 # Reference — every element kind and relation
 
-This is the complete shelf catalogue of DDN. Every **element kind** (the boxes and symbols you can place — 323 of them) and every **relation** (the lines between them — 164 of them) gets its symbol, a plain-language meaning, the extra information it accepts, and a small example you can paste into the [tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html) as-is.
+This is the complete shelf catalogue of DDN. Every **element kind** (the boxes and symbols you can place — 336 of them) and every **relation** (the lines between them — 164 of them) gets its symbol, a plain-language meaning, the extra information it accepts, and a small example you can paste into the [tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html) as-is.
 
 Why so many kinds? Because a diagram that says *exactly* what a thing is — a queue, not a box labelled "queue-ish" — never needs a footnote. You don't need to know them all. Skim the family that matches your job, steal an example, and come back when you meet something new.
 
@@ -13,7 +13,7 @@ Why so many kinds? Because a diagram that says *exactly* what a thing is — a q
 | [Data structure kinds](Ref-Kinds-Data) | 37 |
 | [Analytics & reporting kinds](Ref-Kinds-Analytics) | 12 |
 | [Interface & messaging kinds](Ref-Kinds-Interface) | 37 |
-| [Activity & process kinds](Ref-Kinds-Activity) | 59 |
+| [Activity & process kinds](Ref-Kinds-Activity) | 72 |
 | [Namespace & catalog kinds](Ref-Kinds-Namespace) | 8 |
 | [Deployment & infrastructure kinds](Ref-Kinds-Deployment) | 20 |
 | [Distribution & replication kinds](Ref-Kinds-Distribution) | 10 |

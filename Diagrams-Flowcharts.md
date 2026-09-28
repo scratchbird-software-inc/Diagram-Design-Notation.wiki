@@ -41,6 +41,30 @@ They're also the universal hand-off picture. Nobody needs training to read one �
 
 **Colour and motion.** DDN can tint relations by kind and animate flow markers along the arrows. Motion earns its keep here: watching a marker travel the path makes direction and sequence impossible to misread on a projector.
 
+## 5b. The full ISO 5807 symbol set
+
+The `flow.iso5807@1` profile ships the complete ISO 5807 (1985) flowchart
+vocabulary — everything above, plus these specialist shapes:
+
+- **Manual input** (sloped-top box) — data entered by hand; **manual
+  operation** (trapezoid) — a step a person does by hand.
+- **Preparation** (hexagon) — setup before the real work; **display** (flag
+  with a curved side) — information shown to someone; **delay** (D-shape) —
+  waiting time.
+- **Loop start / loop end** (hexagons) — mark the top and bottom of a repeat
+  block ("for each tote … next tote").
+- **Merge** (down-pointing triangle) — several flows join; **extract**
+  (up-pointing triangle) — one flow splits out.
+- **Card** (clipped-corner box) — a punched-card or card-file step;
+  **collate** (ellipse with an X) — gather items into groups; **sort**
+  (ellipse with a bar) — order them.
+- **Parallel mode** (box with twin bars) — work that runs at the same time.
+
+The structure rules are the same as the basic profile: one start, at least
+one end, arrows named where they leave a decision. See the warehouse example
+`basics/91-iso5807-flowchart.ddn` in the
+[gallery](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/).
+
 ## 6. Make it yourself
 
 A complete returns-desk flowchart — one decision, two paths, one ending. Paste it into the [tool's source drawer](Guide-Using-the-tool) and Apply:

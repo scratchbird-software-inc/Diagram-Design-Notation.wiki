@@ -920,7 +920,7 @@ view picture "External participant" {
 
 **What it represents.** Object node — a data kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
 
@@ -984,7 +984,7 @@ view picture "Data store" {
 
 **What it represents.** Data object — a data kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
 
@@ -1016,7 +1016,7 @@ view picture "Data object" {
 
 **What it represents.** Data input — a data kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
 
@@ -1048,7 +1048,7 @@ view picture "Data input" {
 
 **What it represents.** Data output — a data kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
 
@@ -1080,7 +1080,7 @@ view picture "Data output" {
 
 **What it represents.** Data store — a data kind..
 
-**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
 

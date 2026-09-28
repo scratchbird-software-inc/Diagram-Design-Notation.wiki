@@ -2,7 +2,7 @@
 
 These kinds describe *doing*: activities, pipelines, jobs, runs, schedules — and the classic flowchart shapes (start, process, decision) that profiles like `flow.basic@1` dress up. Use them whenever the diagram tells a story in time: steps, hand-offs, branches, retries.
 
-This page lists every **Activity** element kind in DDN — 59 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Activity** element kind in DDN — 72 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Diagrams-Flowcharts-Decisions) · [Data flow](Diagrams-Data-flow) · [Architecture](Diagrams-Architecture). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -67,6 +67,19 @@ Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Di
 - [Project (`uaf.project`)](#project-uafproject)
 - [Project milestone (`uaf.projectmilestone`)](#project-milestone-uafprojectmilestone)
 - [Work package (`uaf.workpackage`)](#work-package-uafworkpackage)
+- [Manual input (`flow.manualinput`)](#manual-input-flowmanualinput)
+- [Manual operation (`flow.manualop`)](#manual-operation-flowmanualop)
+- [Preparation (`flow.preparation`)](#preparation-flowpreparation)
+- [Display (`flow.display`)](#display-flowdisplay)
+- [Delay (`flow.delay`)](#delay-flowdelay)
+- [Loop start (`flow.loopstart`)](#loop-start-flowloopstart)
+- [Loop end (`flow.loopend`)](#loop-end-flowloopend)
+- [Merge (`flow.isomerge`)](#merge-flowisomerge)
+- [Extract (`flow.isoextract`)](#extract-flowisoextract)
+- [Card (`flow.card`)](#card-flowcard)
+- [Collate (`flow.collate`)](#collate-flowcollate)
+- [Sort (`flow.sort`)](#sort-flowsort)
+- [Parallel mode (`flow.parallelmode`)](#parallel-mode-flowparallelmode)
 
 ---
 
@@ -462,7 +475,7 @@ view picture "Decision / routing activity" {
 
 **What it represents.** Start — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -494,7 +507,7 @@ view picture "Start" {
 
 **What it represents.** End — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -526,7 +539,7 @@ view picture "End" {
 
 **What it represents.** Process — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -558,7 +571,7 @@ view picture "Process" {
 
 **What it represents.** Decision — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -590,7 +603,7 @@ view picture "Decision" {
 
 **What it represents.** Input / output — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -622,7 +635,7 @@ view picture "Input / output" {
 
 **What it represents.** Document — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -654,7 +667,7 @@ view picture "Document" {
 
 **What it represents.** Predefined process — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -718,7 +731,7 @@ view picture "Activity / task" {
 
 **What it represents.** Connector — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -750,7 +763,7 @@ view picture "Connector" {
 
 **What it represents.** Offpage — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -782,7 +795,7 @@ view picture "Offpage" {
 
 **What it represents.** Annotation — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -814,7 +827,7 @@ view picture "Annotation" {
 
 **What it represents.** Storage — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -846,7 +859,7 @@ view picture "Storage" {
 
 **What it represents.** Fork / join — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -878,7 +891,7 @@ view picture "Fork / join" {
 
 **What it represents.** Merge — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -910,7 +923,7 @@ view picture "Merge" {
 
 **What it represents.** Send signal — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -942,7 +955,7 @@ view picture "Send signal" {
 
 **What it represents.** Accept signal — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -974,7 +987,7 @@ view picture "Accept signal" {
 
 **What it represents.** Time event — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1006,7 +1019,7 @@ view picture "Time event" {
 
 **What it represents.** Flow final — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1134,7 +1147,7 @@ view picture "Function" {
 
 **What it represents.** Gateway — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1166,7 +1179,7 @@ view picture "Gateway" {
 
 **What it represents.** Intermediate event — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1198,7 +1211,7 @@ view picture "Intermediate event" {
 
 **What it represents.** Group — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1230,7 +1243,7 @@ view picture "Group" {
 
 **What it represents.** Choreography task — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1262,7 +1275,7 @@ view picture "Choreography task" {
 
 **What it represents.** Conversation — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1294,7 +1307,7 @@ view picture "Conversation" {
 
 **What it represents.** Sub-conversation — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1326,7 +1339,7 @@ view picture "Sub-conversation" {
 
 **What it represents.** Call conversation — a activity kind..
 
-**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`.
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
 
 **What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
 
@@ -1950,6 +1963,422 @@ data demo {
 }
 
 view picture "Work package" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Manual input (`flow.manualinput`)
+
+![The Manual input symbol](assets/kinds/flow-manualinput.svg)
+
+**What it looks like.** Drawn as a manualinput shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Manual input — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Manual input (flow.manualinput) on its own, drawn by the default graph view.
+data demo {
+    object example "Manual input" { kind: "flow.manualinput"; }
+}
+
+view picture "Manual input" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Manual operation (`flow.manualop`)
+
+![The Manual operation symbol](assets/kinds/flow-manualop.svg)
+
+**What it looks like.** Drawn as a manualop shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Manual operation — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Manual operation (flow.manualop) on its own, drawn by the default graph view.
+data demo {
+    object example "Manual operation" { kind: "flow.manualop"; }
+}
+
+view picture "Manual operation" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Preparation (`flow.preparation`)
+
+![The Preparation symbol](assets/kinds/flow-preparation.svg)
+
+**What it looks like.** Drawn as a hexagon. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Preparation — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Preparation (flow.preparation) on its own, drawn by the default graph view.
+data demo {
+    object example "Preparation" { kind: "flow.preparation"; }
+}
+
+view picture "Preparation" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Display (`flow.display`)
+
+![The Display symbol](assets/kinds/flow-display.svg)
+
+**What it looks like.** Drawn as a display shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Display — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Display (flow.display) on its own, drawn by the default graph view.
+data demo {
+    object example "Display" { kind: "flow.display"; }
+}
+
+view picture "Display" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Delay (`flow.delay`)
+
+![The Delay symbol](assets/kinds/flow-delay.svg)
+
+**What it looks like.** Drawn as a delay shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Delay — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Delay (flow.delay) on its own, drawn by the default graph view.
+data demo {
+    object example "Delay" { kind: "flow.delay"; }
+}
+
+view picture "Delay" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Loop start (`flow.loopstart`)
+
+![The Loop start symbol](assets/kinds/flow-loopstart.svg)
+
+**What it looks like.** Drawn as a hexagon. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Loop start — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Loop start (flow.loopstart) on its own, drawn by the default graph view.
+data demo {
+    object example "Loop start" { kind: "flow.loopstart"; }
+}
+
+view picture "Loop start" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Loop end (`flow.loopend`)
+
+![The Loop end symbol](assets/kinds/flow-loopend.svg)
+
+**What it looks like.** Drawn as a hexagon. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Loop end — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Loop end (flow.loopend) on its own, drawn by the default graph view.
+data demo {
+    object example "Loop end" { kind: "flow.loopend"; }
+}
+
+view picture "Loop end" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Merge (`flow.isomerge`)
+
+![The Merge symbol](assets/kinds/flow-isomerge.svg)
+
+**What it looks like.** Drawn as a triangledown shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Merge — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Merge (flow.isomerge) on its own, drawn by the default graph view.
+data demo {
+    object example "Merge" { kind: "flow.isomerge"; }
+}
+
+view picture "Merge" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Extract (`flow.isoextract`)
+
+![The Extract symbol](assets/kinds/flow-isoextract.svg)
+
+**What it looks like.** Drawn as a triangleup shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Extract — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Extract (flow.isoextract) on its own, drawn by the default graph view.
+data demo {
+    object example "Extract" { kind: "flow.isoextract"; }
+}
+
+view picture "Extract" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Card (`flow.card`)
+
+![The Card symbol](assets/kinds/flow-card.svg)
+
+**What it looks like.** Drawn as a card shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Card — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Card (flow.card) on its own, drawn by the default graph view.
+data demo {
+    object example "Card" { kind: "flow.card"; }
+}
+
+view picture "Card" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Collate (`flow.collate`)
+
+![The Collate symbol](assets/kinds/flow-collate.svg)
+
+**What it looks like.** Drawn as a xellipse shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Collate — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Collate (flow.collate) on its own, drawn by the default graph view.
+data demo {
+    object example "Collate" { kind: "flow.collate"; }
+}
+
+view picture "Collate" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Sort (`flow.sort`)
+
+![The Sort symbol](assets/kinds/flow-sort.svg)
+
+**What it looks like.** Drawn as a barellipse shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Sort — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Sort (flow.sort) on its own, drawn by the default graph view.
+data demo {
+    object example "Sort" { kind: "flow.sort"; }
+}
+
+view picture "Sort" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Parallel mode (`flow.parallelmode`)
+
+![The Parallel mode symbol](assets/kinds/flow-parallelmode.svg)
+
+**What it looks like.** Drawn as a parallelmode shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Parallel mode — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `flow.basic@1`, `flow.documented@2`, `flow.iso5807@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Parallel mode (flow.parallelmode) on its own, drawn by the default graph view.
+data demo {
+    object example "Parallel mode" { kind: "flow.parallelmode"; }
+}
+
+view picture "Parallel mode" {
     data: [@demo];
     publication { size: content; }
     legend: off;
