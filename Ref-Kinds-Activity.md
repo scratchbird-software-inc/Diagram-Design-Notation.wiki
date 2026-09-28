@@ -2,7 +2,7 @@
 
 These kinds describe *doing*: activities, pipelines, jobs, runs, schedules — and the classic flowchart shapes (start, process, decision) that profiles like `flow.basic@1` dress up. Use them whenever the diagram tells a story in time: steps, hand-offs, branches, retries.
 
-This page lists every **Activity** element kind in DDN — 52 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Activity** element kind in DDN — 59 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Diagrams-Flowcharts-Decisions) · [Data flow](Diagrams-Data-flow) · [Architecture](Diagrams-Architecture). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -60,6 +60,13 @@ Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Di
 - [User event listener (`cmmn.userevent`)](#user-event-listener-cmmnuserevent)
 - [Case file item (`cmmn.casefile`)](#case-file-item-cmmncasefile)
 - [Logic gate (`tree.gate`)](#logic-gate-treegate)
+- [Operational activity (`uaf.opactivity`)](#operational-activity-uafopactivity)
+- [Service function (`uaf.servicefunction`)](#service-function-uafservicefunction)
+- [System function (`uaf.systemfunction`)](#system-function-uafsystemfunction)
+- [Resource function (`uaf.resourcefunction`)](#resource-function-uafresourcefunction)
+- [Project (`uaf.project`)](#project-uafproject)
+- [Project milestone (`uaf.projectmilestone`)](#project-milestone-uafprojectmilestone)
+- [Work package (`uaf.workpackage`)](#work-package-uafworkpackage)
 
 ---
 
@@ -1719,6 +1726,230 @@ data demo {
 }
 
 view picture "Logic gate" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Operational activity (`uaf.opactivity`)
+
+![The Operational activity symbol](assets/kinds/uaf-opactivity.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Operational activity — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Operational activity (uaf.opactivity) on its own, drawn by the default graph view.
+data demo {
+    object example "Operational activity" { kind: "uaf.opactivity"; }
+}
+
+view picture "Operational activity" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Service function (`uaf.servicefunction`)
+
+![The Service function symbol](assets/kinds/uaf-servicefunction.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Service function — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Service function (uaf.servicefunction) on its own, drawn by the default graph view.
+data demo {
+    object example "Service function" { kind: "uaf.servicefunction"; }
+}
+
+view picture "Service function" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### System function (`uaf.systemfunction`)
+
+![The System function symbol](assets/kinds/uaf-systemfunction.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** System function — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One System function (uaf.systemfunction) on its own, drawn by the default graph view.
+data demo {
+    object example "System function" { kind: "uaf.systemfunction"; }
+}
+
+view picture "System function" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Resource function (`uaf.resourcefunction`)
+
+![The Resource function symbol](assets/kinds/uaf-resourcefunction.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Resource function — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Resource function (uaf.resourcefunction) on its own, drawn by the default graph view.
+data demo {
+    object example "Resource function" { kind: "uaf.resourcefunction"; }
+}
+
+view picture "Resource function" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Project (`uaf.project`)
+
+![The Project symbol](assets/kinds/uaf-project.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Project — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Project (uaf.project) on its own, drawn by the default graph view.
+data demo {
+    object example "Project" { kind: "uaf.project"; }
+}
+
+view picture "Project" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Project milestone (`uaf.projectmilestone`)
+
+![The Project milestone symbol](assets/kinds/uaf-projectmilestone.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Project milestone — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Project milestone (uaf.projectmilestone) on its own, drawn by the default graph view.
+data demo {
+    object example "Project milestone" { kind: "uaf.projectmilestone"; }
+}
+
+view picture "Project milestone" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Work package (`uaf.workpackage`)
+
+![The Work package symbol](assets/kinds/uaf-workpackage.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Work package — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Work package (uaf.workpackage) on its own, drawn by the default graph view.
+data demo {
+    object example "Work package" { kind: "uaf.workpackage"; }
+}
+
+view picture "Work package" {
     data: [@demo];
     publication { size: content; }
     legend: off;

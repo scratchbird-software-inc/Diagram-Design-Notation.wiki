@@ -2,7 +2,7 @@
 
 Mapping relations say *this stands for that*: a table represents a business entity, a field binds to a domain, a copy is a copy *of*. They are the glue between the meaning layer and the building layers — the lines that let one model serve an ER diagram and a concept diagram without drifting apart.
 
-This page lists every **Mapping** relation in DDN — 16 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Mapping** relation in DDN — 20 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Mapping relations end in an **open arrow** pointing at the thing being represented or bound. No cardinality marks. Labels name the mapping when the verb alone isn’t enough.
 
@@ -26,6 +26,10 @@ Mapping relations end in an **open arrow** pointing at the thing being represent
 - [supersedes (`supersedes`)](#supersedes-supersedes)
 - [compatible with (`compat`)](#compatible-with-compat)
 - [sample field binds to (`bindfield`)](#sample-field-binds-to-bindfield)
+- [«exhibits» (`uaf.exhibits`)](#«exhibits»-uafexhibits)
+- [«mapsTo» (`uaf.mapsto`)](#«mapsto»-uafmapsto)
+- [«performs» (`uaf.performs`)](#«performs»-uafperforms)
+- [«forecast» (`uaf.forecast`)](#«forecast»-uafforecast)
 
 ---
 
@@ -501,6 +505,126 @@ data demo {
 }
 
 view picture "sample field binds to" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «exhibits» (`uaf.exhibits`)
+
+![What the “«exhibits»” line looks like](assets/relations/uaf-exhibits.svg)
+
+**What it means.** «exhibits». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «exhibits» (uaf.exhibits) between two elements.
+data demo {
+    object from_side "From" { kind: "uaf.opperformer"; }
+    object to_side "To" { kind: "uaf.capability"; }
+    relation shows "«exhibits»" @from_side -> @to_side {
+        kind: "uaf.exhibits";
+    }
+}
+
+view picture "«exhibits»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «mapsTo» (`uaf.mapsto`)
+
+![What the “«mapsTo»” line looks like](assets/relations/uaf-mapsto.svg)
+
+**What it means.** «mapsTo». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «mapsTo» (uaf.mapsto) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "«mapsTo»" @from_side -> @to_side {
+        kind: "uaf.mapsto";
+    }
+}
+
+view picture "«mapsTo»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «performs» (`uaf.performs`)
+
+![What the “«performs»” line looks like](assets/relations/uaf-performs.svg)
+
+**What it means.** «performs». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «performs» (uaf.performs) between two elements.
+data demo {
+    object from_side "From" { kind: "uaf.organization"; }
+    object to_side "To" { kind: "uaf.opactivity"; }
+    relation shows "«performs»" @from_side -> @to_side {
+        kind: "uaf.performs";
+    }
+}
+
+view picture "«performs»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «forecast» (`uaf.forecast`)
+
+![What the “«forecast»” line looks like](assets/relations/uaf-forecast.svg)
+
+**What it means.** «forecast». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «forecast» (uaf.forecast) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "«forecast»" @from_side -> @to_side {
+        kind: "uaf.forecast";
+    }
+}
+
+view picture "«forecast»" {
     data: [@demo];
     publication { size: content; }
     legend: off;

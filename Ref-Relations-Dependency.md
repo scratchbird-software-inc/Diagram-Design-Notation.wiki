@@ -2,7 +2,7 @@
 
 Dependency relations say *needs*: this report needs that dataset, this service calls that API, this field uses that domain. A dependency does **not** say data moves — that’s what flow relations are for. Dependency lines are dashed with an open arrow, so a reader can tell “talks to” from “sends to” at a glance.
 
-This page lists every **Dependency** relation in DDN — 33 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Dependency** relation in DDN — 39 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Dependency relations end in an **open arrow** — direction of need, read the verb. No cardinality marks. Labels name the nature of the need (“reads schema”, “onboarding queries”).
 
@@ -43,6 +43,12 @@ Dependency relations end in an **open arrow** — direction of need, read the ve
 - [«copy» (`sysml.copy`)](#«copy»-sysmlcopy)
 - [«master» (`sysml.master`)](#«master»-sysmlmaster)
 - [«allocate» (`sysml.allocate`)](#«allocate»-sysmlallocate)
+- [«capabilityDependency» (`uaf.capabilitydependency`)](#«capabilitydependency»-uafcapabilitydependency)
+- [«satisfiesCapability» (`uaf.satisfiescapability`)](#«satisfiescapability»-uafsatisfiescapability)
+- [«compliesWith» (`uaf.complieswith`)](#«complieswith»-uafcomplieswith)
+- [«mitigates» (`uaf.mitigates`)](#«mitigates»-uafmitigates)
+- [«milestoneDependency» (`uaf.milestonedependency`)](#«milestonedependency»-uafmilestonedependency)
+- [«supports» (`uaf.supports`)](#«supports»-uafsupports)
 
 ---
 
@@ -1038,6 +1044,186 @@ data demo {
 }
 
 view picture "«allocate»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «capabilityDependency» (`uaf.capabilitydependency`)
+
+![What the “«capabilityDependency»” line looks like](assets/relations/uaf-capabilitydependency.svg)
+
+**What it means.** «capabilityDependency». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «capabilityDependency» (uaf.capabilitydependency) between two elements.
+data demo {
+    object from_side "From" { kind: "uaf.capability"; }
+    object to_side "To" { kind: "uaf.capability"; }
+    relation shows "«capabilityDependency»" @from_side -> @to_side {
+        kind: "uaf.capabilitydependency";
+    }
+}
+
+view picture "«capabilityDependency»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «satisfiesCapability» (`uaf.satisfiescapability`)
+
+![What the “«satisfiesCapability»” line looks like](assets/relations/uaf-satisfiescapability.svg)
+
+**What it means.** «satisfiesCapability». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «satisfiesCapability» (uaf.satisfiescapability) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: "uaf.capability"; }
+    relation shows "«satisfiesCapability»" @from_side -> @to_side {
+        kind: "uaf.satisfiescapability";
+    }
+}
+
+view picture "«satisfiesCapability»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «compliesWith» (`uaf.complieswith`)
+
+![What the “«compliesWith»” line looks like](assets/relations/uaf-complieswith.svg)
+
+**What it means.** «compliesWith». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «compliesWith» (uaf.complieswith) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: "uaf.standard"; }
+    relation shows "«compliesWith»" @from_side -> @to_side {
+        kind: "uaf.complieswith";
+    }
+}
+
+view picture "«compliesWith»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «mitigates» (`uaf.mitigates`)
+
+![What the “«mitigates»” line looks like](assets/relations/uaf-mitigates.svg)
+
+**What it means.** «mitigates». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «mitigates» (uaf.mitigates) between two elements.
+data demo {
+    object from_side "From" { kind: "uaf.securitycontrol"; }
+    object to_side "To" { kind: "uaf.threat"; }
+    relation shows "«mitigates»" @from_side -> @to_side {
+        kind: "uaf.mitigates";
+    }
+}
+
+view picture "«mitigates»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «milestoneDependency» (`uaf.milestonedependency`)
+
+![What the “«milestoneDependency»” line looks like](assets/relations/uaf-milestonedependency.svg)
+
+**What it means.** «milestoneDependency». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «milestoneDependency» (uaf.milestonedependency) between two elements.
+data demo {
+    object from_side "From" { kind: "uaf.projectmilestone"; }
+    object to_side "To" { kind: "uaf.projectmilestone"; }
+    relation shows "«milestoneDependency»" @from_side -> @to_side {
+        kind: "uaf.milestonedependency";
+    }
+}
+
+view picture "«milestoneDependency»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «supports» (`uaf.supports`)
+
+![What the “«supports»” line looks like](assets/relations/uaf-supports.svg)
+
+**What it means.** «supports». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «supports» (uaf.supports) between two elements.
+data demo {
+    object from_side "From" { kind: object; }
+    object to_side "To" { kind: object; }
+    relation shows "«supports»" @from_side -> @to_side {
+        kind: "uaf.supports";
+    }
+}
+
+view picture "«supports»" {
     data: [@demo];
     publication { size: content; }
     legend: off;

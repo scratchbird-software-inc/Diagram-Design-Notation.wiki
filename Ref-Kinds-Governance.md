@@ -2,7 +2,7 @@
 
 These kinds name the *who and the rules*: organizations, teams, roles, contracts, policies, classifications, entitlements. Governance relations (who owns what, which policy applies where) turn a picture of boxes into a picture of accountability.
 
-This page lists every **Governance** element kind in DDN — 26 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Governance** element kind in DDN — 42 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Matrices](Diagrams-Matrices) · [Architecture](Diagrams-Architecture) · [Trees](Diagrams-Trees). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -34,6 +34,22 @@ Related diagrams: [Matrices](Diagrams-Matrices) · [Architecture](Diagrams-Archi
 - [Decision (`dmn.decision`)](#decision-dmndecision)
 - [Business knowledge model (`dmn.bkm`)](#business-knowledge-model-dmnbkm)
 - [Decision service (`dmn.decisionservice`)](#decision-service-dmndecisionservice)
+- [Enterprise goal (`uaf.enterprisegoal`)](#enterprise-goal-uafenterprisegoal)
+- [Enterprise vision (`uaf.enterprisevision`)](#enterprise-vision-uafenterprisevision)
+- [Service policy (`uaf.servicepolicy`)](#service-policy-uafservicepolicy)
+- [Person (`uaf.person`)](#person-uafperson)
+- [Organization (`uaf.organization`)](#organization-uaforganization)
+- [Post (`uaf.post`)](#post-uafpost)
+- [Responsibility (`uaf.responsibility`)](#responsibility-uafresponsibility)
+- [Security element (`uaf.securityelement`)](#security-element-uafsecurityelement)
+- [Security control (`uaf.securitycontrol`)](#security-control-uafsecuritycontrol)
+- [Threat (`uaf.threat`)](#threat-uafthreat)
+- [Asset (`uaf.asset`)](#asset-uafasset)
+- [Standard (`uaf.standard`)](#standard-uafstandard)
+- [Standard collection (`uaf.standardcollection`)](#standard-collection-uafstandardcollection)
+- [Protocol (`uaf.protocol`)](#protocol-uafprotocol)
+- [Actual organization (`uaf.actualorganization`)](#actual-organization-uafactualorganization)
+- [Actual person (`uaf.actualperson`)](#actual-person-uafactualperson)
 
 ---
 
@@ -863,6 +879,518 @@ data demo {
 }
 
 view picture "Decision service" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Enterprise goal (`uaf.enterprisegoal`)
+
+![The Enterprise goal symbol](assets/kinds/uaf-enterprisegoal.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Enterprise goal — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Enterprise goal (uaf.enterprisegoal) on its own, drawn by the default graph view.
+data demo {
+    object example "Enterprise goal" { kind: "uaf.enterprisegoal"; }
+}
+
+view picture "Enterprise goal" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Enterprise vision (`uaf.enterprisevision`)
+
+![The Enterprise vision symbol](assets/kinds/uaf-enterprisevision.svg)
+
+**What it looks like.** Drawn as a rectangle with a wavy bottom edge (a sheet of paper). The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Enterprise vision — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Enterprise vision (uaf.enterprisevision) on its own, drawn by the default graph view.
+data demo {
+    object example "Enterprise vision" { kind: "uaf.enterprisevision"; }
+}
+
+view picture "Enterprise vision" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Service policy (`uaf.servicepolicy`)
+
+![The Service policy symbol](assets/kinds/uaf-servicepolicy.svg)
+
+**What it looks like.** Drawn as a rectangle with a wavy bottom edge (a sheet of paper). The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Service policy — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Service policy (uaf.servicepolicy) on its own, drawn by the default graph view.
+data demo {
+    object example "Service policy" { kind: "uaf.servicepolicy"; }
+}
+
+view picture "Service policy" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Person (`uaf.person`)
+
+![The Person symbol](assets/kinds/uaf-person.svg)
+
+**What it looks like.** Drawn as a stick figure. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Person — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Person (uaf.person) on its own, drawn by the default graph view.
+data demo {
+    object example "Person" { kind: "uaf.person"; }
+}
+
+view picture "Person" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Organization (`uaf.organization`)
+
+![The Organization symbol](assets/kinds/uaf-organization.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Organization — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Organization (uaf.organization) on its own, drawn by the default graph view.
+data demo {
+    object example "Organization" { kind: "uaf.organization"; }
+}
+
+view picture "Organization" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Post (`uaf.post`)
+
+![The Post symbol](assets/kinds/uaf-post.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Post — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Post (uaf.post) on its own, drawn by the default graph view.
+data demo {
+    object example "Post" { kind: "uaf.post"; }
+}
+
+view picture "Post" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Responsibility (`uaf.responsibility`)
+
+![The Responsibility symbol](assets/kinds/uaf-responsibility.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Responsibility — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Responsibility (uaf.responsibility) on its own, drawn by the default graph view.
+data demo {
+    object example "Responsibility" { kind: "uaf.responsibility"; }
+}
+
+view picture "Responsibility" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Security element (`uaf.securityelement`)
+
+![The Security element symbol](assets/kinds/uaf-securityelement.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Security element — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Security element (uaf.securityelement) on its own, drawn by the default graph view.
+data demo {
+    object example "Security element" { kind: "uaf.securityelement"; }
+}
+
+view picture "Security element" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Security control (`uaf.securitycontrol`)
+
+![The Security control symbol](assets/kinds/uaf-securitycontrol.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Security control — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Security control (uaf.securitycontrol) on its own, drawn by the default graph view.
+data demo {
+    object example "Security control" { kind: "uaf.securitycontrol"; }
+}
+
+view picture "Security control" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Threat (`uaf.threat`)
+
+![The Threat symbol](assets/kinds/uaf-threat.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Threat — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Threat (uaf.threat) on its own, drawn by the default graph view.
+data demo {
+    object example "Threat" { kind: "uaf.threat"; }
+}
+
+view picture "Threat" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Asset (`uaf.asset`)
+
+![The Asset symbol](assets/kinds/uaf-asset.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Asset — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Asset (uaf.asset) on its own, drawn by the default graph view.
+data demo {
+    object example "Asset" { kind: "uaf.asset"; }
+}
+
+view picture "Asset" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Standard (`uaf.standard`)
+
+![The Standard symbol](assets/kinds/uaf-standard.svg)
+
+**What it looks like.** Drawn as a rectangle with a wavy bottom edge (a sheet of paper). The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Standard — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Standard (uaf.standard) on its own, drawn by the default graph view.
+data demo {
+    object example "Standard" { kind: "uaf.standard"; }
+}
+
+view picture "Standard" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Standard collection (`uaf.standardcollection`)
+
+![The Standard collection symbol](assets/kinds/uaf-standardcollection.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Standard collection — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Standard collection (uaf.standardcollection) on its own, drawn by the default graph view.
+data demo {
+    object example "Standard collection" { kind: "uaf.standardcollection"; }
+}
+
+view picture "Standard collection" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Protocol (`uaf.protocol`)
+
+![The Protocol symbol](assets/kinds/uaf-protocol.svg)
+
+**What it looks like.** Drawn as a rectangle with a wavy bottom edge (a sheet of paper). The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Protocol — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Protocol (uaf.protocol) on its own, drawn by the default graph view.
+data demo {
+    object example "Protocol" { kind: "uaf.protocol"; }
+}
+
+view picture "Protocol" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Actual organization (`uaf.actualorganization`)
+
+![The Actual organization symbol](assets/kinds/uaf-actualorganization.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Actual organization — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Actual organization (uaf.actualorganization) on its own, drawn by the default graph view.
+data demo {
+    object example "Actual organization" { kind: "uaf.actualorganization"; }
+}
+
+view picture "Actual organization" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Actual person (`uaf.actualperson`)
+
+![The Actual person symbol](assets/kinds/uaf-actualperson.svg)
+
+**What it looks like.** Drawn as a stick figure. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Actual person — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Actual person (uaf.actualperson) on its own, drawn by the default graph view.
+data demo {
+    object example "Actual person" { kind: "uaf.actualperson"; }
+}
+
+view picture "Actual person" {
     data: [@demo];
     publication { size: content; }
     legend: off;

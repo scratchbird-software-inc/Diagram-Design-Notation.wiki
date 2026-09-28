@@ -2,7 +2,7 @@
 
 These kinds describe the places where systems *talk*: APIs, endpoints, topics, queues, messages, webhooks. An interface kind is a promise about shape and behaviour, not a running server — deployment is drawn separately with the deployment kinds. Use these for integration diagrams and event-driven designs.
 
-This page lists every **Interface** element kind in DDN — 28 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Interface** element kind in DDN — 37 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Architecture](Diagrams-Architecture) · [Data flow](Diagrams-Data-flow) · [Sequence](Diagrams-Sequence). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -36,6 +36,15 @@ Related diagrams: [Architecture](Diagrams-Architecture) · [Data flow](Diagrams-
 - [Participant (`soaml.participant`)](#participant-soamlparticipant)
 - [Agent (`soaml.agent`)](#agent-soamlagent)
 - [Service interface (`soaml.serviceinterface`)](#service-interface-soamlserviceinterface)
+- [Operational performer (`uaf.opperformer`)](#operational-performer-uafopperformer)
+- [Operational node (`uaf.opnode`)](#operational-node-uafopnode)
+- [Service specification (`uaf.servicespec`)](#service-specification-uafservicespec)
+- [System (`uaf.system`)](#system-uafsystem)
+- [Implementer (`uaf.implementer`)](#implementer-uafimplementer)
+- [Resource performer (`uaf.resourceperformer`)](#resource-performer-uafresourceperformer)
+- [Resource (`uaf.resource`)](#resource-uafresource)
+- [Technology (`uaf.technology`)](#technology-uaftechnology)
+- [Actual resource (`uaf.actualresource`)](#actual-resource-uafactualresource)
 
 ---
 
@@ -927,6 +936,294 @@ data demo {
 }
 
 view picture "Service interface" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Operational performer (`uaf.opperformer`)
+
+![The Operational performer symbol](assets/kinds/uaf-opperformer.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Operational performer — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Operational performer (uaf.opperformer) on its own, drawn by the default graph view.
+data demo {
+    object example "Operational performer" { kind: "uaf.opperformer"; }
+}
+
+view picture "Operational performer" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Operational node (`uaf.opnode`)
+
+![The Operational node symbol](assets/kinds/uaf-opnode.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Operational node — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Operational node (uaf.opnode) on its own, drawn by the default graph view.
+data demo {
+    object example "Operational node" { kind: "uaf.opnode"; }
+}
+
+view picture "Operational node" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Service specification (`uaf.servicespec`)
+
+![The Service specification symbol](assets/kinds/uaf-servicespec.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Service specification — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Service specification (uaf.servicespec) on its own, drawn by the default graph view.
+data demo {
+    object example "Service specification" { kind: "uaf.servicespec"; }
+}
+
+view picture "Service specification" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### System (`uaf.system`)
+
+![The System symbol](assets/kinds/uaf-system.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** System — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One System (uaf.system) on its own, drawn by the default graph view.
+data demo {
+    object example "System" { kind: "uaf.system"; }
+}
+
+view picture "System" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Implementer (`uaf.implementer`)
+
+![The Implementer symbol](assets/kinds/uaf-implementer.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Implementer — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Implementer (uaf.implementer) on its own, drawn by the default graph view.
+data demo {
+    object example "Implementer" { kind: "uaf.implementer"; }
+}
+
+view picture "Implementer" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Resource performer (`uaf.resourceperformer`)
+
+![The Resource performer symbol](assets/kinds/uaf-resourceperformer.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Resource performer — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Resource performer (uaf.resourceperformer) on its own, drawn by the default graph view.
+data demo {
+    object example "Resource performer" { kind: "uaf.resourceperformer"; }
+}
+
+view picture "Resource performer" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Resource (`uaf.resource`)
+
+![The Resource symbol](assets/kinds/uaf-resource.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Resource — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Resource (uaf.resource) on its own, drawn by the default graph view.
+data demo {
+    object example "Resource" { kind: "uaf.resource"; }
+}
+
+view picture "Resource" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Technology (`uaf.technology`)
+
+![The Technology symbol](assets/kinds/uaf-technology.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Technology — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Technology (uaf.technology) on its own, drawn by the default graph view.
+data demo {
+    object example "Technology" { kind: "uaf.technology"; }
+}
+
+view picture "Technology" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Actual resource (`uaf.actualresource`)
+
+![The Actual resource symbol](assets/kinds/uaf-actualresource.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Actual resource — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `uaf.strategic@1`, `uaf.operational@1`, `uaf.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Actual resource (uaf.actualresource) on its own, drawn by the default graph view.
+data demo {
+    object example "Actual resource" { kind: "uaf.actualresource"; }
+}
+
+view picture "Actual resource" {
     data: [@demo];
     publication { size: content; }
     legend: off;
