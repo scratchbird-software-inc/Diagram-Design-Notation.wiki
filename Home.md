@@ -42,6 +42,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | Chain events and functions (full EPC) | [EPC diagrams](Diagrams-EPC) |
 | Model functions with ICOM arrows (IDEF0) | [IDEF0 diagrams](Diagrams-IDEF0) |
 | Move tokens through places and transitions (Petri nets) | [Petri nets](Diagrams-Petri-nets) |
+| Model facts and roles (ORM 2) | [ORM diagrams](Diagrams-ORM) |
 | Map business decisions and their rules (DMN 1.4) | [DMN diagrams](Diagrams-DMN) · [Decision tables](Diagrams-Decision-tables) |
 | Learn when a flowchart is the right choice | [Flowcharts](Diagrams-Flowcharts) |
 | Turn numbers into bar, line, or pie charts | [Charts](Diagrams-Charts) |

@@ -2,7 +2,7 @@
 
 These kinds describe how data is *shaped* — records, documents, arrays, maps, time series, files, buckets. They sit between the business concepts and any one database: a `record` shape can be true of a JSON payload, a table row and a message all at once. Reach for these when the question is "what does this data look like?"
 
-This page lists every **Data** element kind in DDN — 38 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Data** element kind in DDN — 39 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [ERD](Diagrams-ERD) · [Data flow](Diagrams-Data-flow). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -46,6 +46,7 @@ Related diagrams: [ERD](Diagrams-ERD) · [Data flow](Diagrams-Data-flow). The re
 - [Operational exchange (`uaf.opexchange`)](#operational-exchange-uafopexchange)
 - [Dictionary entry (`uaf.dictionaryentry`)](#dictionary-entry-uafdictionaryentry)
 - [Information object (`epk.infoobject`)](#information-object-epkinfoobject)
+- [Value type (`orm.valuetype`)](#value-type-ormvaluetype)
 
 ---
 
@@ -1257,6 +1258,38 @@ data demo {
 }
 
 view picture "Information object" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Value type (`orm.valuetype`)
+
+![The Value type symbol](assets/kinds/orm-valuetype.svg)
+
+**What it looks like.** Drawn as an ellipse. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Value type — a data kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `orm.basic@1`.
+
+**What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Value type (orm.valuetype) on its own, drawn by the default graph view.
+data demo {
+    object example "Value type" { kind: "orm.valuetype"; }
+}
+
+view picture "Value type" {
     data: [@demo];
     publication { size: content; }
     legend: off;

@@ -20,6 +20,7 @@
 - [UML — all 14 families](Diagrams-UML) · [UML exclusions](UML-not-supported)
 - [BPMN — all 4 families](Diagrams-BPMN) · [Petri nets](Diagrams-Petri-nets) · [IDEF0](Diagrams-IDEF0) · [CMMN cases](Diagrams-CMMN) · [SysML — all 9 families](Diagrams-SysML) · [SoaML services](Diagrams-SoaML) · [UAF grid](Diagrams-UAF)
 - [ER diagrams](Diagrams-ERD) · [Chen & keys](Diagrams-ERD-Notation)
+- [ORM fact models](Diagrams-ORM)
 - [Flowcharts](Diagrams-Flowcharts) · [Decisions & loops](Diagrams-Flowcharts-Decisions)
 - [Data flow (DFD)](Diagrams-Data-flow)
 - [Architecture (C4)](Diagrams-Architecture) · [Deployment & iso](Diagrams-Architecture-Advanced)

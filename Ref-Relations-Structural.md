@@ -2,7 +2,7 @@
 
 Structural relations say two *things* belong together: a purchase belongs to a customer, a wheel is part of a car, a savings account is a kind of account. Nothing moves along these lines — they state how the world is arranged. This is the only relation family that may carry **cardinality marks** (crow’s feet, bars and circles) at its ends.
 
-This page lists every **Structural** relation in DDN — 31 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Structural** relation in DDN — 35 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Structural relations accept the participation marks `one`, `zeroone`, `many`, `zeromany` (crow’s-foot cardinality), plus `diamond` (containment — the diamond sits at the *container* end) and `triangle` (points at the more general type). Set them with `source_mark:` / `target_mark:`. Any other mark on a structural relation is an error (DDN114), and these marks on any *other* family are an error too.
 
@@ -41,6 +41,10 @@ Structural relations accept the participation marks `one`, `zeroone`, `many`, `z
 - [«assignedTo» (`uaf.assignedto`)](#«assignedto»-uafassignedto)
 - [«owns» (`uaf.owns`)](#«owns»-uafowns)
 - [Assigned to (`epk.assigned`)](#assigned-to-epkassigned)
+- [Plays (`orm.plays`)](#plays-ormplays)
+- [«subset» (`orm.subset`)](#«subset»-ormsubset)
+- [«equality» (`orm.equality`)](#«equality»-ormequality)
+- [«exclusion» (`orm.exclusion`)](#«exclusion»-ormexclusion)
 
 ---
 
@@ -1090,6 +1094,142 @@ data demo {
 }
 
 view picture "Assigned to" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Plays (`orm.plays`)
+
+![What the “Plays” line looks like](assets/relations/orm-plays.svg)
+
+**What it means.** Plays. It has no arrowheads — the relation is symmetric in meaning; the label does the talking.
+
+**Endpoint options.** The example shows crow’s-foot marks (`zeromany` on the source, `one` on the target). Swap in `one`, `zeroone`, `many`, or use `diamond`/`triangle` for containment and generalization.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Plays (orm.plays) between two elements.
+data demo {
+    object from_side "From" { kind: "orm.facttype"; }
+    object to_side "To" { kind: "orm.entitytype"; }
+    relation shows "Plays" @from_side -> @to_side {
+        kind: "orm.plays";
+        source_mark: zeromany;
+        target_mark: one;
+    }
+}
+
+view picture "Plays" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «subset» (`orm.subset`)
+
+![What the “«subset»” line looks like](assets/relations/orm-subset.svg)
+
+**What it means.** «subset». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Endpoint options.** The example shows crow’s-foot marks (`zeromany` on the source, `one` on the target). Swap in `one`, `zeroone`, `many`, or use `diamond`/`triangle` for containment and generalization.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «subset» (orm.subset) between two elements.
+data demo {
+    object from_side "From" { kind: "orm.facttype"; }
+    object to_side "To" { kind: "orm.facttype"; }
+    relation shows "«subset»" @from_side -> @to_side {
+        kind: "orm.subset";
+        source_mark: zeromany;
+        target_mark: one;
+    }
+}
+
+view picture "«subset»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «equality» (`orm.equality`)
+
+![What the “«equality»” line looks like](assets/relations/orm-equality.svg)
+
+**What it means.** «equality». It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Endpoint options.** The example shows crow’s-foot marks (`zeromany` on the source, `one` on the target). Swap in `one`, `zeroone`, `many`, or use `diamond`/`triangle` for containment and generalization.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «equality» (orm.equality) between two elements.
+data demo {
+    object from_side "From" { kind: "orm.facttype"; }
+    object to_side "To" { kind: "orm.facttype"; }
+    relation shows "«equality»" @from_side -> @to_side {
+        kind: "orm.equality";
+        source_mark: zeromany;
+        target_mark: one;
+    }
+}
+
+view picture "«equality»" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### «exclusion» (`orm.exclusion`)
+
+![What the “«exclusion»” line looks like](assets/relations/orm-exclusion.svg)
+
+**What it means.** «exclusion». It ends with a xcircle mark — read it in the arrow direction: “From → To”.
+
+**Endpoint options.** The example shows crow’s-foot marks (`zeromany` on the source, `one` on the target). Swap in `one`, `zeroone`, `many`, or use `diamond`/`triangle` for containment and generalization.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// «exclusion» (orm.exclusion) between two elements.
+data demo {
+    object from_side "From" { kind: "orm.facttype"; }
+    object to_side "To" { kind: "orm.facttype"; }
+    relation shows "«exclusion»" @from_side -> @to_side {
+        kind: "orm.exclusion";
+        source_mark: zeromany;
+        target_mark: one;
+    }
+}
+
+view picture "«exclusion»" {
     data: [@demo];
     publication { size: content; }
     legend: off;
