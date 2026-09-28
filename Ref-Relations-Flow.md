@@ -2,7 +2,7 @@
 
 Flow relations say *data moves this way*: read, write, replicate, publish, load, sync. The arrow points the way the bytes travel. A flow says nothing about *how* it moves — mechanism, schedule and guarantees are separate properties, so “replicates” and “replicates every 5 minutes over TLS” are the same line with different notes.
 
-This page lists every **Flow** relation in DDN — 20 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Flow** relation in DDN — 21 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Flow relations end in a **filled arrow** (forward payload movement). Cardinality marks are not allowed here — the line is about movement, not participation. Label the line with what travels (“orders”, “nightly snapshot”).
 
@@ -30,6 +30,7 @@ Flow relations end in a **filled arrow** (forward payload movement). Cardinality
 - [routes rejected data to (`reject`)](#routes-rejected-data-to-reject)
 - [Data transfer (`dfd.data`)](#data-transfer-dfddata)
 - [Item flow (`sysml.flow`)](#item-flow-sysmlflow)
+- [Informs (`epk.infoflow`)](#informs-epkinfoflow)
 
 ---
 
@@ -625,6 +626,36 @@ data demo {
 }
 
 view picture "Item flow" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Informs (`epk.infoflow`)
+
+![What the “Informs” line looks like](assets/relations/epk-infoflow.svg)
+
+**What it means.** Informs. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Informs (epk.infoflow) between two elements.
+data demo {
+    object from_side "From" { kind: "epk.infoobject"; }
+    object to_side "To" { kind: "epk.infoobject"; }
+    relation shows "Informs" @from_side -> @to_side {
+        kind: "epk.infoflow";
+    }
+}
+
+view picture "Informs" {
     data: [@demo];
     publication { size: content; }
     legend: off;

@@ -2,7 +2,7 @@
 
 These kinds name the *who and the rules*: organizations, teams, roles, contracts, policies, classifications, entitlements. Governance relations (who owns what, which policy applies where) turn a picture of boxes into a picture of accountability.
 
-This page lists every **Governance** element kind in DDN — 42 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Governance** element kind in DDN — 44 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Matrices](Diagrams-Matrices) · [Architecture](Diagrams-Architecture) · [Trees](Diagrams-Trees). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -50,6 +50,8 @@ Related diagrams: [Matrices](Diagrams-Matrices) · [Architecture](Diagrams-Archi
 - [Protocol (`uaf.protocol`)](#protocol-uafprotocol)
 - [Actual organization (`uaf.actualorganization`)](#actual-organization-uafactualorganization)
 - [Actual person (`uaf.actualperson`)](#actual-person-uafactualperson)
+- [Organizational unit (`epk.orgunit`)](#organizational-unit-epkorgunit)
+- [Role (`epk.role`)](#role-epkrole)
 
 ---
 
@@ -1391,6 +1393,70 @@ data demo {
 }
 
 view picture "Actual person" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Organizational unit (`epk.orgunit`)
+
+![The Organizational unit symbol](assets/kinds/epk-orgunit.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Organizational unit — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees).
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Organizational unit (epk.orgunit) on its own, drawn by the default graph view.
+data demo {
+    object example "Organizational unit" { kind: "epk.orgunit"; }
+}
+
+view picture "Organizational unit" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Role (`epk.role`)
+
+![The Role symbol](assets/kinds/epk-role.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Role — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees).
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Role (epk.role) on its own, drawn by the default graph view.
+data demo {
+    object example "Role" { kind: "epk.role"; }
+}
+
+view picture "Role" {
     data: [@demo];
     publication { size: content; }
     legend: off;

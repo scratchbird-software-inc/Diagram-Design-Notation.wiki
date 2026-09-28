@@ -92,6 +92,16 @@ view container "Shop / containers" {
 
 Every symbol on this page (and every variant of it) is explained in the reference: [activity & process kinds](Ref-Kinds-Activity) · [interface & messaging kinds](Ref-Kinds-Interface) · [governance & responsibility kinds](Ref-Kinds-Governance) · [namespace & catalog kinds](Ref-Kinds-Namespace) · [dependency relations](Ref-Relations-Dependency) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
 
+## C4 deployment & dynamic views
+
+The **C4 deployment diagram** (`c4.deployment@1`) draws the same 3D nodes,
+devices, artifacts and communication paths as the UML deployment machinery,
+in C4 clothing. The **C4 dynamic diagram** (`c4.dynamic@1`) is a numbered
+message view: every message carries a sequence number (`1`, `2`, `2.1` for
+replies) and the tool enforces the numbering. Any element can carry **tags**
+— `x_c4tag: { tags: [ "infra", "edge" ] }` — which render as an italic
+`[tag, …]` chip under the node, the C4 styling-legend form.
+
 ## Deployment diagrams (uml.deployment@1, B1-058 / RFC-122)
 
 The `uml.deployment@1` profile covers UML 2.5.1 deployment diagrams:

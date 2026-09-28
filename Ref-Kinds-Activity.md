@@ -2,7 +2,7 @@
 
 These kinds describe *doing*: activities, pipelines, jobs, runs, schedules — and the classic flowchart shapes (start, process, decision) that profiles like `flow.basic@1` dress up. Use them whenever the diagram tells a story in time: steps, hand-offs, branches, retries.
 
-This page lists every **Activity** element kind in DDN — 72 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Activity** element kind in DDN — 73 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Diagrams-Flowcharts-Decisions) · [Data flow](Diagrams-Data-flow) · [Architecture](Diagrams-Architecture). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -80,6 +80,7 @@ Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Di
 - [Collate (`flow.collate`)](#collate-flowcollate)
 - [Sort (`flow.sort`)](#sort-flowsort)
 - [Parallel mode (`flow.parallelmode`)](#parallel-mode-flowparallelmode)
+- [Process link (`epk.processlink`)](#process-link-epkprocesslink)
 
 ---
 
@@ -2379,6 +2380,38 @@ data demo {
 }
 
 view picture "Parallel mode" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Process link (`epk.processlink`)
+
+![The Process link symbol](assets/kinds/epk-processlink.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Process link — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture).
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Process link (epk.processlink) on its own, drawn by the default graph view.
+data demo {
+    object example "Process link" { kind: "epk.processlink"; }
+}
+
+view picture "Process link" {
     data: [@demo];
     publication { size: content; }
     legend: off;
