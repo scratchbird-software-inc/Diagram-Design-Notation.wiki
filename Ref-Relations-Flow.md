@@ -2,7 +2,7 @@
 
 Flow relations say *data moves this way*: read, write, replicate, publish, load, sync. The arrow points the way the bytes travel. A flow says nothing about *how* it moves — mechanism, schedule and guarantees are separate properties, so “replicates” and “replicates every 5 minutes over TLS” are the same line with different notes.
 
-This page lists every **Flow** relation in DDN — 21 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Flow** relation in DDN — 23 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Flow relations end in a **filled arrow** (forward payload movement). Cardinality marks are not allowed here — the line is about movement, not participation. Label the line with what travels (“orders”, “nightly snapshot”).
 
@@ -31,6 +31,8 @@ Flow relations end in a **filled arrow** (forward payload movement). Cardinality
 - [Data transfer (`dfd.data`)](#data-transfer-dfddata)
 - [Item flow (`sysml.flow`)](#item-flow-sysmlflow)
 - [Informs (`epk.infoflow`)](#informs-epkinfoflow)
+- [Flow (`idef0.flow`)](#flow-idef0flow)
+- [Call (`idef0.call`)](#call-idef0call)
 
 ---
 
@@ -656,6 +658,66 @@ data demo {
 }
 
 view picture "Informs" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Flow (`idef0.flow`)
+
+![What the “Flow” line looks like](assets/relations/idef0-flow.svg)
+
+**What it means.** Flows. It ends with a filled arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Flow (idef0.flow) between two elements.
+data demo {
+    object from_side "From" { kind: "idef0.activity"; }
+    object to_side "To" { kind: "idef0.activity"; }
+    relation shows "Flow" @from_side -> @to_side {
+        kind: "idef0.flow";
+    }
+}
+
+view picture "Flow" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Call (`idef0.call`)
+
+![What the “Call” line looks like](assets/relations/idef0-call.svg)
+
+**What it means.** Calls. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Call (idef0.call) between two elements.
+data demo {
+    object from_side "From" { kind: "idef0.activity"; }
+    object to_side "To" { kind: "idef0.activity"; }
+    relation shows "Call" @from_side -> @to_side {
+        kind: "idef0.call";
+    }
+}
+
+view picture "Call" {
     data: [@demo];
     publication { size: content; }
     legend: off;

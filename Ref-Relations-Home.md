@@ -2,12 +2,12 @@
 
 Relations are the lines. In DDN every line is *typed*: it declares what kind of connection it is, and the drawing follows from that — dashed open arrows for dependencies, solid filled arrows for flows and control, crow's feet for structural cardinality. You never draw an arrowhead by hand; you say what the connection *means*.
 
-Pick a family to browse all 167 relation kinds:
+Pick a family to browse all 169 relation kinds:
 
 | Family | Relations | One-line gist |
 | --- | --- | --- |
 | [Structural relations](Ref-Relations-Structural) | 31 | things belong together; the only lines that carry cardinality marks |
-| [Flow (data movement) relations](Ref-Relations-Flow) | 21 | data moves this way |
+| [Flow (data movement) relations](Ref-Relations-Flow) | 23 | data moves this way |
 | [Dependency & reference relations](Ref-Relations-Dependency) | 39 | this needs that — no data implied |
 | [Mapping & representation relations](Ref-Relations-Mapping) | 20 | this stands for that |
 | [Control & orchestration relations](Ref-Relations-Control) | 23 | what happens next |

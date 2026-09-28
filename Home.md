@@ -40,6 +40,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | Draw service architectures (SoaML 1.0.1) | [SoaML diagrams](Diagrams-SoaML) |
 | Describe an enterprise architecture (UAF 1.2, all 12 domains) | [UAF diagrams](Diagrams-UAF) |
 | Chain events and functions (full EPC) | [EPC diagrams](Diagrams-EPC) |
+| Model functions with ICOM arrows (IDEF0) | [IDEF0 diagrams](Diagrams-IDEF0) |
 | Map business decisions and their rules (DMN 1.4) | [DMN diagrams](Diagrams-DMN) · [Decision tables](Diagrams-Decision-tables) |
 | Learn when a flowchart is the right choice | [Flowcharts](Diagrams-Flowcharts) |
 | Turn numbers into bar, line, or pie charts | [Charts](Diagrams-Charts) |
