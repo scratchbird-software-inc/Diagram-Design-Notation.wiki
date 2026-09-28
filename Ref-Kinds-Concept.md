@@ -2,7 +2,7 @@
 
 These kinds are for the *meaning* layer — the business ideas a diagram talks about, before anybody decides how to store or build them. Use them when the argument is "what do we mean by a customer?" rather than "which table is that in?". A concept diagram stays true even when the database underneath changes, which is exactly why you would draw one.
 
-This page lists every **Concept** element kind in DDN — 52 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Concept** element kind in DDN — 55 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [ERD](Diagrams-ERD) · [ERD Notation](Diagrams-ERD-Notation) · [Fishbone](Diagrams-Fishbone) · [States](Diagrams-States) · [Decision tables](Diagrams-Decision-tables). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -60,6 +60,9 @@ Related diagrams: [ERD](Diagrams-ERD) · [ERD Notation](Diagrams-ERD-Notation) �
 - [Family person (`family.person`)](#family-person-familyperson)
 - [Partnership union (`family.union`)](#partnership-union-familyunion)
 - [Flow specification (`sysml.flowspec`)](#flow-specification-sysmlflowspec)
+- [Service contract (`soaml.servicecontract`)](#service-contract-soamlservicecontract)
+- [Capability (`soaml.capability`)](#capability-soamlcapability)
+- [Milestone (`soaml.milestone`)](#milestone-soamlmilestone)
 
 ---
 
@@ -1719,6 +1722,102 @@ data demo {
 }
 
 view picture "Flow specification" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Service contract (`soaml.servicecontract`)
+
+![The Service contract symbol](assets/kinds/soaml-servicecontract.svg)
+
+**What it looks like.** Drawn as a collab shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Service contract — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `soaml.services@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Service contract (soaml.servicecontract) on its own, drawn by the default graph view.
+data demo {
+    object example "Service contract" { kind: "soaml.servicecontract"; }
+}
+
+view picture "Service contract" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Capability (`soaml.capability`)
+
+![The Capability symbol](assets/kinds/soaml-capability.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Capability — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `soaml.services@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Capability (soaml.capability) on its own, drawn by the default graph view.
+data demo {
+    object example "Capability" { kind: "soaml.capability"; }
+}
+
+view picture "Capability" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Milestone (`soaml.milestone`)
+
+![The Milestone symbol](assets/kinds/soaml-milestone.svg)
+
+**What it looks like.** Drawn as a rounded rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Milestone — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `soaml.services@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Milestone (soaml.milestone) on its own, drawn by the default graph view.
+data demo {
+    object example "Milestone" { kind: "soaml.milestone"; }
+}
+
+view picture "Milestone" {
     data: [@demo];
     publication { size: content; }
     legend: off;

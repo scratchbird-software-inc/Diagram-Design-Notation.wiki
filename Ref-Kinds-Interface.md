@@ -2,7 +2,7 @@
 
 These kinds describe the places where systems *talk*: APIs, endpoints, topics, queues, messages, webhooks. An interface kind is a promise about shape and behaviour, not a running server — deployment is drawn separately with the deployment kinds. Use these for integration diagrams and event-driven designs.
 
-This page lists every **Interface** element kind in DDN — 25 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Interface** element kind in DDN — 28 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Architecture](Diagrams-Architecture) · [Data flow](Diagrams-Data-flow) · [Sequence](Diagrams-Sequence). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -33,6 +33,9 @@ Related diagrams: [Architecture](Diagrams-Architecture) · [Data flow](Diagrams-
 - [Wireframe list (`ui.list`)](#wireframe-list-uilist)
 - [Value type (`sysml.valuetype`)](#value-type-sysmlvaluetype)
 - [Interface block (`sysml.interfaceblock`)](#interface-block-sysmlinterfaceblock)
+- [Participant (`soaml.participant`)](#participant-soamlparticipant)
+- [Agent (`soaml.agent`)](#agent-soamlagent)
+- [Service interface (`soaml.serviceinterface`)](#service-interface-soamlserviceinterface)
 
 ---
 
@@ -828,6 +831,102 @@ data demo {
 }
 
 view picture "Interface block" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Participant (`soaml.participant`)
+
+![The Participant symbol](assets/kinds/soaml-participant.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Participant — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `soaml.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Participant (soaml.participant) on its own, drawn by the default graph view.
+data demo {
+    object example "Participant" { kind: "soaml.participant"; }
+}
+
+view picture "Participant" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Agent (`soaml.agent`)
+
+![The Agent symbol](assets/kinds/soaml-agent.svg)
+
+**What it looks like.** Drawn as a stick figure. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Agent — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `soaml.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Agent (soaml.agent) on its own, drawn by the default graph view.
+data demo {
+    object example "Agent" { kind: "soaml.agent"; }
+}
+
+view picture "Agent" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Service interface (`soaml.serviceinterface`)
+
+![The Service interface symbol](assets/kinds/soaml-serviceinterface.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Service interface — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `soaml.services@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Service interface (soaml.serviceinterface) on its own, drawn by the default graph view.
+data demo {
+    object example "Service interface" { kind: "soaml.serviceinterface"; }
+}
+
+view picture "Service interface" {
     data: [@demo];
     publication { size: content; }
     legend: off;

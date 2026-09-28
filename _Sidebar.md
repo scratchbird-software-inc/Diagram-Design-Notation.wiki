@@ -18,7 +18,7 @@
 
 **Diagram types**
 - [UML — all 14 families](Diagrams-UML) · [UML exclusions](UML-not-supported)
-- [BPMN — all 4 families](Diagrams-BPMN) · [CMMN cases](Diagrams-CMMN) · [SysML — all 9 families](Diagrams-SysML)
+- [BPMN — all 4 families](Diagrams-BPMN) · [CMMN cases](Diagrams-CMMN) · [SysML — all 9 families](Diagrams-SysML) · [SoaML services](Diagrams-SoaML)
 - [ER diagrams](Diagrams-ERD) · [Chen & keys](Diagrams-ERD-Notation)
 - [Flowcharts](Diagrams-Flowcharts) · [Decisions & loops](Diagrams-Flowcharts-Decisions)
 - [Data flow (DFD)](Diagrams-Data-flow)
