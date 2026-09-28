@@ -134,7 +134,7 @@ Plain-language meanings for the words DDN uses. If a wiki page uses one of these
 
 **Return (sequence)** — a dashed message arrow back to the caller (`x_return: true`), making request/response pairs explicit.
 
-**ScratchWeaver** — the project that *sponsors* the open-source ddn family (ddn, ddn-viewer, ddn-designer), and also the commercial full diagramming suite built on ddn (subscription, with some on-site licensing). The other commercial sibling is **ScratchRobin**, the database console/BI package that owns backend engines like KEEL. None of the commercial parts are in this wiki's free tools.
+**ScratchWeaver** — the project that *sponsors* the open-source ddn family (ddn, ddn-viewer, ddn-designer), and also the commercial full diagramming suite built on ddn (subscription, with some on-site licensing). The other commercial sibling is **[ScratchRobin](https://github.com/scratchbird-software-inc/CDEadmin)**, the database console/BI package that owns backend engines like KEEL. The company is [ScratchBird Software Inc](https://www.scratchbird.ca) ([ScratchBird on GitHub](https://github.com/scratchbird-software-inc/ScratchBird)). None of the commercial parts are in this wiki's free tools.
 
 **Source** — the DDN text itself. The "source drawer" is where you read and edit it in the tool.
 
