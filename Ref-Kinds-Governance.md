@@ -2,7 +2,7 @@
 
 These kinds name the *who and the rules*: organizations, teams, roles, contracts, policies, classifications, entitlements. Governance relations (who owns what, which policy applies where) turn a picture of boxes into a picture of accountability.
 
-This page lists every **Governance** element kind in DDN — 44 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Governance** element kind in DDN — 47 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Matrices](Diagrams-Matrices) · [Architecture](Diagrams-Architecture) · [Trees](Diagrams-Trees). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -52,6 +52,9 @@ Related diagrams: [Matrices](Diagrams-Matrices) · [Architecture](Diagrams-Archi
 - [Actual person (`uaf.actualperson`)](#actual-person-uafactualperson)
 - [Organizational unit (`epk.orgunit`)](#organizational-unit-epkorgunit)
 - [Role (`epk.role`)](#role-epkrole)
+- [Customer / supplier (`vsm.customer`)](#customer-/-supplier-vsmcustomer)
+- [Production control (`vsm.control`)](#production-control-vsmcontrol)
+- [Operator (`vsm.operator`)](#operator-vsmoperator)
 
 ---
 
@@ -1457,6 +1460,102 @@ data demo {
 }
 
 view picture "Role" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Customer / supplier (`vsm.customer`)
+
+![The Customer / supplier symbol](assets/kinds/vsm-customer.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Customer / supplier — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `vsm.basic@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Customer / supplier (vsm.customer) on its own, drawn by the default graph view.
+data demo {
+    object example "Customer / supplier" { kind: "vsm.customer"; }
+}
+
+view picture "Customer / supplier" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Production control (`vsm.control`)
+
+![The Production control symbol](assets/kinds/vsm-control.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Production control — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `vsm.basic@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Production control (vsm.control) on its own, drawn by the default graph view.
+data demo {
+    object example "Production control" { kind: "vsm.control"; }
+}
+
+view picture "Production control" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Operator (`vsm.operator`)
+
+![The Operator symbol](assets/kinds/vsm-operator.svg)
+
+**What it looks like.** Drawn as a stick figure. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Operator — a governance kind..
+
+**Where it shows up.** diagram pages: [Matrices](Diagrams-Matrices), [Architecture](Diagrams-Architecture), [Trees](Diagrams-Trees); profiles such as `vsm.basic@1`.
+
+**What you can add.** Everything optional: `owner`, `classification`, `contract`, `quality`, `scope`, plus `description`, `maturity` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Operator (vsm.operator) on its own, drawn by the default graph view.
+data demo {
+    object example "Operator" { kind: "vsm.operator"; }
+}
+
+view picture "Operator" {
     data: [@demo];
     publication { size: content; }
     legend: off;

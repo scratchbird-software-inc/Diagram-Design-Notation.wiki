@@ -2,7 +2,7 @@
 
 Flow relations say *data moves this way*: read, write, replicate, publish, load, sync. The arrow points the way the bytes travel. A flow says nothing about *how* it moves — mechanism, schedule and guarantees are separate properties, so “replicates” and “replicates every 5 minutes over TLS” are the same line with different notes.
 
-This page lists every **Flow** relation in DDN — 26 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Flow** relation in DDN — 31 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Flow relations end in a **filled arrow** (forward payload movement). Cardinality marks are not allowed here — the line is about movement, not participation. Label the line with what travels (“orders”, “nightly snapshot”).
 
@@ -36,6 +36,11 @@ Flow relations end in a **filled arrow** (forward payload movement). Cardinality
 - [Arc (`petri.arc`)](#arc-petriarc)
 - [Inhibits (`petri.inhibitor`)](#inhibits-petriinhibitor)
 - [Reads (`petri.testarc`)](#reads-petritestarc)
+- [Material flow (`vsm.material`)](#material-flow-vsmmaterial)
+- [Push (`vsm.push`)](#push-vsmpush)
+- [Pull (`vsm.pull`)](#pull-vsmpull)
+- [Electronic information (`vsm.einfo`)](#electronic-information-vsmeinfo)
+- [Manual information (`vsm.minfo`)](#manual-information-vsmminfo)
 
 ---
 
@@ -811,6 +816,156 @@ data demo {
 }
 
 view picture "Reads" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Material flow (`vsm.material`)
+
+![What the “Material flow” line looks like](assets/relations/vsm-material.svg)
+
+**What it means.** Flows. It ends with a filled arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Material flow (vsm.material) between two elements.
+data demo {
+    object from_side "From" { kind: "vsm.process"; }
+    object to_side "To" { kind: "vsm.process"; }
+    relation shows "Material flow" @from_side -> @to_side {
+        kind: "vsm.material";
+    }
+}
+
+view picture "Material flow" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Push (`vsm.push`)
+
+![What the “Push” line looks like](assets/relations/vsm-push.svg)
+
+**What it means.** Pushes. It ends with a filled arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Push (vsm.push) between two elements.
+data demo {
+    object from_side "From" { kind: "vsm.process"; }
+    object to_side "To" { kind: "vsm.process"; }
+    relation shows "Push" @from_side -> @to_side {
+        kind: "vsm.push";
+    }
+}
+
+view picture "Push" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Pull (`vsm.pull`)
+
+![What the “Pull” line looks like](assets/relations/vsm-pull.svg)
+
+**What it means.** Pulls. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Pull (vsm.pull) between two elements.
+data demo {
+    object from_side "From" { kind: "vsm.process"; }
+    object to_side "To" { kind: "vsm.process"; }
+    relation shows "Pull" @from_side -> @to_side {
+        kind: "vsm.pull";
+    }
+}
+
+view picture "Pull" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Electronic information (`vsm.einfo`)
+
+![What the “Electronic information” line looks like](assets/relations/vsm-einfo.svg)
+
+**What it means.** Informs (electronic). It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Electronic information (vsm.einfo) between two elements.
+data demo {
+    object from_side "From" { kind: "vsm.process"; }
+    object to_side "To" { kind: "vsm.process"; }
+    relation shows "Electronic information" @from_side -> @to_side {
+        kind: "vsm.einfo";
+    }
+}
+
+view picture "Electronic information" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Manual information (`vsm.minfo`)
+
+![What the “Manual information” line looks like](assets/relations/vsm-minfo.svg)
+
+**What it means.** Informs. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Manual information (vsm.minfo) between two elements.
+data demo {
+    object from_side "From" { kind: "vsm.process"; }
+    object to_side "To" { kind: "vsm.process"; }
+    relation shows "Manual information" @from_side -> @to_side {
+        kind: "vsm.minfo";
+    }
+}
+
+view picture "Manual information" {
     data: [@demo];
     publication { size: content; }
     legend: off;
