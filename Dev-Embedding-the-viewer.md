@@ -1,6 +1,6 @@
 # Embedding the viewer — the tool as a component
 
-Instead of wiring up the runtime yourself, you can embed the whole DDN tool in an iframe and treat it like a component: pan, zoom, fit, drawers, and export come built in, and your page controls the chrome. The tool is a single self-contained HTML file, so any static host works.
+Instead of wiring up the runtime yourself, you can embed the whole ddn-viewer tool in an iframe and treat it like a component: pan, zoom, fit, drawers, and export come built in, and your page controls the chrome. The tool is a single self-contained HTML file, so any static host works.
 
 Two families of controls:
 

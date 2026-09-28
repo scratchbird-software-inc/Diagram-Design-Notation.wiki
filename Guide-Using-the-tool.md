@@ -1,6 +1,6 @@
 # Using the tool — the full walkthrough
 
-This is the grand tour of the DDN tool that runs in your browser: [open it here](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html). Every button, every drawer, what it's for, and why you'd use it.
+This is the grand tour of ddn-designer, the free tool that runs in your browser: [open it here](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html). Every button, every drawer, what it's for, and why you'd use it.
 
 The screenshots below were taken against the live 0.7.0 site. They were captured with the tool's documented `?worker=off` fallback pinned in the URL — headless screenshots can race the normal background renderer, so the shots use the synchronous path. **The picture you see is identical either way**; the fallback only changes *where* the drawing maths runs. Numbered red dots match the legend under each image.
 
