@@ -110,6 +110,29 @@ view crosswalk "Crosswalk / timing in seconds" {
 - **Sequence diagrams for everything.** One conversation per diagram. The tenth lifeline means you need two diagrams (or a [DFD](Diagrams-Data-flow)).
 - **Timing bands with fake precision.** If you don't know whether amber is 4 or 5 seconds, the timing diagram is fiction. Use it when the numbers are real (or deliberately proposed).
 
+## Message sequence charts (MSC / Z.120)
+
+The ITU-T Z.120 message sequence chart is the standards-world sibling of the
+sequence diagram — same lifelines and messages, slightly different furniture.
+The `msc.basic@1` profile draws it with the same engine, plus the MSC
+specials:
+
+- **HMSC references** — a `«ref»` participant box that points at another
+  chart instead of repeating it (`msc.hmscref` + a view binding).
+- **Coregions** — a fragment where the enclosed messages may happen in any
+  order (`coreg`).
+- **Instance creation / stop** — a `create` sort starts a lifeline mid-chart;
+  a `delete` sort ends it with the stop cross.
+- **Message loss** — the `lost` sort: a message that vanishes, drawn with a
+  free end.
+- **Inline expressions** — small stadium boxes on a lifeline carrying a
+  condition or note (state invariants).
+
+Everything the sequence view checks applies here too (message sorts, fragment
+nesting, timing constraints). MSC document interchange and formal ITU
+conformance are out of scope. Example: `basics/93-msc.ddn` in the
+[gallery](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/).
+
 ## Elements & relations used
 
 Every symbol on this page (and every variant of it) is explained in the reference: [interface & messaging kinds](Ref-Kinds-Interface) · [activity & process kinds](Ref-Kinds-Activity) · [control relations (what happens next)](Ref-Relations-Control) — or browse the [full element & relation catalogue](Ref-Element-reference).
