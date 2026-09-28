@@ -2,7 +2,7 @@
 
 Flow relations say *data moves this way*: read, write, replicate, publish, load, sync. The arrow points the way the bytes travel. A flow says nothing about *how* it moves — mechanism, schedule and guarantees are separate properties, so “replicates” and “replicates every 5 minutes over TLS” are the same line with different notes.
 
-This page lists every **Flow** relation in DDN — 23 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Flow** relation in DDN — 26 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Flow relations end in a **filled arrow** (forward payload movement). Cardinality marks are not allowed here — the line is about movement, not participation. Label the line with what travels (“orders”, “nightly snapshot”).
 
@@ -33,6 +33,9 @@ Flow relations end in a **filled arrow** (forward payload movement). Cardinality
 - [Informs (`epk.infoflow`)](#informs-epkinfoflow)
 - [Flow (`idef0.flow`)](#flow-idef0flow)
 - [Call (`idef0.call`)](#call-idef0call)
+- [Arc (`petri.arc`)](#arc-petriarc)
+- [Inhibits (`petri.inhibitor`)](#inhibits-petriinhibitor)
+- [Reads (`petri.testarc`)](#reads-petritestarc)
 
 ---
 
@@ -718,6 +721,96 @@ data demo {
 }
 
 view picture "Call" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Arc (`petri.arc`)
+
+![What the “Arc” line looks like](assets/relations/petri-arc.svg)
+
+**What it means.** Flows. It ends with a filled arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Arc (petri.arc) between two elements.
+data demo {
+    object from_side "From" { kind: "petri.place"; }
+    object to_side "To" { kind: "petri.place"; }
+    relation shows "Arc" @from_side -> @to_side {
+        kind: "petri.arc";
+    }
+}
+
+view picture "Arc" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Inhibits (`petri.inhibitor`)
+
+![What the “Inhibits” line looks like](assets/relations/petri-inhibitor.svg)
+
+**What it means.** Inhibits. It ends with a circle mark — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Inhibits (petri.inhibitor) between two elements.
+data demo {
+    object from_side "From" { kind: "petri.place"; }
+    object to_side "To" { kind: "petri.transition"; }
+    relation shows "Inhibits" @from_side -> @to_side {
+        kind: "petri.inhibitor";
+    }
+}
+
+view picture "Inhibits" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Reads (`petri.testarc`)
+
+![What the “Reads” line looks like](assets/relations/petri-testarc.svg)
+
+**What it means.** Reads. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Reads (petri.testarc) between two elements.
+data demo {
+    object from_side "From" { kind: "petri.place"; }
+    object to_side "To" { kind: "petri.place"; }
+    relation shows "Reads" @from_side -> @to_side {
+        kind: "petri.testarc";
+    }
+}
+
+view picture "Reads" {
     data: [@demo];
     publication { size: content; }
     legend: off;
