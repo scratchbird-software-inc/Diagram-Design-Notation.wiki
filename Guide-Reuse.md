@@ -90,6 +90,26 @@ Rules of the road: every file starts `ddn "0.5";`, imports sit before the first 
 
 **A quiet preference:** single-file self-contained is the default choice. Split only when reuse across deliverables justifies it — one file is the easiest thing to validate, email, and ship.
 
+### 7. Drill-down nodes (reuse *whole views*)
+
+A node can point at another view instead of duplicating its content: give it
+`x_subdiagram: { view: "detail_view_id" }` and pick how the detail shows:
+
+- **badge** (the default) — just a `↗ ref` badge in the corner. The detail
+  stays a separate view you open on its own.
+- **inline** — the detail view renders live, full fidelity, inside the node.
+- **thumbnail** — the detail view renders live but *simplified*: only the
+  shapes and edges, every bit of text suppressed. Great for "you can see the
+  structure, zoom in to read it".
+
+And **frozen** — `frozen: true` with a stored `snapshot` — embeds a stored
+picture that never re-renders. It only changes when *you* (or your tooling)
+rewrite the snapshot property, so a published document keeps the exact
+thumbnail it shipped with, even while the detail view keeps evolving. One
+level of nesting only; a frozen snapshot must be an SVG document (max 512
+KiB). Example: `basics/90-drilldown.ddn` in the
+[gallery](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/).
+
 ## The complete reuse example
 
 Everything at once — a field group, a relation property set, and a fragment. Paste it into the [tool's source drawer](Guide-Using-the-tool) and Apply:
