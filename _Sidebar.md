@@ -35,7 +35,7 @@
 - [Timelines & gantt](Diagrams-Timelines)
 - [Fishbone](Diagrams-Fishbone)
 - [State machines](Diagrams-States)
-- [Networks](Diagrams-Networks)
+- [Networks](Diagrams-Networks) · [Icons](Diagrams-Icons)
 
 **Developers**
 - [Quickstart](Dev-Quickstart)
