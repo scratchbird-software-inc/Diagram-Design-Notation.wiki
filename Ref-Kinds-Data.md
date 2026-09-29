@@ -2,7 +2,7 @@
 
 These kinds describe how data is *shaped* — records, documents, arrays, maps, time series, files, buckets. They sit between the business concepts and any one database: a `record` shape can be true of a JSON payload, a table row and a message all at once. Reach for these when the question is "what does this data look like?"
 
-This page lists every **Data** element kind in DDN — 39 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Data** element kind in DDN — 41 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [ERD](Diagrams-ERD) · [Data flow](Diagrams-Data-flow). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -47,6 +47,8 @@ Related diagrams: [ERD](Diagrams-ERD) · [Data flow](Diagrams-Data-flow). The re
 - [Dictionary entry (`uaf.dictionaryentry`)](#dictionary-entry-uafdictionaryentry)
 - [Information object (`epk.infoobject`)](#information-object-epkinfoobject)
 - [Value type (`orm.valuetype`)](#value-type-ormvaluetype)
+- [Variable (`fbd.variable`)](#variable-fbdvariable)
+- [Label (`ladder.label`)](#label-ladderlabel)
 
 ---
 
@@ -1290,6 +1292,70 @@ data demo {
 }
 
 view picture "Value type" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Variable (`fbd.variable`)
+
+![The Variable symbol](assets/kinds/fbd-variable.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Variable — a data kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `fbd.basic@1`.
+
+**What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Variable (fbd.variable) on its own, drawn by the default graph view.
+data demo {
+    object example "Variable" { kind: "fbd.variable"; }
+}
+
+view picture "Variable" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Label (`ladder.label`)
+
+![The Label symbol](assets/kinds/ladder-label.svg)
+
+**What it looks like.** Drawn as a tag shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Label — a data kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [Data flow](Diagrams-Data-flow); profiles such as `ladder.basic@1`.
+
+**What you can add.** Everything optional: `datatype`, `representation`, `shape` (scalar/object/array/map/set/variant), nested `fields { … }`, plus `role`, `workload`, `maturity`, `description` and `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Label (ladder.label) on its own, drawn by the default graph view.
+data demo {
+    object example "Label" { kind: "ladder.label"; }
+}
+
+view picture "Label" {
     data: [@demo];
     publication { size: content; }
     legend: off;
