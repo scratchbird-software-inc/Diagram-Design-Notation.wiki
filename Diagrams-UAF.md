@@ -27,6 +27,8 @@ The vocabulary is enforced: capability dependencies run between capabilities, ex
 
 ## What UAF doesn't do here
 
+Cross-domain traceability works across files, the way UAF intends: an [architecture container](Guide-Cross-file-addressing) groups the per-domain files into one described architecture, and «mapsTo» relations then address elements in other files by module-qualified identity — validated, with off-page badges where a mapping leaves the current view.
+
 UAF XMI file interchange, architecture analysis or execution, and formal OMG certification are out of scope. DDN draws and validates the notation across the full domain grid; it does not analyze the architecture.
 
 ## Elements & relations used

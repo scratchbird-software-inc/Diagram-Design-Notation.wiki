@@ -57,6 +57,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | Write less DDN for the same diagram | [Compact syntax](Guide-Compact-syntax) · [Reuse](Guide-Reuse) |
 | Make it look exactly right | [Layout and appearance](Guide-Layout-and-appearance) |
 | Map DDN onto ISO/IEC/IEEE 42010 | [Architecture descriptions](Guide-Architecture-descriptions) |
+| Reference elements across .ddn files | [Cross-file addressing](Guide-Cross-file-addressing) |
 | Keep a dashboard fresh | [Live data](Guide-Live-data) |
 | Put a live diagram in my own web page | [Dev quickstart](Dev-Quickstart) |
 | Look up syntax / an error code / a URL parameter | [Syntax summary](Ref-Syntax-summary) · [Error messages](Ref-Error-messages) · [URL parameters](Ref-Keyboard-and-URL-parameters) |
