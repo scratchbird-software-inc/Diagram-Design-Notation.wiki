@@ -46,6 +46,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | Map material and information flow (VSM) | [VSM diagrams](Diagrams-VSM) |
 | Bind icon sets to kinds (icon libraries) | [Icon libraries](Diagrams-Icons) |
 | Describe telecom systems (SDL / Z.100) | [SDL diagrams](Diagrams-SDL) |
+| Browse the shipped symbol libraries | [Network](Symbols-Network) · [VSM](Symbols-VSM) · [P&ID](Symbols-PID) · [Electrical](Symbols-Electrical) |
 | Wire typed function blocks (IEC 61131-3 FBD) | [FBD diagrams](Diagrams-FBD) |
 | Draw ladder-logic rungs (IEC 61131-3 LD) | [Ladder diagrams](Diagrams-Ladder) |
 | Map business decisions and their rules (DMN 1.4) | [DMN diagrams](Diagrams-DMN) · [Decision tables](Diagrams-Decision-tables) |

@@ -33,6 +33,7 @@
 - [Isometric](Diagrams-Isometric)
 - [Matrices (RACI/CRUD)](Diagrams-Matrices)
 - [Decision tables](Diagrams-Decision-tables) · [DMN DRDs](Diagrams-DMN) · [EPC chains](Diagrams-EPC) · [VSM maps](Diagrams-VSM) · [FBD](Diagrams-FBD) · [Ladder](Diagrams-Ladder)
+- Symbol libraries: [Network](Symbols-Network) · [VSM](Symbols-VSM) · [P&ID](Symbols-PID) · [Electrical](Symbols-Electrical)
 - [Timelines & gantt](Diagrams-Timelines)
 - [Fishbone](Diagrams-Fishbone)
 - [State machines](Diagrams-States)

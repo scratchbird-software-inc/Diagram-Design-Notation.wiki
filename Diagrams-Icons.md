@@ -8,9 +8,9 @@ The example opens live in the [designer](https://scratchbird-software-inc.github
 
 ## How it works
 
-- **Libraries** are named sets of simple SVG icons. A built-in generic demo set (`generic-demo@1`) ships with DDN: cloud, server, database, user.
-- **Default binding**: an icon entry can name the kinds it belongs to — the demo set binds cloud to the network bus, server to servers, database to racks. Draw those kinds and the icon just shows up inside the node.
-- **Per-node override**: `x_icon: { library: "generic-demo@1", icon: "user" }` on any node draws that icon there instead.
+- **Libraries** are named sets of simple SVG icons. Four production libraries ship with DDN — [network](Symbols-Network), [VSM](Symbols-VSM), [P&ID](Symbols-PID) and [electrical](Symbols-Electrical) symbols — plus the original generic demo set (`generic-demo@1`).
+- **Default binding**: an icon entry can name the kinds it belongs to — the network library binds cloud to the network bus, switch to switches, server to servers, database to racks; the VSM library binds its artwork to the VSM kinds. Draw those kinds and the icon just shows up inside the node.
+- **Per-node override**: `x_icon: { library: "pid-common@1", icon: "valve-control" }` on any node draws that icon there instead.
 
 ## Safety first
 
@@ -18,7 +18,7 @@ Icon assets are user-supplied SVG rendered straight into the page, so every asse
 
 ## What about vendor packs?
 
-**Cisco, AWS, Azure and GCP icon packs are explicitly excluded for now.** Their artwork is licensed material and the licensing diligence is a separate task — the mechanism is built so a reviewed pack can drop in later. Today: the generic demo set, and your own assets under the same sanitization rules.
+**Cisco, AWS, Azure and GCP icon packs are explicitly excluded for now.** Their artwork is licensed material and the licensing diligence is a separate task — the mechanism is built so a reviewed pack can drop in later. Today: four agent-drawn common-practice libraries (compliance against the governing standards pending document review), the generic demo set, and your own assets under the same sanitization rules.
 
 ## What icon libraries don't do here
 
@@ -27,3 +27,14 @@ No vendor artwork, no remote icon fetching, no icon-font support. Everything ren
 ## More like this
 
 - [Network diagrams](Diagrams-Networks) · [the element reference](Ref-Element-reference)
+
+## Shipped libraries
+
+Four production symbol libraries ship with DDN, each with a full symbol table:
+
+- [Network symbols](Symbols-Network) — generic infrastructure glyphs (20 icons)
+- [VSM symbols](Symbols-VSM) — value-stream mapping artwork (16 icons)
+- [P&ID symbols](Symbols-PID) — ISA-5.1-style common set (36 icons)
+- [Electrical symbols](Symbols-Electrical) — IEC 60617-style common set (32 icons)
+
+All four are common-practice renderings — compliance against the governing standards is pending document review, and vendor packs remain excluded pending licensing diligence.
