@@ -2,7 +2,7 @@
 
 These kinds describe *doing*: activities, pipelines, jobs, runs, schedules — and the classic flowchart shapes (start, process, decision) that profiles like `flow.basic@1` dress up. Use them whenever the diagram tells a story in time: steps, hand-offs, branches, retries.
 
-This page lists every **Activity** element kind in DDN — 87 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Activity** element kind in DDN — 90 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Diagrams-Flowcharts-Decisions) · [Data flow](Diagrams-Data-flow) · [Architecture](Diagrams-Architecture). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -90,6 +90,9 @@ Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Di
 - [Save (`sdl.save`)](#save-sdlsave)
 - [Create (`sdl.create`)](#create-sdlcreate)
 - [Procedure (`sdl.procedure`)](#procedure-sdlprocedure)
+- [Timer (`sdl.timer`)](#timer-sdltimer)
+- [Timer set (`sdl.set`)](#timer-set-sdlset)
+- [Timer reset (`sdl.reset`)](#timer-reset-sdlreset)
 - [Function block (`fbd.block`)](#function-block-fbdblock)
 - [Contact (`ladder.contact`)](#contact-laddercontact)
 - [Coil (`ladder.coil`)](#coil-laddercoil)
@@ -2714,6 +2717,102 @@ data demo {
 }
 
 view picture "Procedure" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Timer (`sdl.timer`)
+
+![The Timer symbol](assets/kinds/sdl-timer.svg)
+
+**What it looks like.** Drawn as a hourglass shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Timer — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Timer (sdl.timer) on its own, drawn by the default graph view.
+data demo {
+    object example "Timer" { kind: "sdl.timer"; }
+}
+
+view picture "Timer" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Timer set (`sdl.set`)
+
+![The Timer set symbol](assets/kinds/sdl-set.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Timer set — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Timer set (sdl.set) on its own, drawn by the default graph view.
+data demo {
+    object example "Timer set" { kind: "sdl.set"; }
+}
+
+view picture "Timer set" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Timer reset (`sdl.reset`)
+
+![The Timer reset symbol](assets/kinds/sdl-reset.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Timer reset — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Timer reset (sdl.reset) on its own, drawn by the default graph view.
+data demo {
+    object example "Timer reset" { kind: "sdl.reset"; }
+}
+
+view picture "Timer reset" {
     data: [@demo];
     publication { size: content; }
     legend: off;

@@ -118,7 +118,8 @@ The `msc.basic@1` profile draws it with the same engine, plus the MSC
 specials:
 
 - **HMSC references** — a `«ref»` participant box that points at another
-  chart instead of repeating it (`msc.hmscref` + a view binding).
+  chart instead of repeating it (`msc.hmscref` + a view binding), with
+  `x_hmscref: { params: […] }` for the reference's actual parameter list.
 - **Coregions** — a fragment where the enclosed messages may happen in any
   order (`coreg`).
 - **Instance creation / stop** — a `create` sort starts a lifeline mid-chart;
@@ -147,7 +148,7 @@ Every symbol on this page (and every variant of it) is explained in the referenc
 - **Arrowheads** — `sort: synch` filled (default) vs `asynch` open; `sort: reply` is the dashed-open reply (same as `x_return: true`).
 - **Lost & found** — `sort: lost|found`, self-anchored (`@a -> @a`) with the filled-circle free end.
 - **Authorable activations** — `x_activation: [ { from: @msg, to: @msg } ]` draws explicit execution occurrences (`DDN-PJ158`).
-- **State invariants** — `x_invariant: [ { after: @msg, label } ]` draws the stadium state symbol on the lifeline (`DDN-PJ157`).
+- **State invariants** — `x_invariant: [ { after: @msg, label } ]` draws the stadium state symbol on the lifeline (`DDN-PJ157`); each entry may declare the Z.120 setting-vs-guarding split with `role: setting|guarding`.
 - **Time/duration constraints** — `x_message.time` / `duration` in `{…}` form (`DDN-PJ159`).
 
 Worked example: [basics/76-uml-sequence-complete.ddn](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/corpus/basics-76-uml-sequence-complete.svg) ([profile plate](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-sequence-2.svg)). Deferred per RFC-120: region-local independent lifelines inside `par`, protocol verification, XMI.

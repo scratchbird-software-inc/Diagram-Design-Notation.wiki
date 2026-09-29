@@ -16,7 +16,7 @@ The example opens live in the [designer](https://scratchbird-software-inc.github
 
 ## The rules that get checked
 
-- A connector joins a «Service» port to a «Request» port — never service-to-service or request-to-request — and both ports must name the same interface type. Break that and you get a clear error, not a silent picture.
+- A connector joins a «Service» port to a «Request» port — never service-to-service or request-to-request — and both ports must name the same interface type. Break that and you get a clear error, not a silent picture. When the standard's looser compatibility modes apply, the connector declares one with `x_compatibility`: **specialization** (the service interface generalizes the request one — the generalization must exist in the model), **realization** (the realization relation must exist), or **operation-coverage** (every operation of the request interface must be provided by the service one). The default stays the strict same-type rule.
 - The service contract can *bind its choreography*: point it at a UML sequence diagram or a state machine view that spells out the message order. The binding is checked — the view has to exist and be one of those two kinds.
 - Everything else is ordinary UML wiring: assembly connectors (ball and socket), delegation, dependencies.
 

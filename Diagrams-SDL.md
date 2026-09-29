@@ -9,8 +9,9 @@ The example opens live in the [designer](https://scratchbird-software-inc.github
 ## The system view
 
 - **Blocks and agents** («block» / «agent») — the parts of the system. A **gate** is a named port on a block's border where channels attach.
-- **Channels** — the links between blocks. The label in brackets is the **signal list**: `[OrderReq, OrderAck]`.
+- **Channels** — the links between blocks. The label in brackets is the **signal list**: `[OrderReq, OrderAck]`. The list can also be written as resolved references (`x_sdl: { signals: [ @sig, @ack ] }`) — each must point at a declared signal — plus a `nodelay` flag.
 - **Signals and signal sets** — the flag glyph and the «signalset» box: the vocabulary traveling the channels.
+- **Timers** — an hourglass declares a timer (`sdl.timer`); `sdl.set`/`sdl.reset` nodes bind to it (`x_sdl: { timer: @t1, duration: "5s" }`). Inputs can carry a **priority** name, mark a **spontaneous** transition, a **continuous** condition, or an **active()** query against a timer — all `x_sdl` markers on the input symbol.
 
 ## The process diagram
 
