@@ -1,10 +1,12 @@
 # P&ID symbol library (pid-common@1)
 
-ISA-5.1-style common set: instrument bubbles with mount variants, valves and actuators, pumps, vessels, exchangers and a signal line-style reference (the dash patterns bind to the existing routing dash machinery by name). The ISA-5.1 document is not in hand; forms follow well-known public renderings. No dedicated profile — bind per node with `x_icon`. See them in a real diagram: `examples/basics/104-pid-symbols.ddn`.
+ISA-5.1-style common set: instrument bubbles with mount variants, valves and actuators, pumps, vessels, exchangers and a signal line-style reference. The ISA-5.1 document is not in hand; forms follow well-known public renderings. No dedicated profile — bind per node with `x_icon`. See them in a real diagram: `examples/basics/104-pid-symbols.ddn`.
+
+This is a **ddn-icon-pack@1** pack — the open [icon pack specification](Guide-Icon-packs) (manifest, grid, binding and sanitization rules) governs how it is made and loaded.
 
 **Common-practice rendering — compliance against the governing standard pending document review.**
 
-Every icon is a hand-authored stroke SVG on a 24×24 grid (1.6 stroke), passes the sanitization rules (no scripts, foreignObject, event handlers or external references) and is far under the 20 KiB asset cap. Bind an icon to any node: `x_icon: { library: "pid-common@1", icon: "<id>" }`.
+Every icon is stroke SVG on a 24×24 grid (1.6 stroke), passes the sanitization rules (no scripts, foreignObject, event handlers or external references) and is far under the 20 KiB asset cap. Bind an icon to any node: `x_icon: { library: "pid-common@1", icon: "<id>" }`. License: **GPL-2.0-or-later** — DDN contributors (agent-drawn artwork).
 
 ## Symbol table (36 icons)
 
@@ -49,4 +51,4 @@ Every icon is a hand-authored stroke SVG on a 24×24 grid (1.6 stroke), passes t
 
 ## More like this
 
-- [Icon diagrams](Diagrams-Icons) · [Network diagrams](Diagrams-Networks) · [VSM maps](Diagrams-VSM) · [FBD](Diagrams-FBD) · [Ladder diagrams](Diagrams-Ladder)
+- [Icon diagrams](Diagrams-Icons) · [Authoring icon packs](Guide-Icon-packs) · [Network diagrams](Diagrams-Networks) · [VSM maps](Diagrams-VSM)

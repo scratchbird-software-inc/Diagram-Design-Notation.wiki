@@ -8,7 +8,7 @@ The example opens live in the [designer](https://scratchbird-software-inc.github
 
 ## How it works
 
-- **Libraries** are named sets of simple SVG icons. Four production libraries ship with DDN — [network](Symbols-Network), [VSM](Symbols-VSM), [P&ID](Symbols-PID) and [electrical](Symbols-Electrical) symbols — plus the original generic demo set (`generic-demo@1`).
+- **Packs** are named sets of simple SVG icons shipped as single JSON documents (the open `ddn-icon-pack@1` format). Seven packs ship with DDN — [network](Symbols-Network), [VSM](Symbols-VSM), [P&ID](Symbols-PID), [electrical](Symbols-Electrical), [Tabler](Symbols-Tabler) and [Iconoir](Symbols-Iconoir) symbols — plus the original generic demo set (`generic-demo@1`).
 - **Default binding**: an icon entry can name the kinds it belongs to — the network library binds cloud to the network bus, switch to switches, server to servers, database to racks; the VSM library binds its artwork to the VSM kinds. Draw those kinds and the icon just shows up inside the node.
 - **Per-node override**: `x_icon: { library: "pid-common@1", icon: "valve-control" }` on any node draws that icon there instead.
 
@@ -36,5 +36,7 @@ Four production symbol libraries ship with DDN, each with a full symbol table:
 - [VSM symbols](Symbols-VSM) — value-stream mapping artwork (16 icons)
 - [P&ID symbols](Symbols-PID) — ISA-5.1-style common set (36 icons)
 - [Electrical symbols](Symbols-Electrical) — IEC 60617-style common set (32 icons)
+- [Tabler pack](Symbols-Tabler) — curated MIT infrastructure selection (50 icons)
+- [Iconoir pack](Symbols-Iconoir) — curated MIT infrastructure & development selection (49 icons)
 
-All four are common-practice renderings — compliance against the governing standards is pending document review, and vendor packs remain excluded pending licensing diligence.
+All seven ship as open **ddn-icon-pack@1** documents — see [the icon pack specification](Guide-Icon-packs) for the format, the safety rules, and how to author and register your own pack. The agent-drawn sets are common-practice renderings — compliance against the governing standards is pending document review — and vendor packs remain excluded pending licensing diligence.
