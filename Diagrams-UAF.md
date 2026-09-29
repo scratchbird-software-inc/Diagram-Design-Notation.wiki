@@ -36,3 +36,4 @@ Every symbol is in the reference: [concept kinds](Ref-Kinds-Concept) · [interfa
 ## More like this
 
 - [SysML — all nine families](Diagrams-SysML) · [SoaML services](Diagrams-SoaML) · [UML — all fourteen families](Diagrams-UML) · [Timelines](Diagrams-Timelines)
+- Describing architectures under ISO/IEC/IEEE 42010? [Architecture descriptions](Guide-Architecture-descriptions)

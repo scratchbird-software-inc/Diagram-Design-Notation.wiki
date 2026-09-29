@@ -12,6 +12,7 @@
 **Authoring skills**
 - [Compact syntax](Guide-Compact-syntax)
 - [Reuse](Guide-Reuse)
+- [Architecture descriptions (42010)](Guide-Architecture-descriptions)
 - [Layout and appearance](Guide-Layout-and-appearance)
 - [Live data](Guide-Live-data)
 - [Identity and renaming](Guide-Identity-and-renaming)
