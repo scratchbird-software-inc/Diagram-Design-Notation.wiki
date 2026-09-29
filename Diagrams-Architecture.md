@@ -2,7 +2,7 @@
 
 ## 1. What it is
 
-A C4 diagram is a map of a software system at a chosen **zoom level**. The *system context* view shows your system as one box among people and other systems. Zoom in one notch and the *container* view shows the big moving parts inside — the web app, the database, the queue. (C4 is Simon Brown's idea: context → container → component → code, like online maps for software.)
+A C4 diagram is a map of a software system at a chosen **zoom level**. The *system context* view shows your system as one box among people and other systems. Zoom in one notch and the *container* view shows the big moving parts inside — the web app, the database, the queue. (C4 is Simon Brown's idea: context → container → component → code, like online maps for software. The C4 model and [c4model.com](https://c4model.com) content are by Simon Brown, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).)
 
 ![A C4 system context diagram: a customer, an online shop, and a notification service](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/c4-context-1.svg)
 
