@@ -31,7 +31,7 @@
 - [Maps](Diagrams-Maps)
 - [Isometric](Diagrams-Isometric)
 - [Matrices (RACI/CRUD)](Diagrams-Matrices)
-- [Decision tables](Diagrams-Decision-tables) · [DMN DRDs](Diagrams-DMN) · [EPC chains](Diagrams-EPC) · [VSM maps](Diagrams-VSM)
+- [Decision tables](Diagrams-Decision-tables) · [DMN DRDs](Diagrams-DMN) · [EPC chains](Diagrams-EPC) · [VSM maps](Diagrams-VSM) · [FBD](Diagrams-FBD)
 - [Timelines & gantt](Diagrams-Timelines)
 - [Fishbone](Diagrams-Fishbone)
 - [State machines](Diagrams-States)
