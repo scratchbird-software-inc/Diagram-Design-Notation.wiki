@@ -2,7 +2,7 @@
 
 Control relations say *what happens next*: triggers, schedules, precedes, retries, cancels. These are the arrows of flowcharts, state machines and job orchestration. They move *control*, not data — an order to start, a signal that something finished.
 
-This page lists every **Control** relation in DDN — 23 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Control** relation in DDN — 24 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Control relations end in a **filled arrow** (forward control). Flowchart branches off a decision must be labelled — that’s a profile rule (`flow.basic@1`, error DDN-PF009), because an unlabelled exit is where processes go to be misunderstood.
 
@@ -33,6 +33,7 @@ Control relations end in a **filled arrow** (forward control). Flowchart branche
 - [Knowledge requirement (`dmn.knowledgereq`)](#knowledge-requirement-dmnknowledgereq)
 - [Authority requirement (`dmn.authorityreq`)](#authority-requirement-dmnauthorityreq)
 - [Links process (`epk.links`)](#links-process-epklinks)
+- [Channel (`sdl.channel`)](#channel-sdlchannel)
 
 ---
 
@@ -718,6 +719,36 @@ data demo {
 }
 
 view picture "Links process" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Channel (`sdl.channel`)
+
+![What the “Channel” line looks like](assets/relations/sdl-channel.svg)
+
+**What it means.** Carries. It ends with a open arrowhead — read it in the arrow direction: “From → To”.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Channel (sdl.channel) between two elements.
+data demo {
+    object from_side "From" { kind: "sdl.block"; }
+    object to_side "To" { kind: "sdl.block"; }
+    relation shows "Channel" @from_side -> @to_side {
+        kind: "sdl.channel";
+    }
+}
+
+view picture "Channel" {
     data: [@demo];
     publication { size: content; }
     legend: off;

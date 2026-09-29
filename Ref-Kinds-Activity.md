@@ -2,7 +2,7 @@
 
 These kinds describe *doing*: activities, pipelines, jobs, runs, schedules — and the classic flowchart shapes (start, process, decision) that profiles like `flow.basic@1` dress up. Use them whenever the diagram tells a story in time: steps, hand-offs, branches, retries.
 
-This page lists every **Activity** element kind in DDN — 76 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Activity** element kind in DDN — 82 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Diagrams-Flowcharts-Decisions) · [Data flow](Diagrams-Data-flow) · [Architecture](Diagrams-Architecture). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -84,6 +84,12 @@ Related diagrams: [Flowcharts](Diagrams-Flowcharts) · [Flowcharts Decisions](Di
 - [Activity box (`idef0.activity`)](#activity-box-idef0activity)
 - [Transition (`petri.transition`)](#transition-petritransition)
 - [Process (`vsm.process`)](#process-vsmprocess)
+- [Input (`sdl.input`)](#input-sdlinput)
+- [Output (`sdl.output`)](#output-sdloutput)
+- [Task (`sdl.task`)](#task-sdltask)
+- [Save (`sdl.save`)](#save-sdlsave)
+- [Create (`sdl.create`)](#create-sdlcreate)
+- [Procedure (`sdl.procedure`)](#procedure-sdlprocedure)
 
 ---
 
@@ -2511,6 +2517,198 @@ data demo {
 }
 
 view picture "Process" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Input (`sdl.input`)
+
+![The Input symbol](assets/kinds/sdl-input.svg)
+
+**What it looks like.** Drawn as a acceptpent shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Input — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Input (sdl.input) on its own, drawn by the default graph view.
+data demo {
+    object example "Input" { kind: "sdl.input"; }
+}
+
+view picture "Input" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Output (`sdl.output`)
+
+![The Output symbol](assets/kinds/sdl-output.svg)
+
+**What it looks like.** Drawn as a sendpent shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Output — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Output (sdl.output) on its own, drawn by the default graph view.
+data demo {
+    object example "Output" { kind: "sdl.output"; }
+}
+
+view picture "Output" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Task (`sdl.task`)
+
+![The Task symbol](assets/kinds/sdl-task.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Task — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Task (sdl.task) on its own, drawn by the default graph view.
+data demo {
+    object example "Task" { kind: "sdl.task"; }
+}
+
+view picture "Task" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Save (`sdl.save`)
+
+![The Save symbol](assets/kinds/sdl-save.svg)
+
+**What it looks like.** Drawn as a tag shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Save — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Save (sdl.save) on its own, drawn by the default graph view.
+data demo {
+    object example "Save" { kind: "sdl.save"; }
+}
+
+view picture "Save" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Create (`sdl.create`)
+
+![The Create symbol](assets/kinds/sdl-create.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Create — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Create (sdl.create) on its own, drawn by the default graph view.
+data demo {
+    object example "Create" { kind: "sdl.create"; }
+}
+
+view picture "Create" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Procedure (`sdl.procedure`)
+
+![The Procedure symbol](assets/kinds/sdl-procedure.svg)
+
+**What it looks like.** Drawn as a rectangle with double side bars. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Procedure — a activity kind..
+
+**Where it shows up.** diagram pages: [Flowcharts](Diagrams-Flowcharts), [Flowcharts Decisions](Diagrams-Flowcharts-Decisions), [Data flow](Diagrams-Data-flow), [Architecture](Diagrams-Architecture); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description`, `parameters`, `owner`, `maturity`, and on relations between them the control verbs ([control relations](Ref-Relations-Control)).
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Procedure (sdl.procedure) on its own, drawn by the default graph view.
+data demo {
+    object example "Procedure" { kind: "sdl.procedure"; }
+}
+
+view picture "Procedure" {
     data: [@demo];
     publication { size: content; }
     legend: off;

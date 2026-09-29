@@ -2,7 +2,7 @@
 
 These kinds are for the *meaning* layer — the business ideas a diagram talks about, before anybody decides how to store or build them. Use them when the argument is "what do we mean by a customer?" rather than "which table is that in?". A concept diagram stays true even when the database underneath changes, which is exactly why you would draw one.
 
-This page lists every **Concept** element kind in DDN — 67 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Concept** element kind in DDN — 69 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [ERD](Diagrams-ERD) · [ERD Notation](Diagrams-ERD-Notation) · [Fishbone](Diagrams-Fishbone) · [States](Diagrams-States) · [Decision tables](Diagrams-Decision-tables). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -75,6 +75,8 @@ Related diagrams: [ERD](Diagrams-ERD) · [ERD Notation](Diagrams-ERD-Notation) �
 - [Inventory (`vsm.inventory`)](#inventory-vsminventory)
 - [Supermarket (`vsm.supermarket`)](#supermarket-vsmsupermarket)
 - [Kaizen burst (`vsm.kaizen`)](#kaizen-burst-vsmkaizen)
+- [Signal (`sdl.signal`)](#signal-sdlsignal)
+- [Signal set (`sdl.signalset`)](#signal-set-sdlsignalset)
 
 ---
 
@@ -2214,6 +2216,70 @@ data demo {
 }
 
 view picture "Kaizen burst" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Signal (`sdl.signal`)
+
+![The Signal symbol](assets/kinds/sdl-signal.svg)
+
+**What it looks like.** Drawn as a sendpent shape. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Signal — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Signal (sdl.signal) on its own, drawn by the default graph view.
+data demo {
+    object example "Signal" { kind: "sdl.signal"; }
+}
+
+view picture "Signal" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Signal set (`sdl.signalset`)
+
+![The Signal set symbol](assets/kinds/sdl-signalset.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Signal set — a concept kind..
+
+**Where it shows up.** diagram pages: [ERD](Diagrams-ERD), [ERD Notation](Diagrams-ERD-Notation), [Fishbone](Diagrams-Fishbone), [States](Diagrams-States), [Decision tables](Diagrams-Decision-tables); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `description` and `meaning` (plain-language definition), `aliases` (other names people use), `level` (concept / definition / instance), `maturity` (draft → approved), and a stable `uid` so renames don’t break links.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Signal set (sdl.signalset) on its own, drawn by the default graph view.
+data demo {
+    object example "Signal set" { kind: "sdl.signalset"; }
+}
+
+view picture "Signal set" {
     data: [@demo];
     publication { size: content; }
     legend: off;

@@ -24,7 +24,7 @@
 - [Flowcharts](Diagrams-Flowcharts) · [Decisions & loops](Diagrams-Flowcharts-Decisions)
 - [Data flow (DFD)](Diagrams-Data-flow)
 - [Architecture (C4)](Diagrams-Architecture) · [Deployment & iso](Diagrams-Architecture-Advanced)
-- [Sequence & timing](Diagrams-Sequence)
+- [Sequence & timing](Diagrams-Sequence) · [SDL](Diagrams-SDL)
 - [Trees](Diagrams-Trees) · [Packed trees](Diagrams-Trees-Packed)
 - [Charts](Diagrams-Charts) · [Statistical charts](Diagrams-Charts-Statistical)
 - [Dashboards](Diagrams-Dashboards)

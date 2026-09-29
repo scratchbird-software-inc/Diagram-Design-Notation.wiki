@@ -2,7 +2,7 @@
 
 Flow relations say *data moves this way*: read, write, replicate, publish, load, sync. The arrow points the way the bytes travel. A flow says nothing about *how* it moves — mechanism, schedule and guarantees are separate properties, so “replicates” and “replicates every 5 minutes over TLS” are the same line with different notes.
 
-This page lists every **Flow** relation in DDN — 31 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
+This page lists every **Flow** relation in DDN — 32 of them. Each shows the line, what it means, and a working example. Relations are declared inside a `data` block: `relation id "label" @from -> @to { kind: …; }`. New to relations? [The three parts](Guide-The-three-parts) explains the model they live in.
 
 Flow relations end in a **filled arrow** (forward payload movement). Cardinality marks are not allowed here — the line is about movement, not participation. Label the line with what travels (“orders”, “nightly snapshot”).
 
@@ -41,6 +41,7 @@ Flow relations end in a **filled arrow** (forward payload movement). Cardinality
 - [Pull (`vsm.pull`)](#pull-vsmpull)
 - [Electronic information (`vsm.einfo`)](#electronic-information-vsmeinfo)
 - [Manual information (`vsm.minfo`)](#manual-information-vsmminfo)
+- [Links (`sdl.links`)](#links-sdllinks)
 
 ---
 
@@ -966,6 +967,36 @@ data demo {
 }
 
 view picture "Manual information" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Links (`sdl.links`)
+
+![What the “Links” line looks like](assets/relations/sdl-links.svg)
+
+**What it means.** Links. It has no arrowheads — the relation is symmetric in meaning; the label does the talking.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.relations";
+
+// Links (sdl.links) between two elements.
+data demo {
+    object from_side "From" { kind: "sdl.signal"; }
+    object to_side "To" { kind: "sdl.block"; }
+    relation shows "Links" @from_side -> @to_side {
+        kind: "sdl.links";
+    }
+}
+
+view picture "Links" {
     data: [@demo];
     publication { size: content; }
     legend: off;

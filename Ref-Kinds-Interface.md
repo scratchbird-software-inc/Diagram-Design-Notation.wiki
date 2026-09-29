@@ -2,7 +2,7 @@
 
 These kinds describe the places where systems *talk*: APIs, endpoints, topics, queues, messages, webhooks. An interface kind is a promise about shape and behaviour, not a running server — deployment is drawn separately with the deployment kinds. Use these for integration diagrams and event-driven designs.
 
-This page lists every **Interface** element kind in DDN — 37 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
+This page lists every **Interface** element kind in DDN — 39 of them. Each one shows its symbol, what it means, what extra information it accepts, and a tiny working example. New here? [Your first diagram](Guide-Your-first-diagram) is the gentle start; [Syntax summary](Ref-Syntax-summary) has the grammar. Want to place these by clicking instead of typing? [Designing visually](Guide-Designing-visually).
 
 Related diagrams: [Architecture](Diagrams-Architecture) · [Data flow](Diagrams-Data-flow) · [Sequence](Diagrams-Sequence). The relation kinds these elements connect with: [all relation families](Ref-Relations-Home).
 
@@ -45,6 +45,8 @@ Related diagrams: [Architecture](Diagrams-Architecture) · [Data flow](Diagrams-
 - [Resource (`uaf.resource`)](#resource-uafresource)
 - [Technology (`uaf.technology`)](#technology-uaftechnology)
 - [Actual resource (`uaf.actualresource`)](#actual-resource-uafactualresource)
+- [Block (`sdl.block`)](#block-sdlblock)
+- [Agent (`sdl.agent`)](#agent-sdlagent)
 
 ---
 
@@ -1224,6 +1226,70 @@ data demo {
 }
 
 view picture "Actual resource" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Block (`sdl.block`)
+
+![The Block symbol](assets/kinds/sdl-block.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Block — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Block (sdl.block) on its own, drawn by the default graph view.
+data demo {
+    object example "Block" { kind: "sdl.block"; }
+}
+
+view picture "Block" {
+    data: [@demo];
+    publication { size: content; }
+    legend: off;
+    title: off;
+    footer: off;
+}
+```
+
+### Agent (`sdl.agent`)
+
+![The Agent symbol](assets/kinds/sdl-agent.svg)
+
+**What it looks like.** Drawn as a rectangle. The exact look comes from the diagram profile — hand-drawn and neo styles redraw the same kind, they never change what it *is*.
+
+**What it represents.** Agent — a interface kind..
+
+**Where it shows up.** diagram pages: [Architecture](Diagrams-Architecture), [Data flow](Diagrams-Data-flow), [Sequence](Diagrams-Sequence); profiles such as `sdl.basic@1`, `sdl.process@1`.
+
+**What you can add.** Everything optional: `dialect` (payload format), `parameters`, `payload` shape, `description`, `maturity` and a stable `uid`.
+
+**Example.** Paste it into the [tool’s source drawer](Guide-Using-the-tool) and Apply:
+
+```
+ddn "0.5";
+module "wiki.ref.kinds";
+
+// One Agent (sdl.agent) on its own, drawn by the default graph view.
+data demo {
+    object example "Agent" { kind: "sdl.agent"; }
+}
+
+view picture "Agent" {
     data: [@demo];
     publication { size: content; }
     legend: off;
