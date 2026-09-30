@@ -32,6 +32,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | --- | --- |
 | Make my first diagram in five minutes | [Your first diagram](Guide-Your-first-diagram) |
 | Learn by doing — 146 live, editable chapters | [The field guide](Guide-Field-Guide) |
+| Have a chat AI write the DDN for me | [AI-assisted diagrams](AI-Assisted-Diagrams) |
 | Understand how DDN thinks (data / format / view) | [The three parts](Guide-The-three-parts) |
 | Learn every button and drawer in the tool | [Using the tool](Guide-Using-the-tool) |
 | Draw by clicking, not typing | [Designing visually](Guide-Designing-visually) |

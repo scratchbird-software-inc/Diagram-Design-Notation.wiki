@@ -9,6 +9,7 @@
 - [Designing visually](Guide-Designing-visually)
 - [Sharing and exporting](Guide-Sharing-and-exporting)
 - [The field guide](Guide-Field-Guide)
+- [AI-assisted diagrams](AI-Assisted-Diagrams)
 
 **Authoring skills**
 - [Compact syntax](Guide-Compact-syntax)
