@@ -34,7 +34,7 @@ If you hit a wall not listed here, that's a bug — [file it](https://github.com
 
 ## Where the engines live
 
-Everything on this page is about *drawing and checking* diagrams. Back-end evaluation — running rules, scoring, simulation engines such as **KEEL**, or evaluating DMN's FEEL expression language — is not part of DDN, the viewer, or the designer, and never will be. That lives in **[ScratchRobin](https://github.com/scratchbird-software-inc/CDEadmin)**, the commercial database console and analytics package. The full diagramming suite (deeper editing, larger work) is **ScratchWeaver** — the project that sponsors the open-source ddn family and ships a subscription suite built on ddn as its file format. This wiki covers the free, open-source ddn project only (ddn, ddn-viewer, ddn-designer).
+Everything on this page is about *drawing and checking* diagrams. Back-end evaluation — running rules, scoring, simulation engines such as **KEEL**, or evaluating DMN's FEEL expression language — is not part of DDN, the viewer, or the designer, and never will be. That lives in **[ScratchRobin](https://github.com/scratchbird-software-inc/CDEadmin)**, the commercial database console and analytics package. The full diagramming suite (deeper editing, larger work) is **[ScratchWeaver](https://scratchbird.ca/weaver)** — the project that sponsors the open-source ddn family and ships a subscription suite built on ddn as its file format. This wiki covers the free, open-source ddn project only (ddn, ddn-viewer, ddn-designer).
 
 ## The bigger OMG family
 
