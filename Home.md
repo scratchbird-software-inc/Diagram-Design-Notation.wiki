@@ -2,6 +2,8 @@
 
 This wiki is for everyone — people who have never drawn a diagram in their life, and experts who draw them every day. A diagram only works if the person looking at it understands it. So these pages don't just show you how to make each diagram — they explain what it's for, when to use it, and what its symbols mean, so the diagrams you make actually say something.
 
+Looking for the tools and downloads? That's the **[project website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/)** — and the **[field guide](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/guide/)** there has 146 live, editable chapters if you learn better by doing than reading.
+
 ## The 30-second pitch
 
 **DDN (Diagram Design Notation)** is a way of writing diagrams as plain text. You describe *what* things exist and *how* they connect. DDN works out the drawing — the boxes, the lines, the colours, the layout. Change the text, and the picture changes with it. No dragging boxes around by hand unless you want to.
