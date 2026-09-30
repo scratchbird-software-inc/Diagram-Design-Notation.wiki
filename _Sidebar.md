@@ -8,6 +8,7 @@
 - [Using the tool](Guide-Using-the-tool)
 - [Designing visually](Guide-Designing-visually)
 - [Sharing and exporting](Guide-Sharing-and-exporting)
+- [The field guide](Guide-Field-Guide)
 
 **Authoring skills**
 - [Compact syntax](Guide-Compact-syntax)
@@ -67,8 +68,12 @@
 - [Release notes](Release-notes)
 - [Contributing to the wiki](Contributing-to-the-wiki)
 
+**Standards**
+- [DDNA overview (automation)](DDNA-Overview)
+
 **Elsewhere**
 - [Website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/)
+- [Field guide](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/guide/)
 - [Live tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html)
 - [Gallery](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/)
 - [Repository](https://github.com/scratchbird-software-inc/Diagram-Design-Notation)

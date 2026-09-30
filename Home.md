@@ -29,6 +29,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | I want to… | Start here |
 | --- | --- |
 | Make my first diagram in five minutes | [Your first diagram](Guide-Your-first-diagram) |
+| Learn by doing — 146 live, editable chapters | [The field guide](Guide-Field-Guide) |
 | Understand how DDN thinks (data / format / view) | [The three parts](Guide-The-three-parts) |
 | Learn every button and drawer in the tool | [Using the tool](Guide-Using-the-tool) |
 | Draw by clicking, not typing | [Designing visually](Guide-Designing-visually) |
@@ -57,6 +58,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | Write less DDN for the same diagram | [Compact syntax](Guide-Compact-syntax) · [Reuse](Guide-Reuse) |
 | Make it look exactly right | [Layout and appearance](Guide-Layout-and-appearance) |
 | Map DDN onto ISO/IEC/IEEE 42010 | [Architecture descriptions](Guide-Architecture-descriptions) |
+| Understand DDNA, the automation standard | [DDNA overview](DDNA-Overview) |
 | Reference elements across .ddn files | [Cross-file addressing](Guide-Cross-file-addressing) |
 | Keep a dashboard fresh | [Live data](Guide-Live-data) |
 | Put a live diagram in my own web page | [Dev quickstart](Dev-Quickstart) |
