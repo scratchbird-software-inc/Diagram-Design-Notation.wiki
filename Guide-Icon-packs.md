@@ -2,6 +2,8 @@
 
 DDN symbols ship in **icon packs**: single, self-contained JSON documents that pair a manifest (identity, license, attribution, source) with a set of inline stroke-SVG icons. The format — `ddn-icon-pack@1` — is specified openly in [specification chapter 49](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/standard/specification/49-icon-packs.html) with a [JSON schema](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/standard/schemas/icon-pack.schema.json), written so any tool can produce or consume packs, not just DDN's own runtime.
 
+> **Browse them all:** the [icon pack viewer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/icons/index.html) lists every installed pack with per-icon previews at 16/24/32/48 px, search across names, tags and kinds, and click-to-copy `x_icon` references. The tool's icon picker (inspector → *Browse icons…*) links straight to it.
+
 ## What's in a pack
 
 - **Manifest** — `id` (`name@major`, e.g. `acme-symbols@1`), `name`, semantic `version`, `license` (SPDX), `attribution`, `source`, and the full `licenseText` whenever the license demands redistribution (MIT packs ship it).
