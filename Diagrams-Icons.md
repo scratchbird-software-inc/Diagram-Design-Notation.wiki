@@ -38,5 +38,6 @@ Four production symbol libraries ship with DDN, each with a full symbol table:
 - [Electrical symbols](Symbols-Electrical) — IEC 60617-style common set (32 icons)
 - [Tabler pack](Symbols-Tabler) — curated MIT infrastructure selection (50 icons)
 - [Iconoir pack](Symbols-Iconoir) — curated MIT infrastructure & development selection (49 icons)
+- **General pack** (`ddn-pack-general@1`) — 121 everyday MIT icons for end users, browsable in the designer's icon picker
 
-All seven ship as open **ddn-icon-pack@1** documents — see [the icon pack specification](Guide-Icon-packs) for the format, the safety rules, and how to author and register your own pack. The agent-drawn sets are common-practice renderings — compliance against the governing standards is pending document review — and vendor packs remain excluded pending licensing diligence.
+All eight ship as open **ddn-icon-pack@1** documents — see [the icon pack specification](Guide-Icon-packs) for the format, the safety rules, and how to author and register your own pack. The agent-drawn sets are common-practice renderings — compliance against the governing standards is pending document review — and vendor packs remain excluded pending licensing diligence.
