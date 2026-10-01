@@ -36,7 +36,7 @@
 - [Isometric](Diagrams-Isometric)
 - [Matrices (RACI/CRUD)](Diagrams-Matrices)
 - [Decision tables](Diagrams-Decision-tables) · [DMN DRDs](Diagrams-DMN) · [EPC chains](Diagrams-EPC) · [VSM maps](Diagrams-VSM) · [FBD](Diagrams-FBD) · [Ladder](Diagrams-Ladder)
-- Icon packs: [Network](Symbols-Network) · [VSM](Symbols-VSM) · [P&ID](Symbols-PID) · [Electrical](Symbols-Electrical) · [Tabler](Symbols-Tabler) · [Iconoir](Symbols-Iconoir) · [Authoring](Guide-Icon-packs)
+- Icon packs: [Network](Symbols-Network) · [VSM](Symbols-VSM) · [P&ID](Symbols-PID) · [Electrical](Symbols-Electrical) · [Tabler](Symbols-Tabler) · [Iconoir](Symbols-Iconoir) · [General](Symbols-General) · [Authoring](Guide-Icon-packs)
 - [Timelines & gantt](Diagrams-Timelines)
 - [Fishbone](Diagrams-Fishbone)
 - [State machines](Diagrams-States)

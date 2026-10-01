@@ -50,7 +50,7 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 | Map material and information flow (VSM) | [VSM diagrams](Diagrams-VSM) |
 | Bind icon sets to kinds (icon libraries) | [Icon libraries](Diagrams-Icons) |
 | Describe telecom systems (SDL / Z.100) | [SDL diagrams](Diagrams-SDL) |
-| Browse the shipped icon packs | [Network](Symbols-Network) · [VSM](Symbols-VSM) · [P&ID](Symbols-PID) · [Electrical](Symbols-Electrical) · [Tabler](Symbols-Tabler) · [Iconoir](Symbols-Iconoir) |
+| Browse the shipped icon packs | [Network](Symbols-Network) · [VSM](Symbols-VSM) · [P&ID](Symbols-PID) · [Electrical](Symbols-Electrical) · [Tabler](Symbols-Tabler) · [Iconoir](Symbols-Iconoir) · [General](Symbols-General) |
 | Author or load my own icon pack | [Icon packs](Guide-Icon-packs) |
 | Wire typed function blocks (IEC 61131-3 FBD) | [FBD diagrams](Diagrams-FBD) |
 | Draw ladder-logic rungs (IEC 61131-3 LD) | [Ladder diagrams](Diagrams-Ladder) |
