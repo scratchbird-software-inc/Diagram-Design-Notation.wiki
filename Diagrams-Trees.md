@@ -30,6 +30,8 @@ Mind maps use the same skeleton for a looser job: getting ideas out of heads fas
 
 **The node.** Every box is one thing. In an org chart it's a role (`analysis.role`); in a mind map it's an idea (`object`, `term`). The kind picks the look; the *relations* pick the tree.
 
+**Mind-map specifics.** Mind-map entities have rounded corners, and branches always leave from the vertical centre of an entity's left or right side — the root branches from *both* sides, which is what gives the map its balanced, grows-both-ways shape. Entities can carry free-form note text (their description): the box auto-sizes up to ten rows, then a small scrollbar pans the rest, and dragging the lower-right handle in the tool makes the window bigger or smaller — a presentation tweak, never a change to your source. Relation names print right on the branches, so no separate relationship key clutters the map.
+
 **The hierarchy relation.** The arrow that means "parent of". For the org profile you declare it explicitly in the layout: `hierarchy: [reports_to]` with a `root:` — DDN then computes levels and places everything. That's the nice part: you only write who reports to whom, and the chart's tidy ranks are derived, never drawn by hand.
 
 **The level.** Depth in the tree *is* the meaning: rank, abstraction, generality. A tidy tree puts parents above children; a radial tree puts them closer to the centre. Either way, distance from the root is seniority/scope.
