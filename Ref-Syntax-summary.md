@@ -68,6 +68,8 @@ format styles {
 }
 ```
 
+`legend mode` choices: **text** (full names on the lines — default), **tokens** (short codes), **numbers** (numbered badges with a key), and **none** (no relation labels or badges at all — the label space is reclaimed and the key disappears, since there is nothing left to decode). The tool's **Relation labels** dropdown offers the same choices as a presentation overlay; it never edits your source.
+
 ## Views — the composition point
 
 ```
