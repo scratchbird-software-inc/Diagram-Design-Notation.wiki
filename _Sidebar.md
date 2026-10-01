@@ -40,6 +40,7 @@
 - [Timelines & gantt](Diagrams-Timelines)
 - [Fishbone](Diagrams-Fishbone)
 - [Whiteboard walls](Diagrams-Whiteboard)
+- [Presentation diagrams](Diagrams-Presentation)
 - [State machines](Diagrams-States)
 - [Networks](Diagrams-Networks) · [Icons](Diagrams-Icons)
 
