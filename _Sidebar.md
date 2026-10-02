@@ -77,6 +77,7 @@
 **Elsewhere**
 - [Website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/)
 - [Field guide](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/guide/)
+- [Reference (website edition)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/reference/)
 - [Live tool](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html)
 - [Gallery](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/)
 - [Repository](https://github.com/scratchbird-software-inc/Diagram-Design-Notation)

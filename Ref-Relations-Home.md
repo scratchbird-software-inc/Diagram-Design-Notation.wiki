@@ -1,5 +1,7 @@
 # Reference — relations, the short version
 
+> Also on the website: [relations reference](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/reference/relations.html).
+
 Relations are the lines. In DDN every line is *typed*: it declares what kind of connection it is, and the drawing follows from that — dashed open arrows for dependencies, solid filled arrows for flows and control, crow's feet for structural cardinality. You never draw an arrowhead by hand; you say what the connection *means*.
 
 Pick a family to browse all 185 relation kinds:
