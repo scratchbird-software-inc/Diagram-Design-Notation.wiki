@@ -19,6 +19,8 @@ Stakeholder communication: executive overviews, sales material, training decks �
 
 The shipped pack is `presentation-devices@1` — 44 items (computers, servers, network gear, buildings, people, plus a few general props), every one CC0/public domain from Wikimedia Commons or freesvg.org, with per-item provenance inside the pack. It is an opt-in download, **never inlined into the tools**.
 
+**Find the artwork:** the [art pack viewer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/icons/art.html) browses every item with a large preview, tags, anchor count, and a click-to-copy `x_art` snippet (stroke icons have their own [icon pack viewer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/icons/index.html)). The website [reference section](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/reference/) points there too — art packs are illustrations, not kinds, so they are not listed as kinds themselves.
+
 Render the shipped example with it:
 
 ```sh
@@ -54,8 +56,13 @@ Every art item declares `anchors` — at minimum the four side anchors `north`, 
 - **Tools don't carry the pack.** The viewer/designer render placeholders for art nodes today; register packs via the API or use the CLI `--pack` flag for full renders.
 - **44 items is a starter shelf.** Author your own pack per chapter 50 when the shelf runs out — the format is one JSON file.
 
+## 7a. Adding items
+
+The format is a single JSON document: manifest (id `lowercase-name@N`, name, semantic version, license, attribution, source) plus `items` — each with `id`, `name`, inline `svg` (≤ 64 KiB, arbitrary viewBox), the four required side anchors in viewBox coordinates (plus optional named points), and mandatory per-item **provenance** (title, author, license, source URL, retrieval date). The hard gate is licensing: verify every item's terms at curation time — CC0 / public domain preferred; unverifiable items do not ship. Registration sanitizes exactly like icons (DDN-PJ206/PJ207). The repository carries the curation and assembly tooling (`tools/curate-art.mjs`, `tools/fetch-art-candidates.mjs`, `tools/fetch-art-freesvg.mjs`, `tools/review-art-freesvg.mjs`, `tools/build-art-pack.mjs`), the [specification](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/standard/specification/50-art-packs.html) is the normative format, and the [developer guide](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/docs/developers/icon-packs.html) has the full how-to.
+
 ## 8. See also
 
 - [Icon packs](Guide-Icon-packs) — the 24×24 stroke-symbol sibling format.
+- [Art pack viewer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/icons/art.html) — browse every item, copy the `x_art` reference.
 - [Layout and appearance](Guide-Layout-and-appearance) — routing in general.
 - [Field Guide](Guide-Field-Guide) — the *Presentation diagrams* technique chapter.

@@ -8,7 +8,7 @@ The example opens live in the [designer](https://scratchbird-software-inc.github
 
 ## How it works
 
-- **Packs** are named sets of simple SVG icons shipped as single JSON documents (the open `ddn-icon-pack@1` format). Seven packs ship with DDN — [network](Symbols-Network), [VSM](Symbols-VSM), [P&ID](Symbols-PID), [electrical](Symbols-Electrical), [Tabler](Symbols-Tabler) and [Iconoir](Symbols-Iconoir) symbols — plus the original generic demo set (`generic-demo@1`).
+- **Packs** are named sets of simple SVG icons shipped as single JSON documents (the open `ddn-icon-pack@1` format). Seven packs ship with DDN — [network](Symbols-Network), [VSM](Symbols-VSM), [P&ID](Symbols-PID), [electrical](Symbols-Electrical), [Tabler](Symbols-Tabler) and [Iconoir](Symbols-Iconoir) symbols — plus the original generic demo set (`generic-demo@1`). Browse them all in the [icon pack viewer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/icons/index.html). (For detailed presentation illustrations rather than stroke icons, see the [art pack viewer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/icons/art.html) and [presentation diagrams](Diagrams-Presentation).)
 - **Default binding**: an icon entry can name the kinds it belongs to — the network library binds cloud to the network bus, switch to switches, server to servers, database to racks; the VSM library binds its artwork to the VSM kinds. Draw those kinds and the icon just shows up inside the node.
 - **Per-node override**: `x_icon: { library: "pid-common@1", icon: "valve-control" }` on any node draws that icon there instead.
 
