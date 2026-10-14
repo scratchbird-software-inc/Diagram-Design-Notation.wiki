@@ -136,7 +136,9 @@ Plain-language meanings for the words DDN uses. If a wiki page uses one of these
 
 **Drill-down node** — an element that points at a detail view instead of repeating its content. Shows as a reference badge, a live inline child, a simplified thumbnail (shapes only, no text), or a frozen stored snapshot.
 
-**[ScratchWeaver](https://scratchbird.ca/weaver)** — the project that *sponsors* the open-source ddn family (ddn, ddn-viewer, ddn-designer), and also the commercial full diagramming suite built on ddn (subscription, with some on-site licensing). The other commercial sibling is **[ScratchRobin](https://github.com/scratchbird-software-inc/CDEadmin)**, the database console/BI package that owns backend engines like KEEL. The company is [ScratchBird Software Inc](https://www.scratchbird.ca) ([ScratchBird on GitHub](https://github.com/scratchbird-software-inc/ScratchBird)). None of the commercial parts are in this wiki's free tools.
+**[ScratchWeaver](https://scratchbird.ca/weaver)** — the project that *sponsors* the open-source ddn family (ddn, ddn-viewer, ddn-designer), and also the commercial full diagramming suite built on ddn (subscription, with some on-site licensing). ScratchRobin is the separate open-source database console/analytics project.
+The open DDN tool includes bounded DDNA and KEEL L0 support; its renderer remains
+notation-only and no database operations run in the viewer/designer.
 
 **Source** — the DDN text itself. The "source drawer" is where you read and edit it in the tool.
 
@@ -180,4 +182,8 @@ Plain-language meanings for the words DDN uses. If a wiki page uses one of these
 
 ---
 
-Applies to DDN 0.7.x.
+Updated for DDN 0.8.0 alpha; historical examples may declare earlier source dialects.
+
+
+**DDNN** — optional text-document sidecar referenced by DDN elements, for shared
+notes and code. It stores text, not executable database operations.

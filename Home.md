@@ -8,7 +8,9 @@ Looking for the tools and downloads? That's the **[project website](https://scra
 
 **DDN (Diagram Design Notation)** is a way of writing diagrams as plain text. You describe *what* things exist and *how* they connect. DDN works out the drawing — the boxes, the lines, the colours, the layout. Change the text, and the picture changes with it. No dragging boxes around by hand unless you want to.
 
-**ddn-viewer** is the free tool that reads DDN and draws it — display and simple verification, nothing more. Its sibling, **ddn-designer**, does simple edits and small diagrams. Both are open source, run in your browser with nothing to install, and your diagram text never leaves the page. Both use the complete notation and rendering core — only the tool depth differs from the commercial products. The ddn family is sponsored by **[ScratchWeaver](https://scratchbird.ca/weaver)** — also the commercial full diagramming suite built on ddn (subscription, some on-site licensing) — and **[ScratchRobin](https://github.com/scratchbird-software-inc/CDEadmin)** is the commercial database console and analytics package that owns back-end engines like KEEL, which will never be part of ddn, ddn-viewer, or ddn-designer. The makers are [ScratchBird Software Inc](https://www.scratchbird.ca) — see the sister [ScratchBird project](https://github.com/scratchbird-software-inc/ScratchBird) ([wiki](https://github.com/scratchbird-software-inc/ScratchBird/wiki)).
+**ddn-viewer** and **ddn-designer** are open-source, client-side tools. The designer now manages shared models, multiple views, reusable settings, DDNA automation companions and DDNN text documents in one workspace. It includes bounded local DDNA execution/replay; database connections and execution remain in separate applications. Stored procedure text is inert. [ScratchWeaver](https://scratchbird.ca/weaver) sponsors the project and develops a commercial diagramming suite; ScratchRobin is the separate open-source database console/analytics project. These product relationships do not imply that every draft DDNA execution model is implemented.
+
+**Current status: 0.8.0 alpha, updated October 14, 2026.** Start with [the unified workspace guide](Guide-Unified-workspace). [CI passed](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/actions/runs/38578889318) for implementation commit `9899e2c5`, and the website is deployed. Source dialects version separately; this is not a 0.9.1 release.
 
 Why bother writing a diagram as text? Because text is easy to copy, easy to email, easy to fix, and easy to keep next to the work it describes. And because one text file can give you *many* pictures of the same thing — a flowchart for the team, an ER diagram for the database crew — that never drift out of sync.
 
@@ -74,4 +76,4 @@ Here's a crow's-foot ER diagram, drawn by DDN from a small text file:
 
 *Status: the wiki now covers getting started, all twenty diagram-type pages, the authoring-skills guides, the developers section, reference and help. Something wrong or confusing? [Open an issue](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/issues).*
 
-Applies to DDN 0.7.x.
+Current tools: DDN 0.8.0 alpha. See [release notes](Release-notes) for dated changes.

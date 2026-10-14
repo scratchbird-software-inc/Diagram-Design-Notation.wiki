@@ -1,5 +1,10 @@
 # The three parts: data, format, view
 
+**October 14 update:** the 0.8.0 alpha tools now manage DDN models/views,
+DDNA companions and DDNN text documents together. See [Unified workspace](Guide-Unified-workspace)
+for current section editing, save/reopen and session-state limits.
+
+
 Every DDN file is built from three ideas. Learn these and the rest of the wiki is easy.
 
 ## The idea in one sentence
@@ -93,4 +98,4 @@ It works the other way too. Want a dark version for slides? Add a `style dark { 
 
 ---
 
-Applies to DDN 0.7.x.
+Updated for DDN 0.8.0 alpha; historical examples may declare earlier source dialects.

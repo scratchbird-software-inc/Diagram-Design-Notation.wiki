@@ -1,5 +1,10 @@
 # Passing data in and out — the host I/O contract
 
+**October 14 update:** the 0.8.0 alpha tools now manage DDN models/views,
+DDNA companions and DDNN text documents together. See [Unified workspace](Guide-Unified-workspace)
+for current section editing, save/reopen and session-state limits.
+
+
 The deal, in one sentence: **your app keeps DDN source as a variable, passes it in, gets told when it changes, and reads it back out.** Three methods, same behaviour in every mode, with the render worker on or off:
 
 - `DDNTool.setSource(source, opts)` — **IN**
@@ -122,4 +127,12 @@ Try it: load, change `"Steep the tea"` in the tool's source drawer and Apply, dr
 
 ---
 
-Applies to DDN 0.7.x.
+Updated for DDN 0.8.0 alpha; historical examples may declare earlier source dialects.
+
+## Optional DDNN document loading
+
+`DDNTool.setDocumentLoader(callback)` lets the embedding application supply DDNN
+text at load time. The callback receives the workspace-relative path, references
+and an abort signal; returned text is validated before installing the workspace.
+This is a host interface, not a hosted service or viewport-paging mechanism.
+See the [current API contract](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/docs/developers/tool.html).

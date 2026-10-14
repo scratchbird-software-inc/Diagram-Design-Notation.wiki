@@ -1,5 +1,10 @@
 # Troubleshooting
 
+**October 14 update:** the 0.8.0 alpha tools now manage DDN models/views,
+DDNA companions and DDNN text documents together. See [Unified workspace](Guide-Unified-workspace)
+for current section editing, save/reopen and session-state limits.
+
+
 Calm, ordered checklists for the moments the tool and the diagram disagree with you. The coded errors themselves are decoded in [Ref-Error-messages](Ref-Error-messages); this page is about *situations*.
 
 ## The blank-stage checklist
@@ -61,4 +66,4 @@ Any static server is enough (`python3 -m http.server`, `node tools/serve.js`). I
 
 ---
 
-Applies to DDN 0.7.x.
+Updated for DDN 0.8.0 alpha; historical examples may declare earlier source dialects.

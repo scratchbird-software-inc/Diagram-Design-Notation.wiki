@@ -4,6 +4,7 @@
 
 **Getting started**
 - [Your first diagram](Guide-Your-first-diagram)
+- [Unified DDN/DDNA/DDNN workspace](Guide-Unified-workspace)
 - [The three parts](Guide-The-three-parts)
 - [Using the tool](Guide-Using-the-tool)
 - [Designing visually](Guide-Designing-visually)

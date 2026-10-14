@@ -1,5 +1,10 @@
 # Sharing and exporting
 
+**October 14 update:** the 0.8.0 alpha tools now manage DDN models/views,
+DDNA companions and DDNN text documents together. See [Unified workspace](Guide-Unified-workspace)
+for current section editing, save/reopen and session-state limits.
+
+
 You've made a diagram. Now it needs to go somewhere: a wiki page, a slide deck, a teammate's inbox, your own website. Here's how each route works, and when to pick which.
 
 ## The four ways to share
@@ -85,4 +90,4 @@ If you embed DDN in your own app, your app decides when to save — the contract
 
 ---
 
-Applies to DDN 0.7.x.
+Updated for DDN 0.8.0 alpha; historical examples may declare earlier source dialects.

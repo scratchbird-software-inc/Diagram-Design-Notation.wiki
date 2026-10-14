@@ -2,14 +2,14 @@
 
 **DDNA (DDN with Automation)** is a second, separate proposed open standard that attaches *automation* — traces, expression references, executable attributes — to DDN models. DDN says what things are and how they connect; DDNA says what they *do*. DDN is complete without it and never requires it.
 
-**Status: full draft, pre-1.0.** All twelve chapters plus the appendix are full drafts; the per-family chapters have landed under `ddna/families/`, with the tier-3 license-gated families excepted. Everything below is grounded in those chapters, which live **in the repository under [`ddna/`](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/tree/master/ddna)** — this page is an orientation, not the spec.
+**Status: pre-1.0 draft; implementation updated October 14, 2026.** Chapters 01–15, the appendix and family drafts live in the [repository](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/tree/main/ddna). The open tool supports companions, rule editing, bounded trace generation and replay. Written draft requirements are not claims that every engine is installed. See [the workspace guide](Guide-Unified-workspace).
 
 ## The architecture in four rules
 
 1. **The DDN file is the identity basis.** Every identity a DDNA file references is *defined in a DDN file*; DDNA files never invent base identities. One DDNA file may serve several DDN files, and then the combined identity space must be unique (collisions are a validation error, so a bare `@id` is never ambiguous).
 2. **Both directions are declared.** A DDN file declares its associated DDNA expansion file(s); the DDNA file declares the base(s) it requires. The mechanism is DDN's own cross-file machinery: **architecture containers** (`architecture id { files: […]; }`), module-qualified references (`@module.id.path`), and **`x_link`** association metadata on relations — the last one deliberately *inert* to DDN-only tools: if the target file is absent, you get a warning and a muted "unresolved" note, never an error.
 3. **Alien formats are import-only.** DDN and DDNA are the only formats tools display, render, or execute. BPMN XML/DI, XMI, DMN/CMMN XML, PNML, vendor stencils and friends may be *imported* — read and converted into DDN/DDNA — never run natively.
-4. **Both standards are open; the tools are closed.** Anyone may implement DDNA from the open text. **The free ddn-viewer and ddn-designer display DDN only — DDNA execution is not part of the open tools**; DDNA tool support is commercial and closed-source. The closure lives at the product level, never in the specification.
+4. **Both standards and reference tools are open.** The viewer/designer includes supported DDNA automation alongside DDN rendering. Commercial product differentiation is separate from the format specification. Missing execution profiles are implementation gaps, not blanket closed-source exclusions.
 
 ## The six execution-model classes
 
@@ -26,9 +26,19 @@ DDNA's keystone observation: every standards family in scope reduces to one of s
 
 SDL holds a documented special position beside the classes; no-standard families (ER, DFD, C4, mind maps, org charts, VSM, network) are *unclassed* and get DDNA-defined semantics in the feature-catalog chapter. For replay, all operational classes reduce to a single interleaving model.
 
-## KEEL — the engine boundary
+## Implemented profiles and engine boundaries
 
-DDNA's hardest architectural rule: **tools must not partially re-implement expression languages**. (The DMN consistency obligations alone make a partial interpreter a trap.) The boundary is the **KEEL reference interface**: DDNA adopts the ITU-T Z.120 §5.3 host-function seam *verbatim* — a typed interface of nine functions (parse, type-check, name equality, conformance, free variables, substitution, fresh variables, and friends) by which a DDNA tool delegates evaluation to host engines. The tool orchestrates; the host's engine evaluates.
+The client-side tool includes KEEL L0 for supported bounded expressions. The
+`ddna.em2.dag-l0@1` profile evaluates dependency graphs;
+`ddna.em2.tables-l0@1` supports explicit unique, first and collect decision rules.
+These are bounded profiles, not full DMN/FEEL implementations. Existing EM-1/3/4
+trace generation/replay remains limited to supported profiles.
+
+EM-5 describes delegated evaluation. Chapter 15 and its boundary validator define
+requests/results for constraints and reachability, but no solver or query engine
+is installed in the live tool. EM-6 interpretation also remains outstanding.
+The DDN renderer itself stays notation-only. None of these features connects to a
+database or executes code stored in a note.
 
 ## Trace and replay
 
@@ -37,7 +47,7 @@ Every operational family reduces replay to **one recorded interleaving** — san
 ## Where to read more
 
 - `ddna/README.md` — scope and the relationship to `standard/` (siblings: DDN is the notation standard, DDNA cites it, never the reverse).
-- `ddna/01-purpose-scope.md` … `12-what-remains.md` — the twelve chapters; `ddna/families/` for per-family chapters; `ddna/appendix-known-errata.md` for the known-errata list.
+- `ddna/01-purpose-scope.md` … `15-delegated-evaluation-contracts.md` — the fifteen chapters; `ddna/families/` for per-family chapters; `ddna/appendix-known-errata.md` for the known-errata list.
 - DDN-side mechanics: [Cross-file addressing](Guide-Cross-file-addressing) on this wiki, and the DDN specification's chapter on cross-file addressing and architecture containers.
 
 *Status reminder: DDNA is a draft, pre-1.0 — conformance claims, tier boundaries and family coverage can still move; tier-3 license-gated families are pending by design.*

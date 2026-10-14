@@ -1,5 +1,10 @@
 # FAQ — questions people actually asked
 
+**October 14 update:** the 0.8.0 alpha tools now manage DDN models/views,
+DDNA companions and DDNN text documents together. See [Unified workspace](Guide-Unified-workspace)
+for current section editing, save/reopen and session-state limits.
+
+
 Collected from real usage. If your question isn't here, [open an issue](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/issues) — the best entries in this list started as somebody's confusion.
 
 ## Diagrams and drawing
@@ -29,6 +34,16 @@ The animation is SMIL inside the SVG, and it plays only when the host lets it: s
 **Can I use diagrams from the gallery in my own docs?**
 The gallery plates are stable URLs and this wiki hotlinks them everywhere. For your *own* diagrams, prefer exporting the SVG and committing it next to your doc — links outlive renames that way. Either way, the licence is [GPL-2.0-or-later](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/blob/main/LICENSE).
 
+## Automation and stored code
+
+**Does the open tool support DDNA?**
+Yes: companion editing, supported bounded generation and trace replay. Full
+DMN/FEEL, EM-5 engines and EM-6 remain unimplemented; see [DDNA overview](DDNA-Overview).
+
+**Can a note contain procedure source, and will it execute?**
+It can store code inline or in a DDNN document. It never executes here. Database
+operations belong to a separate application. Save the workspace ZIP to retain sidecars.
+
 ## The tool itself
 
 **Does my diagram text leave my computer?**
@@ -42,4 +57,4 @@ They're one tool now. The retired pages redirect to the unified tool, preserving
 
 ---
 
-Applies to DDN 0.7.x.
+Updated for DDN 0.8.0 alpha; historical examples may declare earlier source dialects.
