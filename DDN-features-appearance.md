@@ -40,7 +40,7 @@ Central company publishing, identity, permissions and mandatory brand policy bel
 
 ## Keep the resources with the page
 
-The standard font pack uses seven variable WOFF2 faces across four families. Keep `ddn-fonts.js` beside the downloaded viewer/designer HTML. The core retains system fallbacks when the optional pack is absent. Custom WOFF2, WOFF, TTF and OTF files can be loaded locally and exported/imported as a font resource pack. SVG and PNG snapshots embed used local fonts and procedural textures.
+The standard font pack uses seven variable WOFF2 faces across four families. Keep `ddn-fonts.js` and its `fonts/` directory beside the downloaded viewer/designer HTML; obtain both from the modular ZIP. Only the family/style faces in use load. The core retains system fallbacks when the optional pack is absent. Custom WOFF2, WOFF, TTF and OTF files can be loaded locally and exported/imported as a font resource pack. SVG and PNG snapshots embed used local fonts and procedural textures.
 
 [Font licences](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-fonts-LICENSES.txt)  · [Pinned font provenance](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-fonts-manifest.json)
 

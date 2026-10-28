@@ -6,7 +6,7 @@ Shared code, independent utilities and optional diagram families preserve the ex
 
 ## Use without a server
 
-Extract [the offline ZIP](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-modular.zip)  and open viewer.html, designer.html or verifier.html. Keep the folder intact. Native DDN starts first; graph, chart, geography and management-surface packs load when needed. Fonts remain separate optional resources.
+Extract [the offline ZIP](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-modular.zip)  and open viewer.html, designer.html or verifier.html. Keep the folder intact. A lightweight index starts first; the full schema loads before the first document. Nineteen smaller graph, chart, geography and management-surface packs load when needed. Designer panels load when opened. Fonts remain separate optional resources.
 
 ```
 <script src="./download/modular/ddn-loader.js"></script>
@@ -31,7 +31,7 @@ API entries api:viewer, api:designer and api:verifier provide factories without 
 
 ## Deploy one release together
 
-Publish the loader, manifest and its referenced chunks together. Chunk names change with the release and may be cached; revalidate HTML and loader. Retain previous release chunks while older pages remain open. Documents select known profile IDs, never executable URLs. Workers contain computation modules and selected verification packs.
+Publish the loader, manifest and its referenced chunks together. Chunks and font faces have content-based names and unchanged resources can be cached across releases; revalidate HTML and loader. Retain previous release chunks while older pages remain open. Documents select known profile IDs, never executable URLs. Workers contain computation modules and selected verification packs.
 
 Late installation into an existing runtime may use cooperative verification when its original worker configuration differs. A new verifier uses selected rules in its worker. Optional fonts are measured separately.
 
