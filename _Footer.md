@@ -1,1 +1,1 @@
-DDN 0.8.0 alpha · Licenced under [GPL-2.0-or-later](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/blob/main/LICENSE) · [Website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/) · [Repository](https://github.com/scratchbird-software-inc/Diagram-Design-Notation) · [Issues](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/issues)
+DDN `ddn-next-1` · GPL-2.0-or-later · Sponsored by [ScratchBird Software Inc.](https://scratchbird.ca).

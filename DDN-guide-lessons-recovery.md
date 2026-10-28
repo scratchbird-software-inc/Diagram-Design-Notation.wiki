@@ -1,0 +1,59 @@
+[Field guide](DDN-guide)  / Architecture, distribution and integration
+
+Architecture, distribution and integration
+
+# Backup, restore and continuity design
+
+Recovery structure: what is backed up, where copies live, and the restore path for each failure mode.
+
+[ddn@1](DDN-reference-profiles-ddn-1) New DDN source
+
+[Open viewer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fuse-cases%2F19-recovery.ddn&view=diagram&mode=view) [Open designer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fuse-cases%2F19-recovery.ddn&view=diagram&mode=design) [Run verifier](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fuse-cases%2F19-recovery.ddn&view=diagram&mode=verify) [Download DDN](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/examples/use-cases/19-recovery.ddn)
+
+## Why use it?
+
+Backups nobody has restored are a hope; the restore path is the design.
+
+## When it helps
+
+Continuity planning and disaster-recovery reviews.
+
+## How to read it
+
+- Read backwards from each failure mode to the copy that answers it.
+
+- RPO/RTO notes attach to the restore path, not the backup schedule.
+
+## What you need
+
+- The protected systems
+
+- Copy locations and schedules
+
+- Restore steps per failure mode
+
+## Things to check
+
+- Do not document a backup without its restore test.
+
+- Do not let one site hold both primary and only copy.
+
+**Scope of this diagram**
+
+Design documentation; no actual recovery is executed or timed here.
+
+## Work with the converted example
+
+- Open the viewer and select `diagram`. Inspect the rendered view and its source.
+
+- Open the designer. Keep the selected profile and inspect its legal palette and property controls.
+
+- Change one displayed title or an appropriate data value. Check the live update in the resulting diagram.
+
+- Run the verifier and review its diagnostics before moving complete content into review.
+
+- Download your edited DDN source to retain the change.
+
+The example uses the indentation-based `ddn-next-1` dialect. [The language guide](DDN-guide-language)  explains reusable definitions, dotted data rows and explicit property blocks.
+
+Source: [DDN website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/guide/lessons/recovery.html). Current contract: `ddn-next-1`, utility API 1.0.
