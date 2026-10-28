@@ -490,7 +490,7 @@
 - [reference/roles/host](DDN-reference-roles-host)
 - [reference/roles/idef0-activity](DDN-reference-roles-idef0-activity)
 - [reference/roles/identity](DDN-reference-roles-identity)
-- [reference/roles](DDN-reference-roles)
+- [reference/roles](DDN-reference-roles-index)
 - [reference/roles/issue](DDN-reference-roles-issue)
 - [reference/roles/job](DDN-reference-roles-job)
 - [reference/roles/key-value](DDN-reference-roles-key-value)
