@@ -8,7 +8,7 @@ Choose a texture, font or colour in compact, movable forms with sliders. Reuse a
 
 ## Try the interface looks
 
-The interface theme changes the tools. Diagram backgrounds and typography stay in the document and retain their own appearance when exported.
+A host page chooses the tools’ look with the `theme` URL parameter. Diagram backgrounds and typography stay in the document and retain their own appearance when exported.
 
 [Light designer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fappearance%2Fstandards.ddn&view=Textures&mode=design&theme=light) [Dark designer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fappearance%2Fstandards.ddn&view=Textures&mode=design&theme=dark) [Midnight designer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fappearance%2Fstandards.ddn&view=Textures&mode=design&theme=midnight) [Warm designer](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fappearance%2Fstandards.ddn&view=Textures&mode=design&theme=warm)
 

@@ -2,7 +2,7 @@ Download
 
 # Choose how to run DDN.
 
-Free, open-source viewer, designer and verifier under GPLv2 or later. Choose modular tools or complete single-file utilities, with all 151 adopted profiles supported.
+Free viewer, designer and verifier under GPLv2 or later. Choose modular tools or complete single-file utilities, with all 165 adopted profiles supported.
 
 ## Modular tools
 
@@ -24,6 +24,16 @@ The viewer plus authorized visual and source editing, history and lifecycle acti
 
 Independent source, property, reference and semantic diagnostics.
 
+### [DDN converter](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-converter.html)
+
+Turn a file from another tool (Mermaid, Graphviz, PlantUML, Structurizr, BPMN, GraphML or draw.io) into DDN text, with a report of what was approximated. Separate from the viewer and designer.
+
+[All the formats the converter reads](DDN-guide-bring-your-diagrams) .
+
+## Command-line converter
+
+The same converters run in Node with no dependencies: [ddn-convert.mjs](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-convert.mjs) . Try `node ddn-convert.mjs mermaid diagram.mmd > diagram.ddn` (the formats are `mermaid`, `dot`, `plantuml`, `structurizr`, `bpmn`, `graphml` and `drawio`); the report goes to standard error, and `--list` shows what each format reads. [A guide for each format](DDN-guide-bring-your-diagrams) .
+
 ## JavaScript modules
 
 For embedding, use these facades together with the shared `modules/` directory. Downloading only a facade does not include its dependencies.
@@ -33,6 +43,8 @@ For embedding, use these facades together with the shared `modules/` directory. 
 - [ddn-visual-designer.js](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-visual-designer.js)
 
 - [ddn-verifier.js](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-verifier.js)
+
+The converters are an optional pack: keep [ddn-convert.js](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-convert.js)  and its `convert/pack.js` beside a designer page and its *Import from Mermaid…* command works. Without them the designer simply says the pack was not found.
 
 [Embedding instructions](DDN-docs-embedding)  · [Converted example sources](DDN-gallery)
 

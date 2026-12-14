@@ -1,16 +1,26 @@
-151 profiles
+165 profiles
 
 # Every profile has a contract.
 
 Choose a profile to inspect its palette, legal relationships, validation rules and default settings.
 
-Search profiles
+165 profiles
 
-151 profiles
+### [agent.flow@1](DDN-reference-profiles-agent-flow-1)
+
+AI agent workflow: start, agents, the tools, models and memory they call, human checkpoints, decisions and an end, with hand-offs between agents. Drawn workflow only: nothing runs.
+
+graph projection
 
 ### [archimate.basic@1](DDN-reference-profiles-archimate-basic-1)
 
 Fixed nine-kind business/application/technology vocabulary; family-palette layer colours; viewpoints as named views; serving links upward only. Profile-level coverage, not ArchiMate conformance.
+
+graph projection
+
+### [block.grid@1](DDN-reference-profiles-block-grid-1)
+
+Block diagram on a column grid: blocks fill the columns in source order and wrap to new rows, a block may span columns, a group block holds its own grid, and arrows join blocks. Display only.
 
 graph projection
 
@@ -290,6 +300,18 @@ Font size encodes weight (square-root scale); deterministic Archimedean-spiral g
 
 chart projection
 
+### [chebotko.conceptual@1](DDN-reference-profiles-chebotko-conceptual-1)
+
+Chebotko conceptual data model for query-driven Cassandra and YCQL design: entity types, key attributes (underlined), attribute ovals and relationship diamonds with explicit cardinality; drawn in Chen-style ER as Chebotko publishes it.
+
+chen projection
+
+### [chebotko.logical@1](DDN-reference-profiles-chebotko-logical-1)
+
+Chebotko logical data model for Cassandra and YCQL: query-driven tables whose columns are marked K (partition key), C with up or down (clustering key and sort direction), S (static) or collection, each table serving one or more named queries.
+
+graph projection
+
 ### [chen.basic@1](DDN-reference-profiles-chen-basic-1)
 
 Entity rectangles; field-derived attribute ovals with key underlining; binary association diamonds.
@@ -326,6 +348,12 @@ Concept-family nodes joined by explicitly labelled structural links; labels are 
 
 graph projection
 
+### [cynefin.domains@1](DDN-reference-profiles-cynefin-domains-1)
+
+Cynefin framework: four domains (clear, complicated, complex, chaotic) around a central confusion domain, with the cliff between clear and chaotic; items are placed in a domain. Display only: domains are authored, never assessed.
+
+graph projection
+
 ### [ddn@1](DDN-reference-profiles-ddn-1)
 
 Existing DDN notation
@@ -350,6 +378,12 @@ Circular processes; parallel-line stores; rectangular external entities.
 
 graph projection
 
+### [dimensional.star@1](DDN-reference-profiles-dimensional-star-1)
+
+Dimensional model (star and snowflake schema): facts in the centre of a star with their dimensions around them, snowflaked dimensions further out, fact measures and grain, dimension hierarchy levels drawn as a level tree inside the dimension box, and crow's-foot marks (many at the fact, one at the dimension) by default. Display only: no modelling policy is checked.
+
+graph projection
+
 ### [dmn.drd@1](DDN-reference-profiles-dmn-drd-1)
 
 DMN 1.4 DRD notation: decision, business knowledge model (clipped corner), input data (rounded), knowledge source (document), decision service (band form); information/knowledge/authority requirement connectors; decision nodes bind decision-table views via x_subdiagram; boxed-expression presentation via x_boxed. NO expression language: FEEL is a host-application (backend) capability, not notation.
@@ -371,6 +405,12 @@ graph projection
 ### [erd.crowfoot@1](DDN-reference-profiles-erd-crowfoot-1)
 
 Entity/table graph where every ref/assoc relation carries explicit crow's-foot source_mark and target_mark cardinality (one, zeroone, many, zeromany).
+
+graph projection
+
+### [event.model@1](DDN-reference-profiles-event-model-1)
+
+Event Modeling: a timeline left to right in three bands: screens and automations per actor lane, commands and read models, and events per stream lane. Drawn model only: nothing generates code.
 
 graph projection
 
@@ -439,6 +479,12 @@ geo projection
 Point symbols at declared lon/lat over a declared base map; optional size encoding; record provenance. Requires the optional ddn-geo module.
 
 geo projection
+
+### [git.history@1](DDN-reference-profiles-git-history-1)
+
+Git history (commit graph): one lane per branch, commits in source order left to right, each joined to the previous commit on its branch, branch-off and merge arrows between lanes, and tags. Drawn history only: nothing reads a repository.
+
+graph projection
 
 ### [idef0.basic@1](DDN-reference-profiles-idef0-basic-1)
 
@@ -536,6 +582,12 @@ ORM 2 (ISO/IEC 19507) notation: entity types (solid ellipses), value types (dash
 
 graph projection
 
+### [packet.layout@1](DDN-reference-profiles-packet-layout-1)
+
+Packet (bit-field) layout: a record's fields drawn as boxes on rows of a fixed number of bits under a bit ruler, as in protocol header figures. Field widths come from the record's data table. Display only: nothing is encoded or decoded.
+
+graph projection
+
 ### [panels.basic@1](DDN-reference-profiles-panels-basic-1)
 
 Span-aware fixed column panels containing shared model references.
@@ -575,6 +627,18 @@ graph projection
 ### [petri.basic@1](DDN-reference-profiles-petri-basic-1)
 
 ISO/IEC 15909 Petri net notation: places (circles) with token counts, transitions (bars), weighted arcs, inhibitor arcs (open-circle end), test/read arcs (dashed), markings via records. Bipartite graph enforced: places connect only to transitions and vice versa.
+
+graph projection
+
+### [quadrant.chart@1](DDN-reference-profiles-quadrant-chart-1)
+
+Quadrant chart: a square plot divided by two axes into four named quadrants, with items placed by two scores (x and y, 0 to 1). Display only: scores are authored, never computed.
+
+graph projection
+
+### [railroad.syntax@1](DDN-reference-profiles-railroad-syntax-1)
+
+Railroad (syntax) diagrams: each grammar rule (rr.rule) drawn as a track from its EBNF-style syntax expression. Drawn only: nothing parses input with the grammar.
 
 graph projection
 
@@ -695,6 +759,12 @@ table projection
 ### [timeline.basic@1](DDN-reference-profiles-timeline-basic-1)
 
 UTC date intervals mapped to a fixed axis; milestones and dependency overlays.
+
+timeline projection
+
+### [timeline.gantt@1](DDN-reference-profiles-timeline-gantt-1)
+
+Dated work items in a hierarchy (groups and tasks) on a grid beside the bars: progress, summary bars and colour by group.
 
 timeline projection
 
@@ -908,9 +978,21 @@ Deliverable-oriented single-root decomposition tree of analysis.task nodes; top-
 
 graph projection
 
+### [wireframe.flow@1](DDN-reference-profiles-wireframe-flow-1)
+
+Screen flow (storyboard): screens drawn as wireframe frames with their controls, and navigation arrows from a control, image region or screen to the screen it leads to, labelled with the trigger and action. Screens are placed side by side from left to right, with each screen's controls top to bottom. Nothing is executed.
+
+graph projection
+
 ### [wireframe.ui@1](DDN-reference-profiles-wireframe-ui-1)
 
 Fixed seven-control stencil as plain rect variants; nesting via scoped frames; classic look with neutral grey palette.
+
+graph projection
+
+### [wireframe.ui@2](DDN-reference-profiles-wireframe-ui-2)
+
+Low-fidelity wireframe stencil of twelve plain controls: frame, label, input, button, checkbox, radio, dropdown, list, grid, tabs, image and image region; nesting via scoped frames; neutral grey palette. Drawn content only: labels, placeholders, options, checked state, grid column headers with type hints, and regions marked on images.
 
 graph projection
 

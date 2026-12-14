@@ -1,0 +1,691 @@
+[← The rendering specification](DDN-standard-rendering)
+
+Rendering specification
+
+# Rendering conformance set
+
+630 small DDN files, the scene the reference code draws from each, and the width of every measured string in Inter.
+
+**Status: first cut, written for the owner's review.** It lets a program that draws DDN prove that it draws what the reference code draws. The reference code is the standard viewer's presentation package; the rules are in `standard/presentation/` ([`rendering-foundations.md`](DDN-standard-rendering-foundations)  and the chapters that follow it).
+
+## What is in it
+
+| Path | Contents |
+| --- | --- |
+| `ddn/NNN-name.ddn` | one small DDN file per case; the view is named `view` |
+| `scenes/NNN-name.scene.json` | the scene the reference code draws from that file |
+| `widths.json` | the width of every string the cases ask to measure, in Inter |
+| `cases.json`, `index.md` | the list of cases: what each shows and which rule it exercises |
+
+There are 630 cases: the first 100 (cases 001 to 100) are text on a card, the 13 named shapes and their variants, tables, role glyphs, connector routing (straight, offset, around an obstacle, pairs, fans, crossings, a diamond, curved, authored waypoints and sides), connector labels, arrowheads, the layout algorithms and group titles; cases 101 to 112 are sequence diagrams ([`rendering-sequence.md`](DDN-standard-rendering-sequence) ) and cases 113 to 120 are timing diagrams ([`rendering-timing.md`](DDN-standard-rendering-timing) ) cases 121 to 131 are railroad syntax diagrams ([`rendering-railroad.md`](DDN-standard-rendering-railroad) ) cases 132 to 139 are Chen diagrams ([`rendering-chen.md`](DDN-standard-rendering-chen) ) cases 140 to 147 are fishbone diagrams ([`rendering-fishbone.md`](DDN-standard-rendering-fishbone) ), cases 148 to 154 are tree profiles and cases 155 to 160 are event models ([`rendering-trees.md`](DDN-standard-rendering-trees) ); case 161 is a timing duration span and case 162 a long group title cut with an ellipsis, both added later. Cases 163 to 179 are mind maps ([`rendering-mindmap.md`](DDN-standard-rendering-mindmap) ) and cases 180 to 186 are rack elevations ([`rendering-rack.md`](DDN-standard-rendering-rack) ). Cases 187 to 208 are bar charts ([`rendering-chart-common.md`](DDN-standard-rendering-chart-common) , [`rendering-chart-bar.md`](DDN-standard-rendering-chart-bar) ). Cases 209 to 226 are line, area and point charts, trends and layers ([`rendering-chart-line.md`](DDN-standard-rendering-chart-line) ). Cases 227 to 249 are pie, donut, funnel and gauge charts ([`rendering-chart-pie.md`](DDN-standard-rendering-chart-pie) ). Cases 250 to 265 are radar, parallel-coordinate and candlestick charts ([`rendering-chart-radar.md`](DDN-standard-rendering-chart-radar) ). Cases 266 to 282 are histogram, Pareto and waterfall charts ([`rendering-chart-quality.md`](DDN-standard-rendering-chart-quality) ). Cases 283 to 305 are sample charts: the histogram, density, Q–Q and quantile dots ([`rendering-chart-samples.md`](DDN-standard-rendering-chart-samples) ); cases 306 to 319 are distribution charts: box, violin, dot plot and beeswarm ([`rendering-chart-distributions.md`](DDN-standard-rendering-chart-distributions) ); cases 320 to 340 are hierarchy charts: treemap, trees, sunburst, circle packing and packed bubbles ([`rendering-chart-hierarchy.md`](DDN-standard-rendering-chart-hierarchy) ); cases 341 to 352 are link charts: Sankey, arc, force and edge bundle ([`rendering-chart-links.md`](DDN-standard-rendering-chart-links) ); cases 353 to 370 are dense charts: heatmap, density heatmap, calendar and word cloud ([`rendering-chart-dense.md`](DDN-standard-rendering-chart-dense) ); cases 371 to 374 are added by the chart review of 2026-12-10 (a candlestick unit title, rounded Pareto names, and the zero line of a waterfall and of a line); cases 375 to 377 belong to part B of the review (an error interval on a grouped bar, a one-slice donut, a one-group sunburst); cases 378 to 383 belong to part C (a violin group of one value, packings of a zero weight, a heatmap and a calendar that fail with a message, a word cloud with omitted words); cases 384 to 386 are gauge bands ([`rendering-chart-pie.md`](DDN-standard-rendering-chart-pie) , section 6). Cases 387 to 398 are extruded charts ([`rendering-chart-extruded.md`](DDN-standard-rendering-chart-extruded) ): bars with a default, a declared and a per-bar depth, negative and grouped bars, areas, a pie, a donut, a treemap, a depth of 0 and a depth that is not allowed. Cases 399 to 438 are matrices ([`rendering-matrices.md`](DDN-standard-rendering-matrices) ): RACI, CRUD, relationships, the heatmap with its scales, the strategy matrices and the story map. Cases 439 to 464 are timelines ([`rendering-timelines.md`](DDN-standard-rendering-timelines) ): bars, milestones, time zones, the fiscal and business calendars, dependencies and errors. Cases 465 to 499 are maps ([`rendering-maps.md`](DDN-standard-rendering-maps) ): outlines in each projection, the graticule, the antimeridian and the horizon, plans in plain coordinates, choropleths, symbols and the errors. Cases 500 to 529 are panels and canvases ([`rendering-panels.md`](DDN-standard-rendering-panels) ): the grid, the six canvases, the pyramid, the Venn diagram, the journey map, a composed panel and the errors. Cases 530 to 558 are the grid settings ([`rendering-grid.md`](DDN-standard-rendering-grid) ): fixed, auto and fill columns, widths and maximums, wrapping, rows, padding, headers, fonts, alignment, stripes, borders, overrides and errors, and the five-forces canvas. Cases 559 to 584 put record tables and matrices on the grid ([`rendering-grid.md`](DDN-standard-rendering-grid) , sections 10 to 12): auto, fixed and filling columns, header and stripes, alignment, merged cells, the old column settings, overrides and errors. Cases 585 to 597 put the label column of a timeline on the grid ([`rendering-grid.md`](DDN-standard-rendering-grid) , section 13): wrapping, stripes, a header, fixed and capped widths, alignment, overrides and errors; the other timeline cases moved with the new layout of the label column. Cases 598 to 613 are the gantt chart ([`rendering-grid.md`](DDN-standard-rendering-grid) , section 14): the tree and its columns, collapsing, the shape and colour of the bars, weighted progress, milestones, a dependency to a hidden task, and the errors. Cases 614 to 624 are the gantt axis and routes: the weekly scale and its first day, its fallbacks, today, and elbow dependencies. Cases 625 to 630 are dark themes on drawn surfaces (`vision-aids.md`): a matrix, a table, a grid of panels and a canvas under a dark theme, a matrix under the high-contrast dark theme, and a pale colour the file chose. Each diagram family chapter adds its own cases.
+
+## How to use it
+
+- **Measure.** For each entry of `widths.json`, measure the string at its size and weight in your own program, with the font files the standard names (`project/ddn/assets/fonts`, automatic optical size). Your width should equal the one in the file to within 0.01. This is the proof of section 4.1 of the foundations chapter.
+
+- **Draw.** For each case, read the DDN file, lay out the view and draw it, but take every text width from `widths.json` (the key is the font key, the size, the weight and the text), so that a different font engine cannot change the layout.
+
+- **Compare.** Write your scene as the same JSON (an ordered list of items, each with `target`, `layer`, `bounds`, `transform`, an optional `clip` and its `primitives`) and compare it with the case's scene: the same items in the same order, the same primitive kinds and paints, and every number equal to three decimal places. In a path's `d` only the numbers are compared; the letters must be the same.
+
+A program that passes step 1 and every case of step 3 draws the graphic the reference draws for these cases.
+
+## What a scene is
+
+The scene of a case is the list of items of its view in drawing order ([`rendering-foundations.md`](DDN-standard-rendering-foundations) , section 2). An item is one element, relation, group frame or the view's own frame. `target` is the identifier of the DDN record it draws (the view frame has none). Numbers are rounded to three decimal places. The scene carries no accessibility text and no hit regions.
+
+## About the widths
+
+The widths are from `canvas.measureText` in Chromium with text hinting **off** (`--font-render-hinting=none`), because with hinting on, Chromium rounds every width to a whole pixel (`Alpha` at 16 px, weight 600 is 45, but the font gives 44.492). The specification states the unrounded sum of the glyph advances. A viewer that measures in a browser with hinting on therefore lays out slightly differently from this set; see the open points of the foundations chapter.
+
+## Regenerating
+
+```
+node tooling/website/build-conformance.mjs            write the DDN files and scenes (offline, from widths.json)
+node tooling/website/build-conformance.mjs --check    fail if any file is out of date (part of the test suite)
+node tooling/website/build-conformance.mjs --measure  measure the widths again (needs the browser tooling), then write
+```
+
+The cases are described in `tooling/website/conformance-cases.mjs`. Do not edit the generated files.
+
+## Not covered yet
+
+Charts, matrices, timelines, maps, the profile views with regions and their own layouts, the visual look settings (hand-drawn, high contrast), and the export formats. The cases for them come with their chapters.
+
+## The cases
+
+| Case | What it shows | Rules | Items |
+| --- | --- | --- | --- |
+| `001-card-short` | A short title | rendering-foundations §4; rendering-card | 2 |
+| `002-card-two-words` | A title of two words | rendering-foundations §4; rendering-card | 2 |
+| `003-card-wraps` | A title that wraps at spaces | rendering-foundations §4; rendering-card | 2 |
+| `004-card-long-word` | A word wider than the card grows the card | rendering-foundations §4; rendering-card | 2 |
+| `005-card-slash` | A break after a slash | rendering-foundations §4; rendering-card | 2 |
+| `006-card-unicode` | Text outside Latin | rendering-foundations §4; rendering-card | 2 |
+| `007-card-empty` | An empty title draws no text | rendering-foundations §4; rendering-card | 2 |
+| `008-card-bold-edge` | Bold measured at its own weight | rendering-foundations §4; rendering-card | 2 |
+| `009-card-no-title` | No title: the identifier is shown | rendering-card | 2 |
+| `010-card-fixed-size` | A fixed size clips an overlong title | rendering-card | 2 |
+| `011-card-max-width` | text.max_width limits the card width | rendering-card | 2 |
+| `012-card-service` | A second role: type label and colour | rendering-card; rendering-roles | 2 |
+| `013-shape-rectangle` | symbol.shape rectangle | rendering-shapes | 2 |
+| `014-shape-rounded` | symbol.shape rounded | rendering-shapes | 2 |
+| `015-shape-ellipse` | symbol.shape ellipse | rendering-shapes | 2 |
+| `016-shape-circle` | symbol.shape circle | rendering-shapes | 2 |
+| `017-shape-diamond` | symbol.shape diamond | rendering-shapes | 2 |
+| `018-shape-hexagon` | symbol.shape hexagon | rendering-shapes | 2 |
+| `019-shape-parallelogram` | symbol.shape parallelogram | rendering-shapes | 2 |
+| `020-shape-trapezoid` | symbol.shape trapezoid | rendering-shapes | 2 |
+| `021-shape-cylinder` | symbol.shape cylinder | rendering-shapes | 2 |
+| `022-shape-document` | symbol.shape document | rendering-shapes | 2 |
+| `023-shape-triangle` | symbol.shape triangle | rendering-shapes | 2 |
+| `024-shape-cloud` | symbol.shape cloud | rendering-shapes | 2 |
+| `025-shape-actor` | symbol.shape actor | rendering-shapes | 2 |
+| `026-shape-like` | symbol.like draws one role in the glyph of another | rendering-shapes | 2 |
+| `027-shape-box-small` | A compact box of 24 by 24 | rendering-shapes | 2 |
+| `028-table-small` | A table of two columns and two rows | rendering-tables | 2 |
+| `029-table-wide` | A column widens to its longest word | rendering-tables | 2 |
+| `030-table-wrap` | A long cell wraps at spaces | rendering-tables | 2 |
+| `031-table-many` | Six columns | rendering-tables | 2 |
+| `032-table-empty-rows` | Columns and no rows | rendering-tables | 2 |
+| `033-table-numbers` | Numeric cells | rendering-tables | 2 |
+| `034-role-state-initial` | The role state.initial | rendering-roles | 2 |
+| `035-role-state-state` | The role state.state | rendering-roles | 2 |
+| `036-role-flow-decision` | The role flow.decision | rendering-roles | 2 |
+| `037-role-flow-forkjoin` | The role flow.forkjoin | rendering-roles | 2 |
+| `038-role-uml-actor` | The role uml.actor | rendering-roles | 2 |
+| `039-role-uml-usecase` | The role uml.usecase | rendering-roles | 2 |
+| `040-role-uml-class` | The role uml.class | rendering-roles | 2 |
+| `041-role-petri-place` | The role petri.place | rendering-roles | 2 |
+| `042-role-petri-transition` | The role petri.transition | rendering-roles | 2 |
+| `043-role-dfd-store` | The role dfd.store | rendering-roles | 2 |
+| `044-role-dfd-process` | The role dfd.process | rendering-roles | 2 |
+| `045-role-note` | The role note | rendering-roles | 2 |
+| `046-route-straight` | Two boxes side by side | rendering-planner §7 | 4 |
+| `047-route-offset` | One box lower: two turns | rendering-planner §7 | 4 |
+| `048-route-obstacle` | A box in the way | rendering-planner §7 | 5 |
+| `049-route-pair` | A pair between the same boxes | rendering-planner §4 | 5 |
+| `050-route-three` | Three connectors between the same boxes | rendering-planner §4 | 6 |
+| `051-route-side-fraction` | An authored side and fraction | rendering-attachment | 4 |
+| `052-route-via` | Authored waypoints | rendering-route-geometry | 4 |
+| `053-route-fan-out` | One box to three | rendering-planner §3 | 8 |
+| `054-route-crossing` | Two connectors that must cross | rendering-route-geometry; rendering-planner §3 | 7 |
+| `055-route-diamond` | Two connectors on one side of a diamond | rendering-planner §2.1 | 6 |
+| `056-route-curved` | Curved routing | rendering-route-geometry | 4 |
+| `057-route-straight-line` | Straight routing | rendering-route-geometry | 4 |
+| `058-route-self` | A connector from a box to itself | rendering-planner §1 | 3 |
+| `059-route-rounded-pair` | A pair between rounded boxes | rendering-planner §2 | 5 |
+| `060-label-short` | A short caption | rendering-labels | 4 |
+| `061-label-wrap` | A caption broken into lines | rendering-labels | 4 |
+| `062-label-stereotype` | A stereotype in front of the text | rendering-labels | 4 |
+| `063-label-numbers` | Numbers mode | rendering-labels §1 | 4 |
+| `064-label-callout` | route.callout replaces the text | rendering-labels | 4 |
+| `065-label-end` | End labels | rendering-labels | 4 |
+| `066-label-crowded` | A label with no room beside its line goes on it | rendering-labels §4 | 6 |
+| `067-label-hidden` | label.visible false hides the caption | rendering-labels §1 | 4 |
+| `068-mark-uml-association` | The relation role uml.association | rendering-roles | 4 |
+| `069-mark-uml-generalization` | The relation role uml.generalization | rendering-roles | 4 |
+| `070-mark-uml-realization` | The relation role uml.realization | rendering-roles | 4 |
+| `071-mark-uml-dependency` | The relation role uml.dependency | rendering-roles | 4 |
+| `072-mark-uml-extension` | The relation role uml.extension | rendering-roles | 4 |
+| `073-mark-sysml-composition` | The relation role sysml.composition | rendering-roles | 4 |
+| `074-mark-petri-arc` | The relation role petri.arc | rendering-roles | 4 |
+| `075-layout-grid` | Layout grid | rendering-layout | 9 |
+| `076-layout-grid-2` | Layout grid | rendering-layout | 9 |
+| `077-layout-ladder` | Layout ladder | rendering-layout | 9 |
+| `078-layout-circular` | Layout circular | rendering-layout | 9 |
+| `079-layout-layered-right` | Layout layered | rendering-layout | 9 |
+| `080-layout-layered-down` | Layout layered, down | rendering-layout | 9 |
+| `081-layout-layered-left` | Layout layered, left | rendering-layout | 9 |
+| `082-layout-layered-up` | Layout layered, up | rendering-layout | 9 |
+| `083-layout-tree-down` | Layout tree, down | rendering-layout | 9 |
+| `084-layout-tree-right` | Layout tree | rendering-layout | 9 |
+| `085-layout-spanning-tree` | Layout spanning_tree | rendering-layout | 9 |
+| `086-layout-mindmap` | Layout mindmap | rendering-layout | 9 |
+| `087-layout-radial` | Layout radial | rendering-layout | 9 |
+| `088-layout-fit-grid` | Layout fit_grid | rendering-layout | 9 |
+| `089-layout-organic` | Layout organic | rendering-layout | 9 |
+| `090-layout-loop` | A loop stays in one rank | rendering-layout §6 | 10 |
+| `091-layout-pinned` | A pinned element keeps its place | rendering-layout §3 | 9 |
+| `092-layout-grouped` | Grouped layout | rendering-layout §4 | 9 |
+| `093-layout-star` | A star around one hub | rendering-layout §7 | 9 |
+| `094-group-top` | A group with its title top | group titles | 4 |
+| `095-group-top-center` | A group with its title top, center | group titles | 4 |
+| `096-group-left` | A group with its title left | group titles | 4 |
+| `097-group-right` | A group with its title right, center | group titles | 4 |
+| `098-group-bottom` | A group with its title bottom, start | group titles | 4 |
+| `099-group-unnamed` | A group without a name draws no title | group titles | 3 |
+| `100-group-long-title` | A long title is drawn in full | group titles | 3 |
+| `101-seq-two` | Two lifelines and one message | rendering-sequence §2 | 5 |
+| `102-seq-call-reply` | A call and its reply give an activation | rendering-sequence §4 | 6 |
+| `103-seq-asynch` | An asynchronous message has an open arrowhead | rendering-sequence §5 | 5 |
+| `104-seq-three` | Three lifelines, numbered messages | rendering-sequence §2; rendering-sequence §5 | 9 |
+| `105-seq-explicit-seq` | A message with its own sequence number is not numbered again | rendering-sequence §5 | 5 |
+| `106-seq-self` | A message to the same lifeline | rendering-sequence §5 | 6 |
+| `107-seq-create-delete` | A lifeline created and deleted by messages | rendering-sequence §3 | 7 |
+| `108-seq-lost-found` | Lost and found messages | rendering-sequence §5 | 6 |
+| `109-seq-activation` | An activation named by its messages | rendering-sequence §4 | 6 |
+| `110-seq-invariant` | A state invariant on a lifeline | rendering-sequence §6 | 5 |
+| `111-seq-fragment-alt` | A combined fragment with two operands | rendering-sequence §7 | 9 |
+| `112-seq-fragment-nested` | A fragment inside a fragment | rendering-sequence §7 | 8 |
+| `113-timing-two` | Two signals | rendering-timing §2 | 4 |
+| `114-timing-one-state` | One state for the whole time | rendering-timing §3 | 3 |
+| `115-timing-scale` | The time axis follows the largest time | rendering-timing §2 | 3 |
+| `116-timing-negative` | A time before zero extends the axis | rendering-timing §2 | 3 |
+| `117-timing-duration-slew` | A duration and a slew on a state | rendering-timing §3 | 3 |
+| `118-timing-constraint` | A time constraint under the plot | rendering-timing §4 | 3 |
+| `119-timing-message` | A message at a time between two signals | rendering-timing §5 | 5 |
+| `120-timing-invalid` | States that are not in increasing time are reported | rendering-timing §6 | 3 |
+| `121-rr-terminal` | A terminal | rendering-railroad §3 | 2 |
+| `122-rr-rule-ref` | A reference to another rule | rendering-railroad §3 | 2 |
+| `123-rr-sequence` | A sequence | rendering-railroad §3 | 2 |
+| `124-rr-choice` | A choice of three | rendering-railroad §3 | 2 |
+| `125-rr-optional` | An optional part has a bypass above | rendering-railroad §3 | 2 |
+| `126-rr-zero-or-more` | Zero or more has a bypass and a loop | rendering-railroad §3 | 2 |
+| `127-rr-one-or-more` | One or more has a loop below | rendering-railroad §3 | 2 |
+| `128-rr-nested` | Nested choices and repetitions | rendering-railroad §3 | 2 |
+| `129-rr-two-rules` | Rules are stacked and share the left column | rendering-railroad §4 | 3 |
+| `130-rr-error` | A syntax error is reported under an empty track | rendering-railroad §2 | 2 |
+| `131-rr-note` | Elements that are not rules stand to the right as notes | rendering-railroad §4 | 3 |
+| `132-chen-entity` | An entity and its attributes | rendering-chen §3 | 5 |
+| `133-chen-attribute-kinds` | Key, derived, multivalued and partial-key attributes | rendering-chen §3 | 6 |
+| `134-chen-weak` | A weak entity has a second outline | rendering-chen §2 | 3 |
+| `135-chen-composite` | An attribute with attributes of its own | rendering-chen §3 | 6 |
+| `136-chen-relationship` | A relationship between two entities with cardinalities | rendering-chen §4 | 6 |
+| `137-chen-identifying` | An identifying relationship has a second diamond | rendering-chen §4 | 6 |
+| `138-chen-nary` | A relationship among three entities | rendering-chen §4 | 5 |
+| `139-chen-two-entities` | Two entities with no relationship | rendering-chen §1 | 6 |
+| `140-fish-one-category` | One category with two causes | rendering-fishbone §3 | 10 |
+| `141-fish-two-categories` | Two categories: one above the spine, one below | rendering-fishbone §3 | 12 |
+| `142-fish-three-categories` | A third category starts a second column | rendering-fishbone §4 | 16 |
+| `143-fish-nested` | A cause with sub-causes | rendering-fishbone §3 | 12 |
+| `144-fish-nested-below` | Sub-causes of a category below the spine | rendering-fishbone §3 | 14 |
+| `145-fish-caption` | A caption on a bone (shown only when label.visible is true) | rendering-fishbone §5 | 8 |
+| `146-fish-no-category` | An effect with no categories | rendering-fishbone §2 | 4 |
+| `147-fish-no-effect` | No effect is reported | rendering-fishbone §2 | 3 |
+| `148-tree-org` | An organisation chart: one head, three reports | rendering-trees §2 | 8 |
+| `149-tree-org-deep` | Three levels | rendering-trees §2 | 10 |
+| `150-tree-org-right` | direction right grows the tree to the right | rendering-trees §2 | 6 |
+| `151-tree-wbs` | A work breakdown structure | rendering-trees §2 | 8 |
+| `152-tree-family` | A family tree with dates and a union | rendering-trees §3 | 8 |
+| `153-tree-fault` | A fault tree with an OR gate and an AND gate | rendering-trees §2 | 10 |
+| `154-tree-event` | An event tree | rendering-trees §2 | 6 |
+| `155-em-slice` | One slice: a screen, its command, its event and a view | rendering-trees §6 | 9 |
+| `156-em-two-slices` | Two slices side by side | rendering-trees §6 | 13 |
+| `157-em-automation` | An automation is wider and has a gear | rendering-trees §6 | 7 |
+| `158-em-backward` | An arrow back to an earlier column | rendering-trees §6 | 10 |
+| `159-em-skip` | A forward arrow over a blocked row goes through the channel above | rendering-trees §6 | 10 |
+| `160-em-note` | Other elements stand to the right as notes | rendering-trees §6 | 6 |
+| `161-timing-span` | A duration span above the plot | rendering-timing §3 | 3 |
+| `162-group-left-long` | A long title on the left is cut with an ellipsis | group titles | 3 |
+| `163-mm-root-only` | A mind map of one topic | rendering-mindmap §2 | 2 |
+| `164-mm-one-branch` | One branch goes to the right | rendering-mindmap §2 | 4 |
+| `165-mm-two-branches` | Two branches: right, then left | rendering-mindmap §2 | 6 |
+| `166-mm-four-branches` | Four branches alternate sides | rendering-mindmap §2 | 10 |
+| `167-mm-deep` | Sub-topics grow away from the root | rendering-mindmap §2 | 12 |
+| `168-mm-side-west` | An authored side puts the first branch on the left | rendering-mindmap §2 | 6 |
+| `169-mm-leaf-first` | Relations declared leaf to root give the same map | rendering-mindmap §2 | 6 |
+| `170-mm-context` | A context element linked to a topic is not a branch | rendering-mindmap §4 | 6 |
+| `171-mm-pinned` | A pinned topic keeps its place | rendering-mindmap §2 | 6 |
+| `172-mm-left` | direction left reverses the sides | rendering-mindmap §2 | 6 |
+| `173-mm-title` | A branch with a title | rendering-mindmap §3 | 4 |
+| `174-mm-style` | A branch with its own colour, weight and dash | rendering-mindmap §3 | 4 |
+| `175-mm-three-right` | Three sub-topics share the right side of a topic | rendering-mindmap §3 | 10 |
+| `176-mm-two-context` | Two context elements | rendering-mindmap §4 | 8 |
+| `177-mm-context-north` | A context link attached to the top of the root | rendering-mindmap §4 | 6 |
+| `178-mm-cycle` | A relation back to an ancestor | rendering-mindmap §2 | 7 |
+| `179-mm-context-label` | A context relation keeps its caption | rendering-mindmap §4 | 6 |
+| `180-rack-empty` | A rack of four units | rendering-rack §2 | 3 |
+| `181-rack-default` | A rack without units has 42 | rendering-rack §2 | 3 |
+| `182-rack-two` | Two devices at units 1 and 3 | rendering-rack §3 | 5 |
+| `183-rack-top` | A device in the top unit | rendering-rack §3 | 4 |
+| `184-rack-no-unit` | A device with no unit is laid out as an ordinary node | rendering-rack §3 | 4 |
+| `185-rack-big` | A tall rack of 42 units | rendering-rack §2 | 4 |
+| `186-rack-over` | A unit above the rack is drawn above its frame | rendering-rack §3 | 4 |
+| `187-chart-bar` | Three bars | rendering-chart-bar §2 | 5 |
+| `188-chart-bar-unit` | A unit names the axis | rendering-chart-common §3 | 5 |
+| `189-chart-bar-negative` | A negative bar hangs below zero | rendering-chart-bar §2 | 5 |
+| `190-chart-bar-one` | One bar | rendering-chart-bar §2 | 3 |
+| `191-chart-bar-zero` | All values zero | rendering-chart-common §4 | 4 |
+| `192-chart-bar-group` | Two series side by side | rendering-chart-bar §3 | 7 |
+| `193-chart-bar-stack` | Two series stacked | rendering-chart-bar §3 | 7 |
+| `194-chart-bar-percent` | Two series as percent of the total | rendering-chart-bar §3 | 7 |
+| `195-chart-bar-topk` | The top two of four, the rest as Others | rendering-chart-bar §4 | 6 |
+| `196-chart-bar-duplicate` | Two records at one coordinate are an error | rendering-chart-common §2 | 2 |
+| `197-chart-bar-sum` | sum adds the records of one coordinate | rendering-chart-common §2 | 4 |
+| `198-chart-bar-error` | An error interval on each bar | rendering-chart-bar §5 | 6 |
+| `199-chart-bar-order` | order sorts the records | rendering-chart-common §2 | 5 |
+| `200-chart-bar-width` | width and height set the plot size | rendering-chart-common §3 | 4 |
+| `201-chart-bar-gap` | missing gap marks a record with no value | rendering-chart-common §2 | 5 |
+| `202-chart-bar-skip` | missing skip leaves such a record out | rendering-chart-common §2 | 4 |
+| `203-chart-bar-missing` | A record with no value is an error by default | rendering-chart-common §2 | 2 |
+| `204-chart-bar-nobinding` | No x or y binding is an error | rendering-chart-common §2 | 2 |
+| `205-chart-bar-stack-gap` | A stack with a missing series is an error | rendering-chart-bar §3 | 2 |
+| `206-chart-bar-stack-zero` | series_missing zero fills the stack | rendering-chart-bar §3 | 6 |
+| `207-chart-bar-log` | transform log | rendering-chart-bar §2 | 5 |
+| `208-chart-bar-count` | count counts the records of a coordinate | rendering-chart-common §2 | 4 |
+| `209-chart-line` | A line through three categories | rendering-chart-line §2 | 3 |
+| `210-chart-line-number` | A line on a numeric x axis | rendering-chart-line §3 | 3 |
+| `211-chart-line-date` | A line on a date axis | rendering-chart-line §3 | 3 |
+| `212-chart-line-series` | Two series: the second is dashed | rendering-chart-line §2 | 5 |
+| `213-chart-line-gap` | A gap breaks the line | rendering-chart-line §4 | 5 |
+| `214-chart-line-zero` | series_missing zero fills an absent point with 0 | rendering-chart-line §4 | 5 |
+| `215-chart-line-absent` | An absent point breaks the line by default | rendering-chart-line §4 | 6 |
+| `216-chart-line-absent-error` | series_missing error reports an absent point | rendering-chart-line §4 | 5 |
+| `217-chart-area` | An area under a line | rendering-chart-line §5 | 3 |
+| `218-chart-area-stack` | Two stacked areas | rendering-chart-line §5 | 5 |
+| `219-chart-point` | Points | rendering-chart-line §6 | 5 |
+| `220-chart-point-number` | Points on numeric axes | rendering-chart-line §6 | 5 |
+| `221-chart-point-size` | A size field gives the radius | rendering-chart-line §6 | 4 |
+| `222-chart-trend` | A linear trend on points | rendering-chart-line §7 | 8 |
+| `223-chart-line-duplicate` | Two points at one x of a series are an error | rendering-chart-line §2 | 2 |
+| `224-chart-layers` | A bar layer and a line layer | rendering-chart-line §8 | 7 |
+| `225-chart-trend-loess` | A local (LOESS) trend | rendering-chart-line §7 | 8 |
+| `226-chart-trend-hidden` | trend show false draws no trend | rendering-chart-line §7 | 5 |
+| `227-chart-pie` | A pie of three shares | rendering-chart-pie §2 | 6 |
+| `228-chart-pie-small` | A slice under 5 percent has no label | rendering-chart-pie §2 | 5 |
+| `229-chart-pie-one` | One slice is a whole circle | rendering-chart-pie §2 | 4 |
+| `230-chart-pie-zero` | A zero slice is not drawn | rendering-chart-pie §2 | 5 |
+| `231-chart-pie-unit` | A unit follows the values | rendering-chart-pie §3 | 6 |
+| `232-chart-pie-sum` | aggregate sum adds records of one label | rendering-chart-pie §1 | 5 |
+| `233-chart-pie-negative` | A negative value is an error | rendering-chart-pie §1 | 2 |
+| `234-chart-pie-total` | A zero total is an error | rendering-chart-pie §1 | 2 |
+| `235-chart-pie-series` | A pie with a series is an error | rendering-chart-pie §1 | 2 |
+| `236-chart-pie-duplicate` | Two records of one label are an error | rendering-chart-pie §1 | 2 |
+| `237-chart-donut` | A donut of three shares | rendering-chart-pie §4 | 6 |
+| `238-chart-donut-inner` | inner_radius sets the hole | rendering-chart-pie §4 | 6 |
+| `239-chart-donut-wide` | A hole larger than 90 percent is cut to 90 percent | rendering-chart-pie §4 | 6 |
+| `240-chart-funnel` | A funnel of four stages | rendering-chart-pie §5 | 6 |
+| `241-chart-funnel-unit` | A unit follows the stage values | rendering-chart-pie §5 | 4 |
+| `242-chart-funnel-many` | Many stages keep a minimum height of 20 | rendering-chart-pie §5 | 10 |
+| `243-chart-funnel-one` | One stage is an error | rendering-chart-pie §5 | 2 |
+| `244-chart-funnel-negative` | A negative stage is an error | rendering-chart-pie §5 | 2 |
+| `245-chart-gauge` | A gauge at 62 percent | rendering-chart-pie §6 | 3 |
+| `246-chart-gauge-target` | A gauge with a target mark | rendering-chart-pie §6 | 3 |
+| `247-chart-gauge-zero` | A gauge at zero | rendering-chart-pie §6 | 3 |
+| `248-chart-gauge-range` | A value above 100 is an error | rendering-chart-pie §6 | 2 |
+| `249-chart-gauge-two` | Two values are an error | rendering-chart-pie §6 | 2 |
+| `250-chart-radar` | A radar of two series on three axes | rendering-chart-radar §2 | 12 |
+| `251-chart-radar-single` | A radar without a series binding | rendering-chart-radar §2 | 12 |
+| `252-chart-radar-unit` | A unit follows the radial scale | rendering-chart-radar §2 | 11 |
+| `253-chart-radar-two` | Two axes are too few for a radar | rendering-chart-radar §2 | 2 |
+| `254-chart-radar-negative` | A negative radar value is an error | rendering-chart-radar §2 | 2 |
+| `255-chart-radar-absent` | A series with no value on an axis is an error | rendering-chart-radar §2 | 11 |
+| `256-chart-parallel` | Parallel coordinates of two series on three axes | rendering-chart-radar §4 | 8 |
+| `257-chart-parallel-flat` | An axis with one value is placed at mid-height | rendering-chart-radar §4 | 7 |
+| `258-chart-parallel-absent` | A series with no value on an axis is a warning | rendering-chart-radar §4 | 8 |
+| `259-chart-parallel-noseries` | Parallel coordinates need a series | rendering-chart-radar §4 | 2 |
+| `260-chart-candle` | Three candles: a rise, a fall and a flat day | rendering-chart-radar §5 | 6 |
+| `261-chart-candle-fields` | open, high, low and close name other fields | rendering-chart-radar §5 | 6 |
+| `262-chart-candle-date` | Candles on dates | rendering-chart-radar §5 | 6 |
+| `263-chart-candle-invalid` | A low above the open is an error | rendering-chart-radar §5 | 2 |
+| `264-chart-candle-number` | A number x is an error for candles | rendering-chart-radar §5 | 2 |
+| `265-chart-candle-duplicate` | Two candles on one x are an error | rendering-chart-radar §5 | 2 |
+| `266-chart-hist` | A histogram with explicit boundaries | rendering-chart-quality §2 | 6 |
+| `267-chart-hist-probability` | A histogram of probabilities | rendering-chart-quality §2 | 6 |
+| `268-chart-hist-density` | A histogram of densities | rendering-chart-quality §2 | 6 |
+| `269-chart-hist-outside` | A sample outside the boundaries is an error | rendering-chart-quality §2 | 2 |
+| `270-chart-hist-drop` | outside drop leaves such a sample out | rendering-chart-quality §2 | 6 |
+| `271-chart-hist-clip` | outside clip moves such a sample to the nearest end | rendering-chart-quality §2 | 6 |
+| `272-chart-hist-nobins` | A histogram needs explicit boundaries | rendering-chart-quality §2 | 2 |
+| `273-chart-hist-order` | Boundaries must increase | rendering-chart-quality §2 | 2 |
+| `274-chart-pareto` | A Pareto chart: totals by category, largest first, with the cumulative line | rendering-chart-quality §3 | 10 |
+| `275-chart-pareto-negative` | A negative measurement is an error | rendering-chart-quality §3 | 2 |
+| `276-chart-waterfall` | A waterfall with deltas, a subtotal and a total | rendering-chart-quality §4 | 9 |
+| `277-chart-waterfall-baseline` | A baseline starts the running total | rendering-chart-quality §4 | 9 |
+| `278-chart-waterfall-mismatch` | A subtotal that differs from the running total is an error | rendering-chart-quality §4 | 2 |
+| `279-chart-waterfall-step` | An unknown step kind is an error | rendering-chart-quality §4 | 2 |
+| `280-chart-waterfall-nostep` | A waterfall needs a step field | rendering-chart-quality §4 | 2 |
+| `281-chart-waterfall-duplicate` | Stage labels must be distinct | rendering-chart-quality §4 | 2 |
+| `282-chart-quality-series` | A quality transform does not take a series | rendering-chart-quality §1 | 2 |
+| `283-chart-hist-auto` | A histogram with the automatic bin count | rendering-chart-samples §2 | 8 |
+| `284-chart-hist-count` | bin_count sets the number of bins | rendering-chart-samples §2 | 7 |
+| `285-chart-hist-domain` | bins with min and max fix the domain | rendering-chart-samples §2 | 8 |
+| `286-chart-hist-step` | step gives equal bins over the domain | rendering-chart-samples §2 | 8 |
+| `287-chart-hist-probability-direct` | normalize probability | rendering-chart-samples §2 | 7 |
+| `288-chart-hist-density-direct` | normalize density | rendering-chart-samples §2 | 7 |
+| `289-chart-hist-outside-error` | A sample outside the declared domain is an error | rendering-chart-samples §2 | 2 |
+| `290-chart-hist-outside-clip` | outside clip counts it in the end bin | rendering-chart-samples §2 | 8 |
+| `291-chart-hist-outside-drop` | outside drop leaves it out | rendering-chart-samples §2 | 8 |
+| `292-chart-hist-flat` | Equal samples get a domain of one unit | rendering-chart-samples §2 | 8 |
+| `293-chart-hist-one` | One sample is too few | rendering-chart-samples §1 | 2 |
+| `294-chart-hist-list` | A list of boundaries belongs to the transform | rendering-chart-samples §2 | 2 |
+| `295-chart-hist-y` | A sample chart takes no y binding | rendering-chart-samples §1 | 2 |
+| `296-chart-hist-date` | A sample chart needs a number x | rendering-chart-samples §1 | 2 |
+| `297-chart-density` | A Gaussian density estimate | rendering-chart-samples §3 | 4 |
+| `298-chart-density-flat` | A density of equal samples is unknown | rendering-chart-samples §3 | 2 |
+| `299-chart-qq` | A normal Q-Q plot | rendering-chart-samples §4 | 15 |
+| `300-chart-qq-unit` | A unit follows the Q-Q caption | rendering-chart-samples §4 | 15 |
+| `301-chart-qq-flat` | A Q-Q plot of equal samples is unknown | rendering-chart-samples §4 | 2 |
+| `302-chart-quantiledot` | Quantile dots of ten samples | rendering-chart-samples §5 | 13 |
+| `303-chart-quantiledot-many` | Quantile dots of forty samples: twenty dots in lanes | rendering-chart-samples §5 | 23 |
+| `304-chart-hist-category` | A sample chart with a category x is an error | rendering-chart-samples §1 | 2 |
+| `305-chart-hist-normalize-true` | normalize true is probability | rendering-chart-samples §2 | 7 |
+| `306-chart-box` | Two boxes, one with an outlier | rendering-chart-distributions §2 | 6 |
+| `307-chart-box-transform` | The boxplot transform with Tukey whiskers | rendering-chart-distributions §2 | 6 |
+| `308-chart-box-minmax` | The boxplot transform with min and max whiskers | rendering-chart-distributions §2 | 5 |
+| `309-chart-box-one` | A box of one value | rendering-chart-distributions §2 | 4 |
+| `310-chart-box-unit` | A unit names the axis | rendering-chart-distributions §1 | 6 |
+| `311-chart-box-series` | A series is not admitted | rendering-chart-distributions §1 | 2 |
+| `312-chart-box-bar` | The boxplot transform needs the boxplot mark | rendering-chart-distributions §2 | 2 |
+| `313-chart-box-many` | More than 40 categories are an error | rendering-chart-distributions §1 | 2 |
+| `314-chart-violin` | Two violins on a common density scale | rendering-chart-distributions §3 | 5 |
+| `315-chart-violin-flat` | A violin of equal values is unknown | rendering-chart-distributions §3 | 5 |
+| `316-chart-dotplot` | A dot plot: equal values side by side | rendering-chart-distributions §4 | 11 |
+| `317-chart-beeswarm` | A beeswarm: close values pushed aside | rendering-chart-distributions §5 | 11 |
+| `318-chart-beeswarm-wide` | A swarm too wide for its lane is a warning | rendering-chart-distributions §5 | 21 |
+| `319-chart-box-whiskers` | min and max whiskers need the boxplot transform | rendering-chart-distributions §2 | 2 |
+| `320-chart-treemap` | A treemap of two groups | rendering-chart-hierarchy §2 | 8 |
+| `321-chart-treemap-three` | A treemap of three levels | rendering-chart-hierarchy §2 | 9 |
+| `322-chart-treemap-depth` | depth 1 shows only the first level | rendering-chart-hierarchy §1 | 4 |
+| `323-chart-treemap-flat` | A treemap of one level | rendering-chart-hierarchy §2 | 5 |
+| `324-chart-treemap-small` | A tiny share has no room for text | rendering-chart-hierarchy §2 | 5 |
+| `325-chart-treemap-zero` | A leaf of zero weight is not drawn | rendering-chart-hierarchy §2 | 4 |
+| `326-chart-hierarchy-summary` | depth 0 shows only the total | rendering-chart-hierarchy §1 | 3 |
+| `327-chart-tidytree` | A tidy tree | rendering-chart-hierarchy §3 | 12 |
+| `328-chart-tidytree-flat` | A tidy tree of one level | rendering-chart-hierarchy §3 | 5 |
+| `329-chart-radialtree` | A radial tree | rendering-chart-hierarchy §3 | 12 |
+| `330-chart-sunburst` | A sunburst of two groups | rendering-chart-hierarchy §4 | 8 |
+| `331-chart-sunburst-three` | A sunburst of three levels | rendering-chart-hierarchy §4 | 9 |
+| `332-chart-circlepack` | Circle packing of two groups | rendering-chart-hierarchy §5 | 10 |
+| `333-chart-circlepack-flat` | Circle packing of one level | rendering-chart-hierarchy §5 | 5 |
+| `334-chart-packedbubble` | Packed bubbles of one level | rendering-chart-hierarchy §5 | 5 |
+| `335-chart-packedbubble-grouped` | Packed bubbles grouped by the first path part | rendering-chart-hierarchy §5 | 8 |
+| `336-chart-hierarchy-parent` | A leaf that is also a parent is an error | rendering-chart-hierarchy §1 | 2 |
+| `337-chart-hierarchy-deep` | More than three levels are an error | rendering-chart-hierarchy §1 | 2 |
+| `338-chart-hierarchy-total` | A zero total is an error | rendering-chart-hierarchy §1 | 2 |
+| `339-chart-hierarchy-negative` | A negative weight is an error | rendering-chart-hierarchy §1 | 2 |
+| `340-chart-hierarchy-depth` | A depth over 3 is an error | rendering-chart-hierarchy §1 | 2 |
+| `341-chart-sankey` | A Sankey of four flows | rendering-chart-links §2 | 10 |
+| `342-chart-sankey-unit` | A unit follows the node totals | rendering-chart-links §2 | 10 |
+| `343-chart-sankey-one` | One flow | rendering-chart-links §2 | 5 |
+| `344-chart-sankey-cycle` | A cycle is an error | rendering-chart-links §2 | 2 |
+| `345-chart-arc` | An arc diagram with arcs above and below | rendering-chart-links §3 | 11 |
+| `346-chart-force` | A force-directed layout | rendering-chart-links §4 | 10 |
+| `347-chart-edgebundle` | An edge bundle on a two-level hierarchy | rendering-chart-links §5 | 11 |
+| `348-chart-edgebundle-deep` | More than three levels are an error | rendering-chart-links §5 | 2 |
+| `349-chart-links-self` | A link to itself is an error | rendering-chart-links §1 | 2 |
+| `350-chart-links-zero` | A link of weight 0 is an error | rendering-chart-links §1 | 2 |
+| `351-chart-links-notarget` | A record with no target is an error | rendering-chart-links §1 | 2 |
+| `352-chart-links-many` | More than 200 nodes are an error | rendering-chart-links §1 | 2 |
+| `353-chart-heatmap` | A heatmap of two columns by two rows | rendering-chart-dense §2 | 11 |
+| `354-chart-heatmap-unit` | A unit follows the colour scale | rendering-chart-dense §2 | 11 |
+| `355-chart-heatmap-missing` | A missing pair is blank | rendering-chart-dense §2 | 10 |
+| `356-chart-heatmap-flat` | Equal values take the middle colour | rendering-chart-dense §2 | 8 |
+| `357-chart-heatmap-duplicate` | A repeated cell is an error | rendering-chart-dense §2 | 2 |
+| `358-chart-heatmap-noseries` | A heatmap needs a series | rendering-chart-dense §2 | 2 |
+| `359-chart-density-heatmap` | A density heatmap of ten points in 4 by 4 bins | rendering-chart-dense §3 | 8 |
+| `360-chart-density-heatmap-auto` | The default is 20 by 20 bins | rendering-chart-dense §3 | 14 |
+| `361-chart-density-heatmap-flat` | A zero range is unknown | rendering-chart-dense §3 | 2 |
+| `362-chart-density-heatmap-bins` | Fewer than 2 bins is an error | rendering-chart-dense §3 | 2 |
+| `363-chart-calendar` | A calendar over a month boundary | rendering-chart-dense §4 | 20 |
+| `364-chart-calendar-iso` | iso adds the week numbers | rendering-chart-dense §4 | 23 |
+| `365-chart-calendar-year` | A calendar over a year boundary | rendering-chart-dense §4 | 17 |
+| `366-chart-calendar-duplicate` | Two values for one day are an error | rendering-chart-dense §4 | 2 |
+| `367-chart-wordcloud` | A word cloud of five words | rendering-chart-dense §5 | 7 |
+| `368-chart-wordcloud-one` | One word | rendering-chart-dense §5 | 3 |
+| `369-chart-wordcloud-zero` | A weight of 0 is an error | rendering-chart-dense §5 | 2 |
+| `370-chart-wordcloud-duplicate` | A repeated word is an error | rendering-chart-dense §5 | 2 |
+| `371-chart-candle-unit` | A candlestick title is the unit | rendering-chart-bar §6 | 6 |
+| `372-chart-pareto-thirds` | Cumulative percentages are rounded in their names | rendering-chart-quality §3 | 10 |
+| `373-chart-waterfall-negative` | A waterfall below zero has a zero line | rendering-chart-quality §4 | 6 |
+| `374-chart-line-negative` | A line below zero has a zero line | rendering-chart-common §3 | 3 |
+| `375-chart-bar-error-group` | An error interval is centred on its own bar in a grouped chart | rendering-chart-bar §5 | 11 |
+| `376-chart-donut-one` | A donut of one slice is a ring | rendering-chart-pie §4 | 4 |
+| `377-chart-sunburst-single` | A sunburst of one group is a full ring | rendering-chart-hierarchy §4 | 5 |
+| `378-chart-violin-one` | A violin group of one value is drawn as its median | rendering-chart-distributions §3 | 5 |
+| `379-chart-circlepack-zero` | A leaf of weight 0 is not drawn in a packing | rendering-chart-hierarchy §5 | 4 |
+| `380-chart-packedbubble-zero` | A bubble of weight 0 is not drawn | rendering-chart-hierarchy §5 | 4 |
+| `381-chart-heatmap-many` | More than 60 columns are an error with a message | rendering-chart-dense §2 | 2 |
+| `382-chart-calendar-century` | A span over 100 years is an error with a message | rendering-chart-dense §4 | 2 |
+| `383-chart-wordcloud-full` | Words with no room are named in the caption | rendering-chart-dense §5 | 15 |
+| `384-chart-gauge-bands` | A gauge with three bands of its own | rendering-chart-pie §6 | 3 |
+| `385-chart-gauge-bands-end` | Bands that do not end at 100 are an error | rendering-chart-pie §6 | 2 |
+| `386-chart-gauge-bands-order` | Bands that do not rise are an error | rendering-chart-pie §6 | 2 |
+| `387-chart-iso-bar` | Extruded bars: a depth of 18 behind each | rendering-chart-extruded §2 | 9 |
+| `388-chart-iso-bar-depth` | Extruded bars with a declared depth of 40 | rendering-chart-extruded §2 | 9 |
+| `389-chart-iso-bar-channel` | The depth of each bar from a field; a depth of 0 draws no wall | rendering-chart-extruded §3 | 8 |
+| `390-chart-iso-bar-negative` | A bar below zero is extruded from its own rectangle | rendering-chart-extruded §4 | 9 |
+| `391-chart-iso-bar-group` | Two series side by side, each bar with its wall | rendering-chart-extruded §4 | 12 |
+| `392-chart-iso-area` | An extruded area: a ribbon along the upper edge | rendering-chart-extruded §5 | 5 |
+| `393-chart-iso-area-stack` | Two stacked areas, a ribbon for each | rendering-chart-extruded §5 | 8 |
+| `394-chart-iso-pie` | An extruded pie: twelve copies of the slices behind it | rendering-chart-extruded §6 | 42 |
+| `395-chart-iso-donut` | An extruded donut keeps its hole | rendering-chart-extruded §6 | 42 |
+| `396-chart-iso-treemap` | An extruded treemap: a wall behind each tile | rendering-chart-extruded §4 | 14 |
+| `397-chart-iso-zero` | A depth of 0 is the flat chart with a caption | rendering-chart-extruded §3 | 5 |
+| `398-chart-iso-error-depth` | A depth above 2000 in a field is an error | rendering-chart-extruded §3 | 2 |
+| `399-matrix-raci` | A RACI matrix of three activities and three roles | rendering-matrices §3 | 18 |
+| `400-matrix-raci-two-a` | A row with two A is a warning | rendering-matrices §3 | 11 |
+| `401-matrix-raci-no-r` | A row with no R is a warning | rendering-matrices §3 | 11 |
+| `402-matrix-raci-bad` | An assignment other than R, A, C or I is an error | rendering-matrices §3 | 11 |
+| `403-matrix-raci-duplicate` | Two assignments in one cell are an error | rendering-matrices §3 | 11 |
+| `404-matrix-raci-join` | RACI cannot join duplicates | rendering-matrices §3 | 2 |
+| `405-matrix-crud` | A CRUD matrix | rendering-matrices §4 | 14 |
+| `406-matrix-crud-bad` | A letter other than C, R, U, D is an error | rendering-matrices §4 | 6 |
+| `407-matrix-crud-repeat` | A repeated letter is an error | rendering-matrices §4 | 6 |
+| `408-matrix-relations` | A relationship matrix: values and an empty cell | rendering-matrices §5 | 11 |
+| `409-matrix-relations-title` | A cell without a value shows the title of its relation | rendering-matrices §5 | 11 |
+| `410-matrix-relations-join` | Two relations in a cell are joined with a slash | rendering-matrices §5 | 11 |
+| `411-matrix-relations-first` | duplicates first keeps the first | rendering-matrices §5 | 11 |
+| `412-matrix-relations-last` | duplicates last keeps the last | rendering-matrices §5 | 11 |
+| `413-matrix-relations-sum` | duplicates sum adds the values | rendering-matrices §5 | 11 |
+| `414-matrix-relations-sum-text` | duplicates sum of text is an error | rendering-matrices §5 | 11 |
+| `415-matrix-relations-error` | duplicates error (the default) rejects two relations in a cell | rendering-matrices §5 | 11 |
+| `416-matrix-relations-long` | A long row title widens the heading column; a long column title wraps | rendering-matrices §2 | 8 |
+| `417-matrix-heatmap` | A heatmap matrix: numeric ramp, a missing cell and the scale | rendering-matrices §6 | 12 |
+| `418-matrix-heatmap-domain` | A declared domain fixes the ends of the ramp | rendering-matrices §6 | 12 |
+| `419-matrix-heatmap-diverging` | The diverging scale | rendering-matrices §6 | 12 |
+| `420-matrix-heatmap-colors` | Declared colours replace the ramp ends | rendering-matrices §6 | 12 |
+| `421-matrix-heatmap-categorical` | A categorical heatmap in the order of its labels | rendering-matrices §6 | 12 |
+| `422-matrix-heatmap-categorical-unknown` | A value outside the declared labels is an error | rendering-matrices §6 | 12 |
+| `423-matrix-heatmap-threshold` | A threshold heatmap with three bands from a range | rendering-matrices §6 | 12 |
+| `424-matrix-heatmap-boundaries` | A threshold heatmap with declared boundaries | rendering-matrices §6 | 12 |
+| `425-matrix-heatmap-outside` | A value outside the declared domain is an error | rendering-matrices §6 | 12 |
+| `426-matrix-heatmap-two` | Two relations in an encoded cell are an error | rendering-matrices §6 | 2 |
+| `427-matrix-heatmap-mode` | An unknown mode is an error | rendering-matrices §6 | 2 |
+| `428-matrix-bcg` | A growth and share matrix | rendering-matrices §7 | 11 |
+| `429-matrix-ansoff` | A product and market matrix | rendering-matrices §7 | 11 |
+| `430-matrix-tows` | A TOWS strategy matrix with two notes in a cell | rendering-matrices §7 | 11 |
+| `431-matrix-bcg-three` | A strategy matrix needs exactly two rows and two columns | rendering-matrices §7 | 2 |
+| `432-matrix-storymap` | A story map: releases by backbone activities, two stories in one cell | rendering-matrices §8 | 14 |
+| `433-matrix-storymap-note` | A story that is not an analysis.task is an error | rendering-matrices §8 | 6 |
+| `434-matrix-storymap-twice` | A story in two cells is an error | rendering-matrices §8 | 8 |
+| `435-matrix-no-relation` | Without a relation role the view is an error | rendering-matrices §2 | 2 |
+| `436-matrix-columns-many` | More than 40 columns are an error | rendering-matrices §2 | 2 |
+| `437-matrix-relations-width` | A declared width spreads the cells | rendering-matrices §2 | 11 |
+| `438-matrix-heatmap-named` | A colour that is not #rgb or #rrggbb is an error | rendering-matrices §6 | 2 |
+| `439-timeline-basic` | Three intervals on a date axis | rendering-timelines §2 | 6 |
+| `440-timeline-single` | One interval | rendering-timelines §2 | 4 |
+| `441-timeline-milestone` | A milestone is a diamond; no end is a milestone | rendering-timelines §3 | 6 |
+| `442-timeline-order-error` | An end before the start is an error | rendering-timelines §1 | 2 |
+| `443-timeline-date-error` | A date that is not ISO is an error | rendering-timelines §1 | 2 |
+| `444-timeline-calendar-error` | An unknown calendar is an error | rendering-timelines §1 | 2 |
+| `445-timeline-zone-error` | An unknown time zone is an error | rendering-timelines §1 | 2 |
+| `446-timeline-hours` | Within one day the axis shows the hours | rendering-timelines §4 | 6 |
+| `447-timeline-newyork` | Timestamps are shown in the chosen zone | rendering-timelines §4 | 5 |
+| `448-timeline-zone-dates` | Dates in a zone: the start of the day in that zone | rendering-timelines §4 | 5 |
+| `449-timeline-fiscal` | A fiscal calendar writes the fiscal year and quarter | rendering-timelines §6 | 6 |
+| `450-timeline-fiscal-view` | A fiscal year starting in January | rendering-timelines §6 | 5 |
+| `451-timeline-business` | A business calendar counts only working days | rendering-timelines §7 | 6 |
+| `452-timeline-business-holiday` | Holidays are not working days | rendering-timelines §7 | 6 |
+| `453-timeline-business-days` | The working weekdays can be chosen | rendering-timelines §7 | 4 |
+| `454-timeline-label-long` | A long label wraps in the label column | rendering-timelines §5 | 5 |
+| `455-timeline-label-capped` | The label column is never wider than 300 | rendering-timelines §5 | 5 |
+| `456-timeline-many` | More than seven intervals reuse the colours | rendering-timelines §5 | 12 |
+| `457-timeline-width` | A declared width spreads the axis | rendering-timelines §5 | 6 |
+| `458-timeline-narrow` | The axis is never narrower than 360 | rendering-timelines §5 | 5 |
+| `459-timeline-years` | Several years: ticks are whole days apart | rendering-timelines §4 | 5 |
+| `460-timeline-keys` | The fields can be named | rendering-timelines §2 | 5 |
+| `461-timeline-order` | Records can be ordered | rendering-timelines §2 | 6 |
+| `462-timeline-filter` | Records can be filtered | rendering-timelines §2 | 5 |
+| `463-timeline-dependency` | A dependency joins the end of one interval to the start of another | rendering-timelines §8 | 8 |
+| `464-timeline-dependency-outside` | A dependency whose end is not drawn is an error | rendering-timelines §8 | 5 |
+| `465-geo-outline` | Outlines in the default Mercator projection | rendering-maps §3 | 5 |
+| `466-geo-projection-equirectangular` | Outlines in the equirectangular projection | rendering-maps §2 | 5 |
+| `467-geo-projection-albers` | Outlines in the albers projection | rendering-maps §2 | 5 |
+| `468-geo-projection-orthographic` | Outlines in the orthographic projection | rendering-maps §2 | 5 |
+| `469-geo-projection-equalearth` | Outlines in the equalEarth projection | rendering-maps §2 | 5 |
+| `470-geo-graticule` | A graticule under the outlines | rendering-maps §3 | 6 |
+| `471-geo-graticule-ortho` | A graticule on the globe stops at the horizon | rendering-maps §3 | 6 |
+| `472-geo-hole` | A polygon with a hole is drawn with the even-odd rule | rendering-maps §3 | 3 |
+| `473-geo-multi` | Several polygons, a line and points | rendering-maps §3 | 5 |
+| `474-geo-antimeridian` | A polygon across the antimeridian is split | rendering-maps §4 | 3 |
+| `475-geo-line-antimeridian` | A line across the antimeridian is split | rendering-maps §4 | 3 |
+| `476-geo-hidden` | On the globe, the far side is not drawn | rendering-maps §4 | 4 |
+| `477-geo-invisible` | Nothing visible in the projection is an error | rendering-maps §4 | 2 |
+| `478-geo-cartesian` | Cartesian: plain x and y, y up | rendering-maps §2 | 4 |
+| `479-geo-cartesian-large` | Cartesian values outside longitude and latitude | rendering-maps §2 | 3 |
+| `480-geo-collection` | A geometry collection and a feature named by its properties | rendering-maps §5 | 4 |
+| `481-geo-choropleth` | A choropleth: the colour follows the value | rendering-maps §6 | 6 |
+| `482-geo-choropleth-unit` | A unit follows the legend | rendering-maps §6 | 6 |
+| `483-geo-choropleth-keys` | The key and value fields can be named | rendering-maps §6 | 6 |
+| `484-geo-choropleth-gaps` | A feature without a record is neutral; a record without a feature is reported | rendering-maps §6 | 6 |
+| `485-geo-choropleth-one` | One value gives a one-colour scale | rendering-maps §6 | 6 |
+| `486-geo-choropleth-duplicate` | Two records for a feature are an error | rendering-maps §6 | 2 |
+| `487-geo-choropleth-text` | A value that is not a number is an error | rendering-maps §6 | 2 |
+| `488-geo-symbols` | Symbols mark coordinates | rendering-maps §7 | 8 |
+| `489-geo-symbols-size` | Symbol area follows a size field, with a scale | rendering-maps §7 | 9 |
+| `490-geo-symbols-cartesian` | Cartesian symbols | rendering-maps §7 | 6 |
+| `491-geo-symbols-hidden` | A symbol on the far side of the globe is not drawn | rendering-maps §7 | 6 |
+| `492-geo-symbols-range` | A longitude outside the range is an error for that symbol | rendering-maps §7 | 6 |
+| `493-geo-symbols-negative` | A negative size is an error for that symbol | rendering-maps §7 | 7 |
+| `494-geo-missing` | A geography that is not supplied is an error | rendering-maps §1 | 2 |
+| `495-geo-badjson` | A geography that is not valid JSON is an error | rendering-maps §5 | 2 |
+| `496-geo-range` | A longitude outside -180 to 180 is an error | rendering-maps §5 | 2 |
+| `497-geo-open-ring` | A ring that is not closed is an error | rendering-maps §5 | 2 |
+| `498-geo-short-line` | A line of one coordinate is an error | rendering-maps §5 | 2 |
+| `499-geo-geometry-error` | An unsupported geometry is an error | rendering-maps §5 | 2 |
+| `500-panels-basic` | Three panels on a grid of two columns | rendering-panels §2 | 9 |
+| `501-panels-one-column` | One column | rendering-panels §2 | 6 |
+| `502-panels-rowspan` | A panel spans two rows | rendering-panels §2 | 7 |
+| `503-panels-placed` | Panels without a place are put in order | rendering-panels §2 | 7 |
+| `504-panels-long` | A long title and a long text make the panel taller | rendering-panels §3 | 5 |
+| `505-panels-width` | A declared width and height are minimums | rendering-panels §3 | 9 |
+| `506-panels-columns` | Four narrow columns | rendering-panels §2 | 9 |
+| `507-panels-condition` | A panel whose condition is false is left out | rendering-panels §2 | 5 |
+| `508-panels-overlap` | Two panels in one cell are an error | rendering-panels §2 | 2 |
+| `509-panels-outside` | A panel beyond the last column is an error | rendering-panels §2 | 2 |
+| `510-canvas-bmc` | The bmc canvas: its blocks without content | rendering-panels §4 | 10 |
+| `511-canvas-lean` | The lean canvas: its blocks without content | rendering-panels §4 | 10 |
+| `512-canvas-pest` | The pest canvas: its blocks without content | rendering-panels §4 | 5 |
+| `513-canvas-pestle` | The pestle canvas: its blocks without content | rendering-panels §4 | 7 |
+| `514-canvas-empathy` | The empathy canvas: its blocks without content | rendering-panels §4 | 6 |
+| `515-canvas-scorecard` | The scorecard canvas: its blocks without content | rendering-panels §4 | 5 |
+| `516-canvas-bmc-filled` | A business model canvas with content and a renamed block | rendering-panels §4 | 13 |
+| `517-canvas-missing` | A canvas without all its blocks is an error | rendering-panels §4 | 2 |
+| `518-canvas-scorecard-filled` | A scorecard with a note in each perspective | rendering-panels §4 | 9 |
+| `519-pyramid-three` | A pyramid of three bands, with notes beside them | rendering-panels §5 | 7 |
+| `520-pyramid-five` | A pyramid of five bands | rendering-panels §5 | 9 |
+| `521-pyramid-two` | A pyramid needs three to five bands | rendering-panels §5 | 2 |
+| `522-pyramid-gap` | Bands must follow one another | rendering-panels §5 | 2 |
+| `523-venn-two` | A Venn diagram of two sets | rendering-panels §6 | 6 |
+| `524-venn-three` | A Venn diagram of three sets | rendering-panels §6 | 11 |
+| `525-venn-one` | A Venn diagram needs two or three sets | rendering-panels §6 | 2 |
+| `526-venn-unknown` | A member of a set that does not exist is an error | rendering-panels §6 | 6 |
+| `527-journey-basic` | A journey map with three phases and an emotion curve | rendering-panels §7 | 24 |
+| `528-journey-bad` | An emotion that is not 1 to 5 is an error | rendering-panels §7 | 23 |
+| `529-panels-composed` | A panel that holds another view | rendering-panels §8 | 9 |
+| `530-grid-fixed` | Fixed column widths | rendering-grid §3 | 9 |
+| `531-grid-fill` | Fill columns share the width by weight | rendering-grid §3 | 9 |
+| `532-grid-max` | An auto column is at most its maximum, then it wraps | rendering-grid §3 | 7 |
+| `533-grid-min` | An auto column is at least its minimum | rendering-grid §3 | 9 |
+| `534-grid-shrink` | A grid wider than its width shrinks its auto columns down to the longest word | rendering-grid §3 | 7 |
+| `535-grid-max-width` | The grid is never wider than max_width | rendering-grid §3 | 7 |
+| `536-grid-no-wrap` | Without wrapping a long line ends with an ellipsis | rendering-grid §4 | 7 |
+| `537-grid-clip` | Without wrapping a long line can be clipped instead | rendering-grid §4 | 7 |
+| `538-grid-max-lines` | At most so many lines, the last ending with an ellipsis | rendering-grid §4 | 7 |
+| `539-grid-rows-fixed` | Fixed row heights and a row of its own | rendering-grid §5 | 9 |
+| `540-grid-rows-limits` | An auto row between a minimum and a maximum | rendering-grid §5 | 7 |
+| `541-grid-padding-gap` | Padding and gaps | rendering-grid §2 | 9 |
+| `542-grid-padding-sides` | Padding on each side: more at the left and the bottom | rendering-grid §5 | 9 |
+| `543-grid-border-dashed` | A dashed outline and a dotted rule under the heading | rendering-grid §5 | 9 |
+| `544-grid-border-dash` | A dash of two lengths replaces the dash of the style | rendering-grid §5 | 9 |
+| `545-grid-border-none` | No outline and no rule | rendering-grid §5 | 9 |
+| `546-grid-error-dash` | A dash of no length is an error | rendering-grid §5 | 2 |
+| `547-grid-header` | A styled header | rendering-grid §6 | 9 |
+| `548-grid-font` | The font of the items | rendering-grid §6 | 9 |
+| `549-grid-align` | Alignment of the items: left, centre, right, justified; top, middle, bottom | rendering-grid §7 | 7 |
+| `550-grid-align-columns` | Alignment set for a column | rendering-grid §7 | 9 |
+| `551-grid-stripes` | Odd and even rows | rendering-grid §6 | 7 |
+| `552-grid-borders` | The border of the panels | rendering-grid §6 | 9 |
+| `553-grid-overrides` | A column, a row and a cell have the last word | rendering-grid §8 | 9 |
+| `554-grid-span` | A panel across two columns can widen both | rendering-grid §3 | 7 |
+| `555-grid-error-size` | A minimum above the maximum is an error | rendering-grid §3 | 2 |
+| `556-grid-error-column` | A column index beyond the grid is an error | rendering-grid §8 | 2 |
+| `557-grid-error-cell` | A cell that names no panel is an error | rendering-grid §8 | 2 |
+| `558-canvas-porter5` | The five forces canvas: its blocks without content | rendering-panels §4 | 6 |
+| `559-gridtable-basic` | A record table is as wide as its text | rendering-grid §10 | 2 |
+| `560-gridtable-header` | A styled header | rendering-grid §10 | 2 |
+| `561-gridtable-stripes` | Odd and even rows | rendering-grid §10 | 2 |
+| `562-gridtable-border-dashed` | A dashed outline of the cells | rendering-grid §10 | 2 |
+| `563-gridtable-wrap` | A long cell wraps at the maximum width | rendering-grid §10 | 2 |
+| `564-gridtable-widths` | Fixed and filling columns across a declared width | rendering-grid §10 | 2 |
+| `565-gridtable-align` | Alignment across and down, with fixed rows | rendering-grid §10 | 2 |
+| `566-gridtable-merge` | Merged cells: across two columns and down two rows | rendering-grid §10 | 2 |
+| `567-gridtable-columns` | The old column settings are read as grid settings | rendering-grid §10 | 2 |
+| `568-gridtable-no-header` | A table without its header row | rendering-grid §10 | 2 |
+| `569-gridtable-overrides` | Cell, row and column colours, titles and font | rendering-grid §10 | 2 |
+| `570-gridtable-error-field` | A column that is not in the table is an error | rendering-grid §10 | 2 |
+| `571-gridtable-error-merge` | Merged cells that overlap are an error | rendering-grid §10 | 2 |
+| `572-gridtable-error-beyond` | A merge beyond the table is an error | rendering-grid §10 | 2 |
+| `573-matrix-grid-header` | A styled header and row header | rendering-grid §11 | 11 |
+| `574-matrix-grid-stripes` | Odd and even rows | rendering-grid §11 | 11 |
+| `575-matrix-grid-border-dashed` | A dotted outline of the cells | rendering-grid §11 | 11 |
+| `576-matrix-grid-padding-sides` | Padding on each side | rendering-grid §11 | 11 |
+| `577-matrix-grid-widths` | Fixed and filling columns | rendering-grid §11 | 11 |
+| `578-matrix-grid-align` | Alignment of the cells | rendering-grid §11 | 11 |
+| `579-matrix-grid-no-header` | A matrix without its header row | rendering-grid §11 | 8 |
+| `580-matrix-grid-merge` | Merged cells | rendering-grid §11 | 10 |
+| `581-matrix-grid-overrides` | Cell, row and column colours | rendering-grid §11 | 11 |
+| `582-matrix-grid-error-merge` | Merged cells that overlap are an error | rendering-grid §11 | 2 |
+| `583-matrix-grid-error-beyond` | A merge beyond the matrix is an error | rendering-grid §11 | 2 |
+| `584-matrix-grid-error-column` | A column beyond the matrix is an error | rendering-grid §11 | 2 |
+| `585-timeline-grid-wrap` | A long label wraps at the maximum width, rows as tall as their lines | rendering-grid §13 | 6 |
+| `586-timeline-grid-stripes` | Odd and even rows | rendering-grid §13 | 6 |
+| `587-timeline-grid-header` | A header over the label column | rendering-grid §13 | 7 |
+| `588-timeline-grid-widths` | A fixed label column and fixed rows | rendering-grid §13 | 6 |
+| `589-timeline-grid-max` | A maximum width for the label column | rendering-grid §13 | 6 |
+| `590-timeline-grid-align` | Alignment of the labels | rendering-grid §13 | 6 |
+| `591-timeline-grid-border-dashed` | Dashed row lines | rendering-grid §13 | 6 |
+| `592-timeline-grid-padding-sides` | Padding on each side of the labels | rendering-grid §13 | 6 |
+| `593-timeline-grid-overrides` | Colours of a column, a row and a cell, and the font | rendering-grid §13 | 6 |
+| `594-timeline-grid-error-merge` | A merged row is an error | rendering-grid §13 | 2 |
+| `595-timeline-grid-error-column` | A column beyond the label column is an error | rendering-grid §13 | 2 |
+| `596-timeline-grid-error-field` | A column named by a field is an error | rendering-grid §13 | 2 |
+| `597-timeline-grid-error-cell` | A cell outside the rows is an error | rendering-grid §13 | 2 |
+| `598-gantt-release` | A release plan: groups, tasks, progress rings, bars coloured by group | rendering-grid §14 | 13 |
+| `599-gantt-default` | Without grid settings the first column is the label; no tree is drawn | rendering-grid §14 | 11 |
+| `600-gantt-tree` | A tree with the default columns: the label column shows the hierarchy | rendering-grid §14 | 11 |
+| `601-gantt-marker-none` | No marker, a deeper indent | rendering-grid §14 | 13 |
+| `602-gantt-collapsed` | A collapsed group hides its children; its summary bar stays | rendering-grid §14 | 10 |
+| `603-gantt-bar` | The shape of the bars: taller, square, progress lighter | rendering-grid §14 | 13 |
+| `604-gantt-bar-none` | No progress fill | rendering-grid §14 | 13 |
+| `605-gantt-colour-field` | Bars coloured by a field | rendering-grid §14 | 13 |
+| `606-gantt-weighted` | A group shows the mean progress of its tasks weighted by their length | rendering-grid §14 | 8 |
+| `607-gantt-milestone` | A milestone in a group is a diamond | rendering-grid §14 | 14 |
+| `608-gantt-header-off` | The header can be left out | rendering-grid §14 | 11 |
+| `609-gantt-dependency` | A dependency to a group or to a hidden task ends on the group summary bar | rendering-grid §14 | 12 |
+| `610-gantt-error-parent` | A parent that is not one of the records is an error | rendering-grid §14 | 2 |
+| `611-gantt-error-cycle` | Parents that form a cycle are an error | rendering-grid §14 | 2 |
+| `612-timeline-grid-error-kind` | A column kind belongs to the gantt chart | rendering-grid §13 | 2 |
+| `613-timeline-grid-error-hierarchy` | A hierarchy belongs to the gantt chart | rendering-grid §13 | 2 |
+| `614-gantt-scale-auto` | The automatic scale, as any timeline | rendering-grid §14 | 13 |
+| `615-gantt-weeks-year` | A year of weeks: only every few Mondays are marked | rendering-grid §14 | 8 |
+| `616-gantt-weeks-short` | Fewer than two Mondays: the automatic scale | rendering-grid §14 | 6 |
+| `617-gantt-weeks-business` | Weeks on the business calendar | rendering-grid §14 | 13 |
+| `618-gantt-week-sunday` | Weeks that start on a Sunday | rendering-grid §14 | 13 |
+| `619-gantt-today` | A line at a declared day | rendering-grid §14 | 14 |
+| `620-gantt-today-timestamp` | A declared moment in the zone of the chart | rendering-grid §14 | 14 |
+| `621-gantt-today-outside` | A day outside the axis draws no line | rendering-grid §14 | 13 |
+| `622-gantt-elbows` | Elbow dependencies: forward, then backward to a row below and above | rendering-grid §14 | 16 |
+| `623-gantt-error-today` | A today that is not a date is an error | rendering-grid §14 | 13 |
+| `624-gantt-language-de` | Month names in German | rendering-grid §14 | 13 |
+| `625-dark-matrix` | A matrix under the night theme | rendering-grid §11 | 11 |
+| `626-dark-table` | A table under the night theme | vision-aids | 2 |
+| `627-dark-panels` | A grid of panels under the dark theme | vision-aids | 9 |
+| `628-dark-canvas` | A business model canvas under the night theme | vision-aids | 13 |
+| `629-dark-matrix-high-contrast` | A matrix under the high-contrast dark theme | rendering-grid §11 | 11 |
+| `630-dark-matrix-own-colour` | A pale cell colour the file chose follows the night theme | rendering-grid §11 | 11 |
+
+The files are in [`standard/conformance`](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/tree/main/standard/conformance)  in the repository: the DDN files, the scenes, `widths.json` and the generator.
+
+Source: [DDN website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/standard/rendering/conformance.html). Current contract: `ddn-next-1`, utility API 1.0.

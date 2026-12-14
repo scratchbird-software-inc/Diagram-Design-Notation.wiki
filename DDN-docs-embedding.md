@@ -24,6 +24,12 @@ viewer.destroy();
 runtime.destroy();
 ```
 
+## Show only the diagram
+
+Pass `controls: 'host'` to `createViewer` to show the diagram with no toolbar or navigator; your page provides any buttons it needs. The diagram keeps keyboard focus and its screen-reader text. See [Show only the finished diagram](DDN-guide-diagram-only) .
+
+' + code("const viewer = createViewer(document.querySelector('#diagram'), { runtime, controls: 'host' });") + '
+
 ## Add editing deliberately
 
 `createDesigner(viewer, { authority })` adds editing controls to an existing viewer. The authority provider decides the distinct grants for model edits, lifecycle review, acceptance and reopening. Prepared changes recheck authority and revisions before commit.

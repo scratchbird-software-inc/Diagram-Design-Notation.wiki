@@ -21,7 +21,13 @@ Download one self-contained text reference. Attach it with your diagram descript
 
 Browse examples by profile, process or presentation variation.
 
-Search the field guide
+### [Show only the finished diagram](DDN-guide-diagram-only)
+
+Display a diagram on its own, with no buttons or panels: in a link, a web page or a dashboard.
+
+### [Bring your diagrams with you](DDN-guide-bring-your-diagrams)
+
+Convert Mermaid, Graphviz, PlantUML, Structurizr, BPMN, GraphML and draw.io files to DDN, with a guide for each.
 
 160 lessons
 

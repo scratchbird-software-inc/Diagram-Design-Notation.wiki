@@ -37,7 +37,8 @@ Explicit file settings override eligible CSS, then these profile defaults and th
 ```
 {
   "projection.kind": "graph",
-  "projection.profile": "event.tree@1"
+  "projection.profile": "event.tree@1",
+  "layout.direction": "down"
 }
 ```
 

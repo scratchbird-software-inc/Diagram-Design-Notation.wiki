@@ -4,7 +4,7 @@ Reference
 
 Use the adopted codex to see what a profile permits and what a property means. The reference is local to this website.
 
-### [151 profile contracts](DDN-reference-profiles)
+### [165 profile contracts](DDN-reference-profiles)
 
 Palettes, relationship endpoints, validation rules and profile defaults.
 

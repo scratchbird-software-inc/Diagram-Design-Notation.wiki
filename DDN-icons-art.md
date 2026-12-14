@@ -6,8 +6,6 @@ The converted examples retain their referenced icon and illustration assets. The
 
 [Semantic role contours](DDN-icons)  · [Artwork manifest and attribution](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/assets/icons/manifest.json)
 
-Search artwork
-
 72 referenced assets
 
 ## Electrical common symbols (agent-drawn)
@@ -978,6 +976,6 @@ Examples and provenance
 
 - [102-vsm-symbols](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F102-vsm-symbols.ddn&view=&mode=view)
 
-DDN and its original artwork are open source under GPLv2 or later. Third-party artwork retains the individual licences and attribution listed above. See [licensing and sponsorship](DDN-license) .
+DDN’s original artwork is free under GPLv2 or later. Third-party artwork retains the individual licences and attribution listed above. See [licensing and sponsorship](DDN-license) .
 
 Source: [DDN website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/icons/art.html). Current contract: `ddn-next-1`, utility API 1.0.

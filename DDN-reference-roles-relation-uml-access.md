@@ -4,11 +4,11 @@ Relation role
 
 # «access»
 
-Recorded core meaning: Dependent definition to the definition it requires.
+In UML, the source package uses the target's names privately, without passing them on to packages that import the source.
 
 `uml.access`
 
-Category relation Core binding RL16 Semantic family dependency ![uml.access base contour](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/assets/symbols/relation-uml-access.svg)Base contour or default endpoint marks from the new renderer. Instance metadata, compartments and optional artwork add context in the full profile.
+Category relation Core pattern RL16 references Semantic family dependency ![uml.access base contour](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/assets/symbols/relation-uml-access.svg)Base contour or default endpoint marks from the new renderer. Instance metadata, compartments and optional artwork add context in the full profile.
 
 ## Connect with this role
 
@@ -18,7 +18,7 @@ connect Source to Target as uml.access
 
 Source and Target must already exist and satisfy the selected profile’s endpoint contract. Use the relation’s qualifiers for explicit semantic details.
 
-## Available in these profiles
+## Drawn in these profiles
 
 [`ddn@1`](DDN-reference-profiles-ddn-1) [`matrix.ansoff@1`](DDN-reference-profiles-matrix-ansoff-1) [`matrix.bcg@1`](DDN-reference-profiles-matrix-bcg-1) [`matrix.heatmap@1`](DDN-reference-profiles-matrix-heatmap-1) [`matrix.relations@1`](DDN-reference-profiles-matrix-relations-1) [`matrix.tows@1`](DDN-reference-profiles-matrix-tows-1) [`sysml.package@1`](DDN-reference-profiles-sysml-package-1) [`uml.profile@1`](DDN-reference-profiles-uml-profile-1) [`uml.structure@1`](DDN-reference-profiles-uml-structure-1) [`uml.structure@2`](DDN-reference-profiles-uml-structure-2)
 
@@ -39,7 +39,7 @@ Standard presentation values
 
 Registered metadata fields
 
-`x_affinity, x_assignment, x_association_class, x_boundary, x_chen, x_compatibility, x_constraint, x_continuation, x_custody, x_detail_steps, x_diagram, x_endlabels, x_erp, x_evidence, x_exception, x_flow, x_fragment, x_genset, x_interrupt, x_link, x_message, x_nary, x_petri, x_protocol, x_reconciliation, x_record, x_report, x_requirement, x_return, x_rule, x_sdl, x_story, x_transition, x_tunnel, x_ui, x_usecase, x_workflow`
+`x_assignment, x_association_class, x_diagram, x_endlabels, x_genset, x_nary, x_record`
 
 [Search properties for this role](DDN-reference-properties)
 

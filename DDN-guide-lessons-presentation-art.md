@@ -32,7 +32,7 @@ Executive overviews, sales and training material, any audience that should see a
 
 - A registered art pack (CLI --pack or registerArtPack)
 
-- x_art per node
+- An asset and a background image per node
 
 ## Things to check
 

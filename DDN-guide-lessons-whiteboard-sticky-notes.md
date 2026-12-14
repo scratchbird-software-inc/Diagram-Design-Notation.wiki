@@ -20,7 +20,7 @@ Discovery workshops, brainstorming, affinity grouping, retrospectives — anywhe
 
 ## How to read it
 
-- Each note is its body text only — no name header, no fields, no kind chip; the colour is a declared x_sticky choice.
+- Each note is its body text only — no name header, no fields, no kind chip; the paper colour, pins and tape are the view's background colour and decorations.
 
 - A string relation sags like pinned thread: it says "these two belong together" and nothing more.
 
@@ -28,7 +28,7 @@ Discovery workshops, brainstorming, affinity grouping, retrospectives — anywhe
 
 - One thought per note
 
-- The x_sticky decoration (colour, pin, tape)
+- Background colour and decorations (pin, tape) on each note
 
 - String routing on the view
 

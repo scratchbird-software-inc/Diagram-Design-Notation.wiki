@@ -4,7 +4,7 @@ Diagram Design Notation
 
 DDN is an open-source diagram dialect and open standard proposal. Declare data, format and views separately in plain-text `.ddn` files, then project one model into ERDs, DFDs, flowcharts, C4 views, matrices, charts, timelines, fishbones, decision tables, wireframes and more.
 
-The free **DDN viewer**, **visual designer** and **verifier** run locally in your browser without a server or account. Use, study, modify and share DDN under [GPLv2 or later](DDN-license) .
+The free **DDN viewer**, **visual designer** and **verifier** run locally in your browser without a server or account. The DDN notation is open for everyone to use. The tools are free software under [GPLv2 or later](DDN-license) , and you are free to make your own.
 
 The DDN foundation
 
@@ -68,7 +68,7 @@ Explore DDN
 
 ### [The complete gallery](DDN-gallery)
 
-Real converted examples across all 151 profiles, plus chart, layout and presentation variations.
+Diagram types grouped by who they are for, each with a real example you can open.
 
 Preview · source · edit · verify
 
@@ -108,6 +108,18 @@ Use the shared runtime with a read-only viewer, a designer or an independent ver
 
 Modular JavaScript APIs
 
+### [Draw the same everywhere](DDN-standard-rendering)
+
+The rendering specification says, step by step, how each diagram is drawn, so any program can draw the same picture.
+
+630 test cases to check against
+
+### [Free icons and fonts](DDN-guide-free-fonts-and-icons)
+
+Where to find them, and how to use them in your diagrams.
+
+Downloaded once, kept with your file
+
 ### [Language and standard](DDN-standard)
 
 Read the new source rules, lifecycle model, defaults hierarchy and profile boundaries.
@@ -122,7 +134,7 @@ DDN is the free, open-source diagramming project sponsored by [ScratchBird Softw
 
 ### [DDN](https://github.com/scratchbird-software-inc/Diagram-Design-Notation)
 
-The GPLv2-or-later language, viewer, designer and verifier for general public use.
+The open notation, plus a free viewer, designer and verifier (GPLv2 or later).
 
 ![Weaver](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/assets/brand/scratchweaver-dark.svg)
 
@@ -134,12 +146,12 @@ The separate commercial platform for collaboration and connected design.
 
 ### [ScratchBird CDE](https://scratchbird.ca/bird)
 
-The database system in the ScratchBird suite.
+The Convergent Data Engine in the ScratchBird suite.
 
 ![ScratchRobin](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/assets/brand/scratchrobin-dark.svg)
 
 ### [ScratchRobin](https://scratchbird.ca/robin)
 
-The database client in the ScratchBird suite.
+The open-source workbench for many database engines in the ScratchBird suite.
 
 Source: [DDN website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/index.html). Current contract: `ddn-next-1`, utility API 1.0.

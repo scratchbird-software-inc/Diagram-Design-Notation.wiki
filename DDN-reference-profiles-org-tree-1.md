@@ -38,7 +38,8 @@ Explicit file settings override eligible CSS, then these profile defaults and th
 {
   "projection.kind": "graph",
   "projection.profile": "org.tree@1",
-  "layout.algorithm": "tree"
+  "layout.algorithm": "tree",
+  "layout.direction": "down"
 }
 ```
 

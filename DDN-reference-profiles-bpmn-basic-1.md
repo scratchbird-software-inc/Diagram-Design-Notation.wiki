@@ -26,7 +26,7 @@ Legal endpoints
 
 | Relation | Source roles | Target roles | Self relation |
 | --- | --- | --- | --- |
-| `bpmn.messageflow` | flow.end, flow.gateway, flow.process, flow.start, flow.subprocess | flow.end, flow.gateway, flow.process, flow.start, flow.subprocess | Not allowed |
+| `bpmn.messageflow` | flow.end, flow.gateway, flow.intermediate, flow.process, flow.start, flow.subprocess | flow.end, flow.gateway, flow.intermediate, flow.process, flow.start, flow.subprocess | Not allowed |
 | `flow.next` | flow.card, flow.collate, flow.connector, flow.decision, flow.delay, flow.display, flow.document, flow.end, flow.io, flow.isoextract, flow.isomerge, flow.loopend, flow.loopstart, flow.manualinput, flow.manualop, flow.offpage, flow.parallelmode, flow.preparation, flow.process, flow.sort, flow.start, flow.storage, flow.subprocess | flow.card, flow.collate, flow.connector, flow.decision, flow.delay, flow.display, flow.document, flow.end, flow.io, flow.isoextract, flow.isomerge, flow.loopend, flow.loopstart, flow.manualinput, flow.manualop, flow.offpage, flow.parallelmode, flow.preparation, flow.process, flow.sort, flow.start, flow.storage, flow.subprocess | Not allowed |
 | `uml.flow` | flow.acceptsignal, flow.choreotask, flow.connector, flow.decision, flow.end, flow.flowfinal, flow.forkjoin, flow.gateway, flow.group, flow.intermediate, flow.io, flow.merge, flow.objectnode, flow.process, flow.sendsignal, flow.start, flow.subprocess, flow.timeevent | flow.acceptsignal, flow.choreotask, flow.connector, flow.decision, flow.end, flow.flowfinal, flow.forkjoin, flow.gateway, flow.group, flow.intermediate, flow.io, flow.merge, flow.objectnode, flow.process, flow.sendsignal, flow.start, flow.subprocess, flow.timeevent | Not allowed |
 
@@ -43,7 +43,8 @@ Explicit file settings override eligible CSS, then these profile defaults and th
 ```
 {
   "projection.kind": "graph",
-  "projection.profile": "bpmn.basic@1"
+  "projection.profile": "bpmn.basic@1",
+  "region.title.side": "left"
 }
 ```
 
