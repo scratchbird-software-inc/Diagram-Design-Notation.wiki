@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Processes, interactions and lifecycle
+![Free-form diagram: Boxes and lines you place yourself, for anything the other types do not cover.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ddn-1.svg)
 
-Processes, interactions and lifecycle
+[Field guide](DDN-guide)  / Processes, interactions and lifecycle
 
 # Data-flow diagram (Yourdon/Gane–Sarson idiom)
 

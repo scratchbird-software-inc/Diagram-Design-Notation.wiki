@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Function blocks: Shows control logic as blocks wired together.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fbd-basic-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # IEC 61131-3 function block diagram
 

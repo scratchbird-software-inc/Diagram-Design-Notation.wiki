@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Critical path: Finds the chain of tasks that sets the earliest finish date.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pert-cpm-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # PERT / CPM network
 

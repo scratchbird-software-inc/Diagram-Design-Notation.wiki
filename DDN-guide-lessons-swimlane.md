@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Activity flow: Shows the steps of a job, including steps done side by side.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # Activity partitions (swimlanes)
 

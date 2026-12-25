@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Business exchange: Shows the messages two or more companies swap, in order.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/bpmn-choreography-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # BPMN choreography
 

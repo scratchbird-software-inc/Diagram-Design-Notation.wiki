@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Charts, distributions and measurement
+![Quality control chart: Shows whether a process stays within its limits over time.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chart-quality-1.svg)
 
-Charts, distributions and measurement
+[Field guide](DDN-guide)  / Charts, distributions and measurement
 
 # Percentage-stacked bars
 

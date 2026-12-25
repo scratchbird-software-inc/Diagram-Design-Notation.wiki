@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
+![Free-form diagram: Boxes and lines you place yourself, for anything the other types do not cover.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ddn-1.svg)
 
-Hierarchies, maps and symbol libraries
+[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
 
 # Isometric architecture view
 

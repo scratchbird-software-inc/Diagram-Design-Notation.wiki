@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Processes, interactions and lifecycle
+![How parts talk: Shows the calls between parts for one scenario, in order.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/c4-dynamic-1.svg)
 
-Processes, interactions and lifecycle
+[Field guide](DDN-guide)  / Processes, interactions and lifecycle
 
 # C4 dynamic diagram (numbered messages)
 

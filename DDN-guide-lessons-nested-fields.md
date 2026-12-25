@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Data structures and meaning
+![Free-form diagram: Boxes and lines you place yourself, for anything the other types do not cover.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ddn-1.svg)
 
-Data structures and meaning
+[Field guide](DDN-guide)  / Data structures and meaning
 
 # Nested fields — domains and representations
 

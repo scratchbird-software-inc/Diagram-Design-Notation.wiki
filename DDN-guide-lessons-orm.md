@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Fact-based model: Describes data as plain statements, such as “a customer places an order”.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/orm-basic-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # ORM fact model
 

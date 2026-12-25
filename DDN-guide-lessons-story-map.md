@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Matrices, tables and analysis panels
+![Story map: Lays out what a user does, step by step, with the work under each step.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/matrix-storymap-1.svg)
 
-Matrices, tables and analysis panels
+[Field guide](DDN-guide)  / Matrices, tables and analysis panels
 
 # Story map
 

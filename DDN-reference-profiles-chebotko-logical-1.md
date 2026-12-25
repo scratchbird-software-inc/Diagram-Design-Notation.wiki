@@ -34,7 +34,9 @@ Legal endpoints
 
 - Collection columns are shown by their declared type (list, set or map) and are never key columns.
 
-- Each table names the queries it serves; a table with no query is reported as incomplete in review.
+- Each table names the queries it serves in its metadata x_chebotko.queries, a list of texts exactly as the author wrote them (no query language is read or checked); every query is drawn on the table card under the heading QUERIES; a table with no query is reported as incomplete in review (DDN-PROFILE-INCOMPLETE, a warning, only in a review).
+
+- The table card is as wide as its widest name: type text plus the marker cell (the cell is as wide as its text, at least 44), the card is as high as its rows and queries, and the view is at least as wide as its title (rendering-chebotko-logical.md).
 
 ## Profile defaults
 
@@ -55,7 +57,7 @@ Explicit file settings override eligible CSS, then these profile defaults and th
 
 ## Design operations
 
-- Create a table; add columns and mark partition, clustering, static or collection roles; set clustering sort direction; name the queries the table serves.
+- Create a table; add columns and mark partition, clustering, static or collection roles; set clustering sort direction; name the queries the table serves (x_chebotko.queries).
 
 **Bounded analysis**
 

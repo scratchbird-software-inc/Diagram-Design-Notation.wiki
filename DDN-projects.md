@@ -58,6 +58,6 @@ Commercial
 
 Source code: [ScratchBird on GitHub](https://github.com/scratchbird-software-inc/ScratchBird)  · [ScratchRobin on GitHub](https://github.com/scratchbird-software-inc/CDEadmin)  ([its website](https://scratchbird-software-inc.github.io/CDEadmin/) ).
 
-Each project has its own licence and terms. The DDN notation stays open, and the DDN tools stay free software under GPLv2 or later, whatever else you use with them.
+Each project has its own licence and terms. The DDN notation stays open under the PostgreSQL License, and the DDN proof-of-concept tools stay free software under GPLv2 or later, whatever else you use with them.
 
 Source: [DDN website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/projects/index.html). Current contract: `ddn-next-1`, utility API 1.0.

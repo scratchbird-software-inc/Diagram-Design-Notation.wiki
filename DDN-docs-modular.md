@@ -37,7 +37,7 @@ Late installation into an existing runtime may use cooperative verification when
 
 ## Other delivery options
 
-Native and complete single-file HTML builds remain available. Native includes four DDN profiles; complete embeds all 165. Standalone builds use a final compression pass and a lossless compact catalogue. The native viewer and designer pass their original size limits; the verifier compressed-size target remains open. Complete ESM convenience APIs remain supported. Lean consumers use native entries and explicit family installers. Loading every modular feature still transfers the combined total, with some extra chunk metadata.
+Native and complete single-file HTML builds remain available. Native includes four DDN profiles; complete embeds all 220. Standalone builds use a final compression pass and a lossless compact catalogue. The native viewer and designer pass their original size limits; the verifier compressed-size target remains open. Complete ESM convenience APIs remain supported. Lean consumers use native entries and explicit family installers. Loading every modular feature still transfers the combined total, with some extra chunk metadata.
 
 [Complete ESM example](DDN-docs-embedding)  · [All downloads](DDN-download)
 

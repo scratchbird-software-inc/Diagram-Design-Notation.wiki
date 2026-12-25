@@ -2,7 +2,9 @@ Download
 
 # Choose how to run DDN.
 
-Free viewer, designer and verifier under GPLv2 or later. Choose modular tools or complete single-file utilities, with all 165 adopted profiles supported.
+The free proof-of-concept viewer, designer and verifier. Choose modular tools or complete single-file utilities, with all 220 adopted profiles supported.
+
+The proof-of-concept tools below are under GPL-2.0-or-later. The notation they draw is under the PostgreSQL License. You do not need these tools to use DDN.
 
 ## Modular tools
 
@@ -52,6 +54,6 @@ The converters are an optional pack: keep [ddn-convert.js](https://scratchbird-s
 
 The designer returns edited source for download. The browser’s download action controls where it is stored. Opening the viewer or verifier does not alter your original file.
 
-DDN is free for general public use under [GPLv2 or later](DDN-license) . No Weaver subscription is required. Keep the [licence text](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/LICENSE) , [notices](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/NOTICE.md)  and third-party resource licences with redistributed copies. Visit the [public DDN project](https://github.com/scratchbird-software-inc/Diagram-Design-Notation)  for source and contributions.
+The DDN proof-of-concept tools are free for general public use under [GPLv2 or later](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/license/index.html#tools) , and the notation is under the PostgreSQL License. No Weaver subscription is required. Keep the [licence text](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/LICENSE) , [notices](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/NOTICE.md)  and third-party resource licences with redistributed copies. Visit the [public DDN project](https://github.com/scratchbird-software-inc/Diagram-Design-Notation)  for source and contributions.
 
 Source: [DDN website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/index.html). Current contract: `ddn-next-1`, utility API 1.0.

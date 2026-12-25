@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Business process, full: The full set of business-process symbols.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/bpmn-process-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # BPMN process and collaboration
 

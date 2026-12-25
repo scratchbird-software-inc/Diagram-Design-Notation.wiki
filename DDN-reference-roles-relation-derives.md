@@ -20,7 +20,7 @@ Source and Target must already exist and satisfy the selected profile’s endpoi
 
 ## Drawn in these profiles
 
-[`ddn@1`](DDN-reference-profiles-ddn-1) [`matrix.ansoff@1`](DDN-reference-profiles-matrix-ansoff-1) [`matrix.bcg@1`](DDN-reference-profiles-matrix-bcg-1) [`matrix.heatmap@1`](DDN-reference-profiles-matrix-heatmap-1) [`matrix.relations@1`](DDN-reference-profiles-matrix-relations-1) [`matrix.tows@1`](DDN-reference-profiles-matrix-tows-1)
+[`ddn@1`](DDN-reference-profiles-ddn-1) [`lineage.dataset@1`](DDN-reference-profiles-lineage-dataset-1) [`matrix.ansoff@1`](DDN-reference-profiles-matrix-ansoff-1) [`matrix.bcg@1`](DDN-reference-profiles-matrix-bcg-1) [`matrix.heatmap@1`](DDN-reference-profiles-matrix-heatmap-1) [`matrix.relations@1`](DDN-reference-profiles-matrix-relations-1) [`matrix.tows@1`](DDN-reference-profiles-matrix-tows-1)
 
 Standard presentation values
 
@@ -39,7 +39,7 @@ Standard presentation values
 
 Registered metadata fields
 
-`x_assignment, x_diagram, x_record`
+`x_assignment, x_diagram, x_lineage, x_record`
 
 [Search properties for this role](DDN-reference-properties)
 

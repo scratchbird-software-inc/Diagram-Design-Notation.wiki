@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Value stream: Shows each step from order to delivery, to find waste and delay.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/vsm-basic-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # VSM symbol library
 

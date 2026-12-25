@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Architecture, distribution and integration
+![Where it runs: Shows which servers and services run each part.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/c4-deployment-1.svg)
 
-Architecture, distribution and integration
+[Field guide](DDN-guide)  / Architecture, distribution and integration
 
 # C4 deployment diagram
 

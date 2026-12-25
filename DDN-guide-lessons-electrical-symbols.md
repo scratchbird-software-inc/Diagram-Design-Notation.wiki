@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
+![Network: Shows computers, links and the devices between them.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/network-basic-1.svg)
 
-Hierarchies, maps and symbol libraries
+[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
 
 # Electrical schematic symbol library
 

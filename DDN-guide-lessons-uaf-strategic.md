@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![UAF: strategy: Shows goals and the abilities needed to reach them.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uaf-strategic-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # UAF strategic viewpoint (St)
 

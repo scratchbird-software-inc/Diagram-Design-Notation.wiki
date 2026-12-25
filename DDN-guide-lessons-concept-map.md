@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
+![Concept map: Shows ideas and how they link, with the link named.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/concept-map-1.svg)
 
-Hierarchies, maps and symbol libraries
+[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
 
 # Concept map
 

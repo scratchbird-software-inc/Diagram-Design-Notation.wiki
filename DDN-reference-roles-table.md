@@ -57,7 +57,7 @@ Standard presentation values
 
 Registered metadata fields
 
-`x_activation, x_category, x_chen, x_diagram, x_duration, x_hmscref, x_icon, x_instance, x_invariant, x_record, x_requirement, x_sets, x_states, x_subdiagram, x_timeconstraint`
+`x_activation, x_category, x_chebotko, x_chen, x_diagram, x_duration, x_hmscref, x_icon, x_instance, x_invariant, x_record, x_requirement, x_sets, x_states, x_subdiagram, x_timeconstraint`
 
 [Search properties for this role](DDN-reference-properties)
 

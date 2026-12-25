@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Class diagram, newer rules: A class diagram checked against the newer rules.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-structure-2.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # UML class diagram — associations and classifiers
 

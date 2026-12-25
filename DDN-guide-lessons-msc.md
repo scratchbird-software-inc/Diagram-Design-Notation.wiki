@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Message chart: Shows messages passed between parts, in order, as used in telecoms.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/msc-basic-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # MSC / HMSC message sequence chart
 

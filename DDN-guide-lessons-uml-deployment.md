@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Architecture, distribution and integration
+![Deployment diagram: Shows which software runs on which computer.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-deployment-1.svg)
 
-Architecture, distribution and integration
+[Field guide](DDN-guide)  / Architecture, distribution and integration
 
 # UML deployment diagram
 

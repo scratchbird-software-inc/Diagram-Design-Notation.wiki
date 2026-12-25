@@ -35,6 +35,8 @@ Legal endpoints
 
 - No table, query or workflow content appears here; queries belong to the workflow profile and tables to the logical profile.
 
+- Placement (rendering-chebotko-conceptual.md): the entities stand in one row on a common centre line, ordered so that related entities are neighbours; a relationship between two neighbours is a diamond between them, every other relationship is a diamond above the row on its own level, joined to the top of each of its entities, so that no link passes through an entity. The max of a cardinality is a count or the text many; the language reads many written bare and many written in quotes as the same text, and any other text is an error.
+
 ## Profile defaults
 
 Explicit file settings override eligible CSS, then these profile defaults and the common standard apply. Unspecified semantic facts remain unspecified.

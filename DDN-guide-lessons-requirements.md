@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![System requirements: Shows what a system must do, and which part meets each need.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sysml-requirements-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # SysML requirements diagram
 

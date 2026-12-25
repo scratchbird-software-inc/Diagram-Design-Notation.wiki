@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
+![Organisation chart: Shows who reports to whom.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/org-tree-1.svg)
 
-Hierarchies, maps and symbol libraries
+[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
 
 # Organization chart
 

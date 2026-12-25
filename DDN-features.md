@@ -32,13 +32,13 @@ Use compact controls, local font resources, repeatable textures and user/company
 
 Bind views to named datasets and receive coherent host-supplied data updates.
 
-### [165 bounded profiles](DDN-reference-profiles)
+### [220 bounded profiles](DDN-reference-profiles)
 
 Native DDN plus UML, Chen, flowcharts, charts, matrices, timelines, maps and more.
 
 ### [Three looks, same data](DDN-gallery)
 
-Every diagram type in the gallery can be shown standard, in night colours, and sketched or in green.
+Every diagram type in the gallery can be shown standard, in night colours, and sketched or in forest green.
 
 ### [Your own icons and fonts](DDN-guide-free-fonts-and-icons)
 
@@ -46,11 +46,11 @@ Use free icons and fonts from other sites. DDN never goes online for them.
 
 ### [A drawing specification](DDN-standard-rendering)
 
-Plain-language rules with 630 test cases, so independent programs draw the same picture.
+Plain-language rules with 1856 test cases, so independent programs draw the same picture.
 
 ### [Tools in your language](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html)
 
-The pages and the tools speak 15 languages and share your theme.
+The pages and the tools speak 17 languages and share your theme.
 
 ## Three standalone utilities
 

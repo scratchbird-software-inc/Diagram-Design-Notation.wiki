@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Processes, interactions and lifecycle
+![Data flow (circles): The same data-flow idea, drawn with circles instead of boxes.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dfd-yourdon-1.svg)
 
-Processes, interactions and lifecycle
+[Field guide](DDN-guide)  / Processes, interactions and lifecycle
 
 # Yourdon-style DFD
 

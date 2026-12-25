@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Processes, interactions and lifecycle
+![Data flow (rounded boxes): Shows where information comes from, where it is kept and where it goes.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dfd-gane-sarson-1.svg)
 
-Processes, interactions and lifecycle
+[Field guide](DDN-guide)  / Processes, interactions and lifecycle
 
 # Gane–Sarson-style DFD
 

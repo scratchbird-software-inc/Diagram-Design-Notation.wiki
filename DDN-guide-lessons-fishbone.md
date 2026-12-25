@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Requirements, governance and enterprise review
+![Cause and effect: Lists the possible causes of a problem on branches, like a fish skeleton.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fishbone-basic-1.svg)
 
-Requirements, governance and enterprise review
+[Field guide](DDN-guide)  / Requirements, governance and enterprise review
 
 # Cause-and-effect (fishbone) diagram
 

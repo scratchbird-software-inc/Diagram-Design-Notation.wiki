@@ -5,7 +5,7 @@
 - [Quick start](DDN-guide-quick-start)
 - [Language](DDN-guide-language)
 - [Field guide](DDN-guide)
-- [165 profiles](DDN-gallery)
+- [220 profiles](DDN-gallery)
 - [Reference](DDN-reference)
 - [Embedding/API](DDN-docs)
 - [Downloads](DDN-download)

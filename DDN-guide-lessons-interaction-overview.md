@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Interaction overview: Links several message diagrams into one flow.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-interaction-overview-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # UML interaction overview
 

@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Processes, interactions and lifecycle
+![Message sequence, newer rules: The same, checked against newer rules.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-sequence-2.svg)
 
-Processes, interactions and lifecycle
+[Field guide](DDN-guide)  / Processes, interactions and lifecycle
 
 # UML sequence diagram with combined fragments
 

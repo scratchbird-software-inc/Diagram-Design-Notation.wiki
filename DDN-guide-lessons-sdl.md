@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Telecom behaviour: Shows how a system reacts to signals, as used in telecoms.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sdl-basic-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # SDL system and process
 

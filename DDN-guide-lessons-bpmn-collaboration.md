@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Processes, interactions and lifecycle
+![Business process: Shows a business process with tasks, choices and who does them.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/bpmn-basic-1.svg)
 
-Processes, interactions and lifecycle
+[Field guide](DDN-guide)  / Processes, interactions and lifecycle
 
 # BPMN collaboration / message flow between pools
 

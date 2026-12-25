@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Architecture, distribution and integration
+![Screen sketch: A rough layout of a screen, before it is designed.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wireframe-ui-1.svg)
 
-Architecture, distribution and integration
+[Field guide](DDN-guide)  / Architecture, distribution and integration
 
 # UI wireframe
 

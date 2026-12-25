@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
+![Bar, line and pie charts: The common charts for comparing numbers across groups or over time.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chart-basic-1.svg)
 
-Hierarchies, maps and symbol libraries
+[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
 
 # Isometric chart treatment
 

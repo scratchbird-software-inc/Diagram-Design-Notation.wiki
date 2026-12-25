@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Message links: Shows who talks to whom, with the messages numbered.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-communication-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # UML communication diagram
 

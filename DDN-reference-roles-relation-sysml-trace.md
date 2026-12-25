@@ -20,7 +20,7 @@ Source and Target must already exist and satisfy the selected profile’s endpoi
 
 ## Drawn in these profiles
 
-[`ddn@1`](DDN-reference-profiles-ddn-1) [`matrix.ansoff@1`](DDN-reference-profiles-matrix-ansoff-1) [`matrix.bcg@1`](DDN-reference-profiles-matrix-bcg-1) [`matrix.heatmap@1`](DDN-reference-profiles-matrix-heatmap-1) [`matrix.relations@1`](DDN-reference-profiles-matrix-relations-1) [`matrix.tows@1`](DDN-reference-profiles-matrix-tows-1) [`sysml.bdd@2`](DDN-reference-profiles-sysml-bdd-2) [`sysml.ibd@2`](DDN-reference-profiles-sysml-ibd-2) [`sysml.parametric@2`](DDN-reference-profiles-sysml-parametric-2) [`sysml.requirements@1`](DDN-reference-profiles-sysml-requirements-1)
+[`adr.log@1`](DDN-reference-profiles-adr-log-1) [`cte.map@1`](DDN-reference-profiles-cte-map-1) [`dd.diamond@1`](DDN-reference-profiles-dd-diamond-1) [`ddn@1`](DDN-reference-profiles-ddn-1) [`irel.diagram@1`](DDN-reference-profiles-irel-diagram-1) [`matrix.ansoff@1`](DDN-reference-profiles-matrix-ansoff-1) [`matrix.bcg@1`](DDN-reference-profiles-matrix-bcg-1) [`matrix.heatmap@1`](DDN-reference-profiles-matrix-heatmap-1) [`matrix.relations@1`](DDN-reference-profiles-matrix-relations-1) [`matrix.tows@1`](DDN-reference-profiles-matrix-tows-1) [`ooo.record@1`](DDN-reference-profiles-ooo-record-1) [`qplan.sheet@1`](DDN-reference-profiles-qplan-sheet-1) [`smap.map@1`](DDN-reference-profiles-smap-map-1) [`sysml.bdd@2`](DDN-reference-profiles-sysml-bdd-2) [`sysml.ibd@2`](DDN-reference-profiles-sysml-ibd-2) [`sysml.parametric@2`](DDN-reference-profiles-sysml-parametric-2) [`sysml.requirements@1`](DDN-reference-profiles-sysml-requirements-1)
 
 Standard presentation values
 
@@ -39,7 +39,7 @@ Standard presentation values
 
 Registered metadata fields
 
-`x_assignment, x_diagram, x_evidence, x_flow, x_record, x_requirement`
+`x_assignment, x_cte, x_dd, x_diagram, x_evidence, x_flow, x_irel, x_record, x_requirement, x_smap`
 
 [Search properties for this role](DDN-reference-properties)
 

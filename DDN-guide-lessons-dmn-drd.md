@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Decision map: Shows which decisions depend on which data and rules.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dmn-drd-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # DMN decision requirements diagram
 

@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Charts, distributions and measurement
+![Violin plot: Shows the shape of the spread for each group.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chart-violin-1.svg)
 
-Charts, distributions and measurement
+[Field guide](DDN-guide)  / Charts, distributions and measurement
 
 # Distribution chart pack
 

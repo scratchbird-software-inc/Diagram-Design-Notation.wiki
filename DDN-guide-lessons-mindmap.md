@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
+![Mind map: Spreads ideas out from one central thought.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mindmap-basic-1.svg)
 
-Hierarchies, maps and symbol libraries
+[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
 
 # Mind map
 

@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Data structures and meaning
+![Chen, links between two things: Chen style, where each link joins exactly two things.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-binary-2.svg)
 
-Data structures and meaning
+[Field guide](DDN-guide)  / Data structures and meaning
 
 # Chen ER notation — extended
 

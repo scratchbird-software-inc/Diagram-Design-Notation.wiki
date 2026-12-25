@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Timing: Shows how things change state along a time line.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-timing-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # UML timing diagram
 

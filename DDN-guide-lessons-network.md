@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Architecture, distribution and integration
+![Network: Shows computers, links and the devices between them.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/network-basic-1.svg)
 
-Architecture, distribution and integration
+[Field guide](DDN-guide)  / Architecture, distribution and integration
 
 # Network/system topology
 

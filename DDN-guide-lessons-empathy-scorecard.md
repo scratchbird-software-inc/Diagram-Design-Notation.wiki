@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Matrices, tables and analysis panels
+![Empathy map: Records what a customer sees, hears, thinks and feels.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/canvas-empathy-1.svg)
 
-Matrices, tables and analysis panels
+[Field guide](DDN-guide)  / Matrices, tables and analysis panels
 
 # Empathy map and balanced scorecard
 

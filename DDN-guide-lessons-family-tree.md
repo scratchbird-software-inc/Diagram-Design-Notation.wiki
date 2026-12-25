@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
+![Family tree: Shows parents, children and partners across generations.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/family-tree-1.svg)
 
-Hierarchies, maps and symbol libraries
+[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
 
 # Family tree / genealogy
 

@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Fault tree: Works backwards from a failure to the causes that could produce it.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fault-tree-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # Fault tree and event tree
 

@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![State machine: Shows how something changes state in response to events.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-statemachine-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # UML state machine — pseudostates and composite states
 

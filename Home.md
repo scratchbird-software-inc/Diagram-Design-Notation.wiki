@@ -1,6 +1,6 @@
 # DDN — Diagram Design Notation
 
-The current language is **ddn-next-1**, utility API **1.0**, with **165 bounded profiles**. DDN provides a standalone read-only viewer, a visual designer for local editing, and a verifier shared by both. It works offline without an account, server or commercial subscription.
+The current language is **ddn-next-1**, utility API **1.0**, with **220 bounded profiles**. DDN provides a standalone read-only viewer, a visual designer for local editing, and a verifier shared by both. It works offline without an account, server or commercial subscription.
 
 - [Your first diagram](DDN-guide-quick-start) and [language guide](DDN-guide-language).
 - [Field guide](DDN-guide), [gallery](DDN-gallery) and [complete reference](DDN-reference).

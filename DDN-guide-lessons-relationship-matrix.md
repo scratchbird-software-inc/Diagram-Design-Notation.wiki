@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Matrices, tables and analysis panels
+![Connection grid: A grid showing which things are linked to which.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/matrix-relations-1.svg)
 
-Matrices, tables and analysis panels
+[Field guide](DDN-guide)  / Matrices, tables and analysis panels
 
 # General model-derived relationship matrix
 

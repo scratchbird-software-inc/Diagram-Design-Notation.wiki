@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Techniques
+![Bar, line and pie charts: The common charts for comparing numbers across groups or over time.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chart-basic-1.svg)
 
-Techniques
+[Field guide](DDN-guide)  / Techniques
 
 # Data refresh — swapping records without breaking the view
 

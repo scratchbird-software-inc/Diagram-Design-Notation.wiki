@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Matrices, tables and analysis panels
+![Who may change what: A grid showing which part creates, reads, updates or deletes which data.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/matrix-crud-1.svg)
 
-Matrices, tables and analysis panels
+[Field guide](DDN-guide)  / Matrices, tables and analysis panels
 
 # CRUD / data-access matrix
 

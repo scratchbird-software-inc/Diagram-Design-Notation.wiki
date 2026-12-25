@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![UAF: summary: Gives an overview of the whole model.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uaf-summary-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # UAF summary and overview (S&O)
 

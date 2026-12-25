@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Techniques
+![Documented flowchart: A flowchart that also names who does each step and which papers it uses.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-documented-2.svg)
 
-Techniques
+[Field guide](DDN-guide)  / Techniques
 
 # View profiles — choosing symbols and rules
 

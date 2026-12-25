@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Matrices, tables and analysis panels
+![Table of records: Rows and columns of facts, shown as a plain table.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/table-records-1.svg)
 
-Matrices, tables and analysis panels
+[Field guide](DDN-guide)  / Matrices, tables and analysis panels
 
 # Source-bound record table
 

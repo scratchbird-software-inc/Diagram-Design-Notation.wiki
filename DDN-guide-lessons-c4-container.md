@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Architecture, distribution and integration
+![Inside the system: Shows the main applications and data stores a system is built from.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/c4-container-1.svg)
 
-Architecture, distribution and integration
+[Field guide](DDN-guide)  / Architecture, distribution and integration
 
 # Application/container responsibilities — C4-style
 

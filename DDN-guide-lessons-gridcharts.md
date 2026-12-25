@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Charts, distributions and measurement
+![Heat map: Uses colour to show how big each number is in a grid.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chart-heatmap-1.svg)
 
-Charts, distributions and measurement
+[Field guide](DDN-guide)  / Charts, distributions and measurement
 
 # Grid and network chart pack
 

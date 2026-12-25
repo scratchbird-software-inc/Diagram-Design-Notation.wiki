@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Services: Shows who offers and who uses each service.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/soaml-services-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # SoaML service architecture
 

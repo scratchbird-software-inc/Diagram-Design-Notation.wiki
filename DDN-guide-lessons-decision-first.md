@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Matrices, tables and analysis panels
+![Decision table: Lists the conditions and the answer to give for each combination.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/decision-rules-1.svg)
 
-Matrices, tables and analysis panels
+[Field guide](DDN-guide)  / Matrices, tables and analysis panels
 
 # Typed decision table — first match
 

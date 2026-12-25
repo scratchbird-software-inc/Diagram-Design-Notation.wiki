@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Architecture, distribution and integration
+![UAF: strategy: Shows goals and the abilities needed to reach them.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uaf-strategic-1.svg)
 
-Architecture, distribution and integration
+[Field guide](DDN-guide)  / Architecture, distribution and integration
 
 # Cross-file traceability (UAF governance/operations)
 

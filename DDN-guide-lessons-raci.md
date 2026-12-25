@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Matrices, tables and analysis panels
+![Who is responsible: A grid showing who does, approves, advises and is told about each task.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/matrix-raci-1.svg)
 
-Matrices, tables and analysis panels
+[Field guide](DDN-guide)  / Matrices, tables and analysis panels
 
 # RACI responsibility matrix
 

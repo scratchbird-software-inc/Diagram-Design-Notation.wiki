@@ -4,7 +4,23 @@ Gallery
 
 Find the diagrams made for people like you. Open any picture to look at it, change it or check it.
 
-**163** diagram types **7** groups **9** variation sheets **203** example entries
+**220** diagram types **7** groups **9** variation sheets **260** example entries
+
+## Browse
+
+- [Business and strategy](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/index.html#audience-biz)
+
+- [Projects and processes](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/index.html#audience-proc)
+
+- [Software and IT](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/index.html#audience-soft)
+
+- [Databases and records](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/index.html#audience-data)
+
+- [Charts and numbers](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/index.html#audience-num)
+
+- [Engineering and systems](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/index.html#audience-eng)
+
+- [For everyone](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/index.html#audience-every)
 
 ## Business and strategy
 
@@ -128,7 +144,7 @@ decision.rules@1 [![Decision map](https://scratchbird-software-inc.github.io/Dia
 
 Shows which decisions depend on which data and rules.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dmn-drd-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dmn-drd-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dmn-drd-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dmn-drd-1--forest.svg)
 
 dmn.drd@1 [![Organisation chart](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/org-tree-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F26-org-chart.ddn&view=org&mode=view)
 
@@ -136,7 +152,7 @@ dmn.drd@1 [![Organisation chart](https://scratchbird-software-inc.github.io/Diag
 
 Shows who reports to whom.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/org-tree-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/org-tree-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/org-tree-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/org-tree-1--forest.svg)
 
 org.tree@1 [![Four-box chart](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/quadrant-chart-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F119-quadrant-chart.ddn&view=priorities&mode=view)
 
@@ -166,7 +182,7 @@ Steps, schedules and who does what, for managers and teams.
 
 Shows the steps of a job and the choices along the way.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-basic-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-basic-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-basic-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-basic-1--forest.svg)
 
 flow.basic@1 [![Documented flowchart](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-documented-2.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fquality%2Fviews.ddn&view=flow_documented&mode=view)
 
@@ -174,7 +190,7 @@ flow.basic@1 [![Documented flowchart](https://scratchbird-software-inc.github.io
 
 A flowchart that also names who does each step and which papers it uses.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-documented-2--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-documented-2--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-documented-2--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-documented-2--forest.svg)
 
 flow.documented@2 [![Standard flowchart](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-iso5807-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F91-iso5807-flowchart.ddn&view=chart&mode=view)
 
@@ -182,7 +198,7 @@ flow.documented@2 [![Standard flowchart](https://scratchbird-software-inc.github
 
 A flowchart drawn with the classic ISO symbols.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-iso5807-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-iso5807-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-iso5807-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-iso5807-1--forest.svg)
 
 flow.iso5807@1 [![Timeline](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/timeline-basic-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fprojections%2Fviews.ddn&view=gantt&mode=view)
 
@@ -206,7 +222,7 @@ timeline.gantt@1 [![Critical path](https://scratchbird-software-inc.github.io/Di
 
 Finds the chain of tasks that sets the earliest finish date.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pert-cpm-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pert-cpm-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pert-cpm-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pert-cpm-1--forest.svg)
 
 pert.cpm@1 [![Work breakdown](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wbs-tree-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F27-wbs.ddn&view=wbs&mode=view)
 
@@ -214,7 +230,7 @@ pert.cpm@1 [![Work breakdown](https://scratchbird-software-inc.github.io/Diagram
 
 Splits a big job into smaller pieces of work.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wbs-tree-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wbs-tree-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wbs-tree-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wbs-tree-1--forest.svg)
 
 wbs.tree@1 [![Cause and effect](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fishbone-basic-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fquality%2Fviews.ddn&view=fishbone&mode=view)
 
@@ -222,7 +238,7 @@ wbs.tree@1 [![Cause and effect](https://scratchbird-software-inc.github.io/Diagr
 
 Lists the possible causes of a problem on branches, like a fish skeleton.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fishbone-basic-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fishbone-basic-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fishbone-basic-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fishbone-basic-1--forest.svg)
 
 fishbone.basic@1 [![Event-driven process](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/epc-basic-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F30-epc.ddn&view=epc&mode=view)
 
@@ -230,7 +246,7 @@ fishbone.basic@1 [![Event-driven process](https://scratchbird-software-inc.githu
 
 Shows a process as events and the functions they trigger.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/epc-basic-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/epc-basic-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/epc-basic-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/epc-basic-1--forest.svg)
 
 epc.basic@1 [![Event-driven process, with owners](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/epc-complete-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F92-c4-epc.ddn&view=epc&mode=view)
 
@@ -238,7 +254,7 @@ epc.basic@1 [![Event-driven process, with owners](https://scratchbird-software-i
 
 The same, with the people, systems and data each function uses.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/epc-complete-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/epc-complete-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/epc-complete-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/epc-complete-1--forest.svg)
 
 epc.complete@1 [![Activity flow](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F45-activity-diagram.ddn&view=fulfilment&mode=view)
 
@@ -246,7 +262,7 @@ epc.complete@1 [![Activity flow](https://scratchbird-software-inc.github.io/Diag
 
 Shows the steps of a job, including steps done side by side.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-1--forest.svg)
 
 uml.activity@1 [![Activity flow, newer rules](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-2.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F80-uml-activity.ddn&view=pins&mode=view)
 
@@ -254,7 +270,7 @@ uml.activity@1 [![Activity flow, newer rules](https://scratchbird-software-inc.g
 
 The same, checked against newer rules.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-2--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-2--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-2--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-2--forest.svg)
 
 uml.activity@2 [![Business process](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/bpmn-basic-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F46-bpmn.ddn&view=collaboration&mode=view)
 
@@ -270,7 +286,7 @@ bpmn.basic@1 [![Business process, full](https://scratchbird-software-inc.github.
 
 The full set of business-process symbols.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/bpmn-process-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/bpmn-process-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/bpmn-process-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/bpmn-process-1--forest.svg)
 
 bpmn.process@1 [![Business exchange](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/bpmn-choreography-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F82-bpmn-complete.ddn&view=choreography&mode=view)
 
@@ -302,7 +318,7 @@ cmmn.basic@1 [![Case work, full](https://scratchbird-software-inc.github.io/Diag
 
 The full set of case-work symbols.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/cmmn-complete-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/cmmn-complete-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/cmmn-complete-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/cmmn-complete-1--forest.svg)
 
 cmmn.complete@1 [![Value stream](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/vsm-basic-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F102-vsm-symbols.ddn&view=map&mode=view)
 
@@ -310,9 +326,449 @@ cmmn.complete@1 [![Value stream](https://scratchbird-software-inc.github.io/Diag
 
 Shows each step from order to delivery, to find waste and delay.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/vsm-basic-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/vsm-basic-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/vsm-basic-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/vsm-basic-1--forest.svg)
 
-vsm.basic@1
+vsm.basic@1 [![Kanban board](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/kanban-board-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F150-kanban-board.ddn&view=board&mode=view)
+
+### Kanban board
+
+Shows work as cards in columns, with limits on how much is in progress.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/kanban-board-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/kanban-board-1--sketch.svg)
+
+kanban.board@1 [![Flow metrics](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-metrics-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F151-flow-metrics.ddn&view=flow&mode=view)
+
+### Flow metrics
+
+Shows how fast work moves, from what is in progress to the oldest unfinished item.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-metrics-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-metrics-1--sketch.svg)
+
+flow.metrics@1 [![Resource load](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/resource-load-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F152-resource-load.ddn&view=load&mode=view)
+
+### Resource load
+
+Shows who is booked when, and where anyone is booked for more than they can do.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/resource-load-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/resource-load-1--sketch.svg)
+
+resource.load@1 [![Dataset lineage](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/lineage-dataset-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F153-dataset-lineage.ddn&view=lineage&mode=view)
+
+### Dataset lineage
+
+Shows where data came from, and how sure we are about each step.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/lineage-dataset-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/lineage-dataset-1--forest.svg)
+
+lineage.dataset@1 [![Incident timeline](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/incident-timeline-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F154-incident-timeline.ddn&view=timeline&mode=view)
+
+### Incident timeline
+
+Shows what happened in an incident, when, what was tried and what is still open.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/incident-timeline-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/incident-timeline-1--sketch.svg)
+
+incident.timeline@1 [![SIPOC table](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sipoc-table-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F155-sipoc-table.ddn&view=sipoc&mode=view)
+
+### SIPOC table
+
+Shows the edges of a process: who supplies it, what goes in, what comes out.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sipoc-table-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sipoc-table-1--sketch.svg)
+
+sipoc.table@1 [![PDCA cycle](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pdca-cycle-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F156-pdca-cycle.ddn&view=cycle&mode=view)
+
+### PDCA cycle
+
+Shows one turn of an improvement cycle: plan, do, check and act.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pdca-cycle-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pdca-cycle-1--sketch.svg)
+
+pdca.cycle@1 [![DMAIC project](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dmaic-project-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F157-dmaic-project.ddn&view=project&mode=view)
+
+### DMAIC project
+
+Shows one improvement project in five phases: define, measure, analyze, improve and control.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dmaic-project-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dmaic-project-1--forest.svg)
+
+dmaic.project@1 [![Eight disciplines report](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/eightd-report-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F158-eightd-report.ddn&view=report&mode=view)
+
+### Eight disciplines report
+
+Tracks a corrective-action investigation in eight panels, from team to prevention.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/eightd-report-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/eightd-report-1--sketch.svg)
+
+eightd.report@1 [![Five whys tree](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/whys-tree-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F159-whys-tree.ddn&view=tree&mode=view)
+
+### Five whys tree
+
+Follows a problem through the answers to why, with evidence and actions on each branch.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/whys-tree-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/whys-tree-1--forest.svg)
+
+whys.tree@1 [![A3 problem-solving sheet](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/a3-sheet-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F160-a3-sheet.ddn&view=sheet&mode=view)
+
+### A3 problem-solving sheet
+
+Puts a problem, its analysis, countermeasures and follow-up on one numbered page.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/a3-sheet-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/a3-sheet-1--sketch.svg)
+
+a3.sheet@1 [![Force-field analysis](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/force-field-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F161-force-field.ddn&view=field&mode=view)
+
+### Force-field analysis
+
+Shows the forces for a change and the forces against it, with the evidence for each.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/force-field-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/force-field-1--sketch.svg)
+
+force.field@1 [![Interrelationship diagram](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/irel-diagram-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F162-interrelationship.ddn&view=issues&mode=view)
+
+### Interrelationship diagram
+
+Shows which issues the author says influence which others, with the arrows out and in.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/irel-diagram-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/irel-diagram-1--sketch.svg)
+
+irel.diagram@1 [![Process decision program chart](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pdpc-chart-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F163-pdpc.ddn&view=chart&mode=view)
+
+### Process decision program chart
+
+Shows the plan's steps, what could go wrong at each, and the countermeasures chosen.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pdpc-chart-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pdpc-chart-1--sketch.svg)
+
+pdpc.chart@1 [![Product backlog](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/backlog-list-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F164-backlog.ddn&view=backlog&mode=view)
+
+### Product backlog
+
+Lists what the team may build, in priority order, with the items chosen for a sprint.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/backlog-list-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/backlog-list-1--sketch.svg)
+
+backlog.list@1 [![Daily progress board](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/daily-board-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F165-daily.ddn&view=daily&mode=view)
+
+### Daily progress board
+
+Shows one day of a sprint: the goal, the work, what is in the way and updates.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/daily-board-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/daily-board-1--sketch.svg)
+
+daily.board@1 [![Sprint review sheet](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/review-sheet-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F166-review.ddn&view=review&mode=view)
+
+### Sprint review sheet
+
+Records what the team showed, what people said and which backlog changes were proposed.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/review-sheet-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/review-sheet-1--sketch.svg)
+
+review.sheet@1 [![Retrospective board](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/retro-board-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F167-retro.ddn&view=retro&mode=view)
+
+### Retrospective board
+
+Records the prompts, what people wrote, the themes and the actions agreed with owners.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/retro-board-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/retro-board-1--sketch.svg)
+
+retro.board@1 [![Definition of Done sheet](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dod-sheet-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F168-dod.ddn&view=dod&mode=view)
+
+### Definition of Done sheet
+
+Lists the done criteria, what the author ticked, and the evidence recorded for each.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dod-sheet-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dod-sheet-1--sketch.svg)
+
+dod.sheet@1 [![Burndown chart](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/burndown-chart-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F169-burndown.ddn&view=burndown&mode=view)
+
+### Burndown chart
+
+Shows the work left on each day of a sprint against the ideal line.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/burndown-chart-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/burndown-chart-1--sketch.svg)
+
+burndown.chart@1 [![OKR tree](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/okr-tree-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F170-okr.ddn&view=okr&mode=view)
+
+### OKR tree
+
+Shows objectives, their measurable key results and initiatives, with the progress of each result.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/okr-tree-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/okr-tree-1--sketch.svg)
+
+okr.tree@1 [![Strategy map](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/smap-map-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F171-strategy-map.ddn&view=map&mode=view)
+
+### Strategy map
+
+Shows objectives in perspectives and the author's beliefs about which ones help the others.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/smap-map-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/smap-map-1--sketch.svg)
+
+smap.map@1 [![Scenario board](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/scen-board-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F172-scenario-board.ddn&view=board&mode=view)
+
+### Scenario board
+
+Compares a baseline with named scenarios: changed assumptions, supplied measures and plain differences.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/scen-board-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/scen-board-1--sketch.svg)
+
+scen.board@1 [![Double Diamond record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dd-diamond-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F173-double-diamond.ddn&view=diamond&mode=view)
+
+### Double Diamond record
+
+Shows research, problems, ideas and evidence in four phases, with numbered arrows and their reasons.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dd-diamond-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dd-diamond-1--sketch.svg)
+
+dd.diamond@1 [![Opportunity solution tree](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ost-tree-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F174-opportunity-tree.ddn&view=tree&mode=view)
+
+### Opportunity solution tree
+
+Shows an outcome, its opportunities, solutions, assumptions and tests, and where each need came from.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ost-tree-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ost-tree-1--sketch.svg)
+
+ost.tree@1 [![Impact map](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/impact-map-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F175-impact-map.ddn&view=map&mode=view)
+
+### Impact map
+
+Shows a goal, who can affect it, the changes wanted and what will be built.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/impact-map-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/impact-map-1--sketch.svg)
+
+impact.map@1 [![Experiment record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/exp-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F176-experiment-record.ddn&view=record&mode=view)
+
+### Experiment record
+
+Shows what you are testing, how you tested it, what you saw and what you decided.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/exp-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/exp-record-1--sketch.svg)
+
+exp.record@1 [![Brainstorm record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/brain-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F177-brainstorm-record.ddn&view=record&mode=view)
+
+### Brainstorm record
+
+Shows the question a group was asked and every idea written down.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/brain-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/brain-record-1--sketch.svg)
+
+brain.record@1 [![Affinity grouping record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/affinity-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F178-affinity-record.ddn&view=grouping&mode=view)
+
+### Affinity grouping record
+
+Shows the groups an author formed, each note numbered, with pins that are not votes.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/affinity-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/affinity-record-1--sketch.svg)
+
+affinity.record@1 [![Nominal group technique record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ngt-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F179-ngt-record.ddn&view=session&mode=view)
+
+### Nominal group technique record
+
+Shows each person's own ideas, the combined list and everyone's numbers with plain totals.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ngt-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ngt-record-1--sketch.svg)
+
+ngt.record@1 [![Multivoting record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mvote-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F180-mvote-record.ddn&view=session&mode=view)
+
+### Multivoting record
+
+Shows each voter's ballot, plain totals and votes used for every round.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mvote-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mvote-record-1--sketch.svg)
+
+mvote.record@1 [![1-2-4-All record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ooo-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F181-ooo-record.ddn&view=session&mode=view)
+
+### 1-2-4-All record
+
+Shows what each stage produced, from solo notes to the whole group, with numbered links.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ooo-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ooo-record-1--sketch.svg)
+
+ooo.record@1 [![Check sheet](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/check-sheet-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F182-check-sheet.ddn&view=stops&mode=view)
+
+### Check sheet
+
+Tallies how often each thing happened on each day, with totals for every row and column.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/check-sheet-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/check-sheet-1--sketch.svg)
+
+check.sheet@1 [![Control chart](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/spc-chart-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F183-spc-chart.ddn&view=shafts&mode=view)
+
+### Control chart
+
+Shows readings against the limits of a baseline, and flags those outside.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/spc-chart-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/spc-chart-1--sketch.svg)
+
+spc.chart@1 [![House of quality](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/qfd-house-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F184-qfd-house.ddn&view=mug&mode=view)
+
+### House of quality
+
+Links what customers want to what we can build, and adds up the importance of each feature.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/qfd-house-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/qfd-house-1--sketch.svg)
+
+qfd.house@1 [![Kano model](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/kano-model-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F185-kano-model.ddn&view=survey&mode=view)
+
+### Kano model
+
+Counts what people said about each feature and sorts the answers with your own table.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/kano-model-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/kano-model-1--sketch.svg)
+
+kano.model@1 [![Spaghetti diagram](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/spag-diagram-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F186-spaghetti-diagram.ddn&view=pack-room&mode=view)
+
+### Spaghetti diagram
+
+Shows the routes walked over a floor plan and how long each route is.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/spag-diagram-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/spag-diagram-1--sketch.svg)
+
+spag.diagram@1 [![Quality plan](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/qplan-sheet-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F187-quality-plan.ddn&view=bracket-plan&mode=view)
+
+### Quality plan
+
+Lists what is checked at each step, how, to what limit, by whom and with what proof.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/qplan-sheet-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/qplan-sheet-1--sketch.svg)
+
+qplan.sheet@1 [![Decision log](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/adr-log-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F188-adr-log.ddn&view=payments-log&mode=view)
+
+### Decision log
+
+Keeps each design decision, why it was made, and which later decision replaced it.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/adr-log-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/adr-log-1--sketch.svg)
+
+adr.log@1 [![Threat model](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/tm-model-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F189-threat-model.ddn&view=shop-threats&mode=view)
+
+### Threat model
+
+Shows what could go wrong with a system, where, and what is done about each threat.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/tm-model-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/tm-model-1--sketch.svg)
+
+tm.model@1 [![Security state and target](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/csf-profile-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F190-cybersecurity-profile.ddn&view=payments-profile&mode=view)
+
+### Security state and target
+
+Shows where each security outcome stands now, where it should be, and what will close the gap.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/csf-profile-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/csf-profile-1--sketch.svg)
+
+csf.profile@1 [![AI risk record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/air-risk-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F191-ai-risk-assessment.ddn&view=loan-model&mode=view)
+
+### AI risk record
+
+Lists an AI system's risks, who they affect, how they were checked and what is done.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/air-risk-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/air-risk-1--sketch.svg)
+
+air.risk@1 [![Control evidence map](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/cte-map-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F192-control-evidence-map.ddn&view=access-map&mode=view)
+
+### Control evidence map
+
+Lists the controls an organisation claims, the evidence offered for each, and review status.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/cte-map-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/cte-map-1--sketch.svg)
+
+cte.map@1 [![Risk response plan](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/rrp-plan-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F193-risk-response-plan.ddn&view=payments-plan&mode=view)
+
+### Risk response plan
+
+Lists the risks you plan for, what you will do, and how far each risk falls.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/rrp-plan-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/rrp-plan-1--forest.svg)
+
+rrp.plan@1 [![Postmortem record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pm-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F194-postmortem.ddn&view=checkout-postmortem&mode=view)
+
+### Postmortem record
+
+Lists what happened, the factors the author names, and the follow-up actions with evidence.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pm-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/pm-record-1--sketch.svg)
+
+pm.record@1 [![Request management](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/req-board-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F195-request-management.ddn&view=it-requests&mode=view)
+
+### Request management
+
+Lists each request, its owner, the information still missing, and how far it has got.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/req-board-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/req-board-1--sketch.svg)
+
+req.board@1 [![Monitoring snapshot](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mon-board-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F196-monitoring-snapshot.ddn&view=production-check&mode=view)
+
+### Monitoring snapshot
+
+Shows each source's reading against its limits, how old it is, and listed events.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mon-board-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mon-board-1--sketch.svg)
+
+mon.board@1 [![Change log](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chg-log-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F197-change-log.ddn&view=production-changes&mode=view)
+
+### Change log
+
+Lists each change with its plan, review criteria, recorded approvals, status and outcome.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chg-log-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chg-log-1--forest.svg)
+
+chg.log@1 [![Service-level review](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/slr-review-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F198-service-level-review.ddn&view=hosting-review&mode=view)
+
+### Service-level review
+
+Compares each service-level target with a supplied or computed observation, met or missed.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/slr-review-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/slr-review-1--sketch.svg)
+
+slr.review@1 [![Supplier collaboration](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sup-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F199-supplier-collaboration.ddn&view=packaging-supply&mode=view)
+
+### Supplier collaboration
+
+Shows what a buyer and a supplier promised, raised and handed over, and who confirmed.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sup-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sup-record-1--sketch.svg)
+
+sup.record@1 [![Validation plan](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/val-plan-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F200-validation-plan.ddn&view=counter-ordering&mode=view)
+
+### Validation plan
+
+Shows the intended use, the scenarios tried, what was seen and the result the author recorded.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/val-plan-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/val-plan-1--sketch.svg)
+
+val.plan@1 [![Role access record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/rbac-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F201-role-based-access.ddn&view=shop-access&mode=view)
+
+### Role access record
+
+Shows who holds each role and what each role is recorded as allowed or denied.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/rbac-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/rbac-record-1--sketch.svg)
+
+rbac.record@1 [![Run lineage record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/runlin-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F204-run-lineage.ddn&view=nightly-pipeline&mode=view)
+
+### Run lineage record
+
+Shows which jobs ran, what each run read and wrote, and what happened in each run.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/runlin-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/runlin-record-1--sketch.svg)
+
+runlin.record@1 [![Provenance record](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/prov-record-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F205-provenance-record.ddn&view=quarterly-report&mode=view)
+
+### Provenance record
+
+Shows what was made, what happened and who was responsible, with the links between them.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/prov-record-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/prov-record-1--sketch.svg)
+
+prov.record@1 [![Linked glossary](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/term-glossary-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F206-linked-glossary.ddn&view=kitchen-handbook&mode=view)
+
+### Linked glossary
+
+Lists terms with their aliases, definitions and status, and the links between them.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/term-glossary-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/term-glossary-1--sketch.svg)
+
+term.glossary@1
 
 ## Software and IT
 
@@ -404,7 +860,7 @@ matrix.crud@1 [![States](https://scratchbird-software-inc.github.io/Diagram-Desi
 
 Shows the conditions something can be in and what moves it between them.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/state-flat-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/state-flat-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/state-flat-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/state-flat-1--forest.svg)
 
 state.flat@1 [![States inside states](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/state-composite-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F44-hierarchical-state.ddn&view=lifecycle&mode=view)
 
@@ -412,7 +868,7 @@ state.flat@1 [![States inside states](https://scratchbird-software-inc.github.io
 
 Shows states that contain smaller states of their own.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/state-composite-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/state-composite-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/state-composite-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/state-composite-1--forest.svg)
 
 state.composite@1 [![State machine](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-statemachine-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F77-uml-statemachine-complete.ddn&view=pseudostates&mode=view)
 
@@ -532,7 +988,7 @@ uml.timing@2 [![Interaction overview](https://scratchbird-software-inc.github.io
 
 Links several message diagrams into one flow.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-interaction-overview-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-interaction-overview-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-interaction-overview-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-interaction-overview-1--forest.svg)
 
 uml.interaction_overview@1 [![Interaction overview, newer rules](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-interaction-overview-2.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F81-uml-remainder.ddn&view=overview&mode=view)
 
@@ -540,7 +996,7 @@ uml.interaction_overview@1 [![Interaction overview, newer rules](https://scratch
 
 The same, checked against newer rules.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-interaction-overview-2--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-interaction-overview-2--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-interaction-overview-2--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-interaction-overview-2--forest.svg)
 
 uml.interaction_overview@2 [![Custom UML](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-profile-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F81-uml-remainder.ddn&view=profiles&mode=view)
 
@@ -564,7 +1020,7 @@ archimate.basic@1 [![Services](https://scratchbird-software-inc.github.io/Diagra
 
 Shows who offers and who uses each service.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/soaml-services-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/soaml-services-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/soaml-services-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/soaml-services-1--forest.svg)
 
 soaml.services@1 [![Network](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/network-basic-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F103-network-symbols.ddn&view=net&mode=view)
 
@@ -604,7 +1060,7 @@ git.history@1 [![AI helper flow](https://scratchbird-software-inc.github.io/Diag
 
 Shows how an AI helper hands work between steps and tools.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/agent-flow-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/agent-flow-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/agent-flow-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/agent-flow-1--forest.svg)
 
 agent.flow@1 [![Event model](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/event-model-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F125-event-model.ddn&view=shop&mode=view)
 
@@ -612,7 +1068,7 @@ agent.flow@1 [![Event model](https://scratchbird-software-inc.github.io/Diagram-
 
 Shows what happens in a system, the data it keeps and what users see.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/event-model-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/event-model-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/event-model-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/event-model-1--forest.svg)
 
 event.model@1 [![Syntax diagram](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/railroad-syntax-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F126-railroad-syntax.ddn&view=grammar&mode=view)
 
@@ -634,7 +1090,7 @@ Tables, links between records and how data is stored.
 
 Shows things you keep records about and how they connect.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-basic-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-basic-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-basic-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-basic-1--forest.svg)
 
 chen.basic@1 [![Chen, links between two things](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-binary-2.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fquality%2Fviews.ddn&view=chen_extended&mode=view)
 
@@ -642,7 +1098,7 @@ chen.basic@1 [![Chen, links between two things](https://scratchbird-software-inc
 
 Chen style, where each link joins exactly two things.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-binary-2--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-binary-2--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-binary-2--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-binary-2--forest.svg)
 
 chen.binary@2 [![Chen, links between many things](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chen-nary-3.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fgallery%2Fsrc%2Fchen-nary.ddn&view=main&mode=view)
 
@@ -666,7 +1122,7 @@ erd.crowfoot@1 [![Star schema](https://scratchbird-software-inc.github.io/Diagra
 
 Puts a table of facts in the middle, with the things you measure it by around it.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dimensional-star-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dimensional-star-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dimensional-star-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/dimensional-star-1--forest.svg)
 
 dimensional.star@1 [![Fact-based model](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/orm-basic-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F96-orm.ddn&view=model&mode=view)
 
@@ -684,7 +1140,23 @@ Rows and columns of facts, shown as a plain table.
 
 Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/table-records-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/table-records-1--forest.svg)
 
-table.records@1
+table.records@1 [![Chebotko conceptual model](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chebotko-conceptual-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F202-chebotko-conceptual.ddn&view=video-sharing&mode=view)
+
+### Chebotko conceptual model
+
+Shows the things a Cassandra design keeps, their attributes and how they relate.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chebotko-conceptual-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chebotko-conceptual-1--forest.svg)
+
+chebotko.conceptual@1 [![Chebotko logical model](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chebotko-logical-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F203-chebotko-logical.ddn&view=video-tables&mode=view)
+
+### Chebotko logical model
+
+Shows each table with its partition key, clustering columns and static columns marked.
+
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chebotko-logical-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chebotko-logical-1--sketch.svg)
+
+chebotko.logical@1
 
 ## Charts and numbers
 
@@ -1174,7 +1646,7 @@ uaf.summary@1 [![Fault tree](https://scratchbird-software-inc.github.io/Diagram-
 
 Works backwards from a failure to the causes that could produce it.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fault-tree-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fault-tree-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fault-tree-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fault-tree-1--forest.svg)
 
 fault.tree@1 [![Event tree](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/event-tree-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F53-fault-event-tree.ddn&view=event&mode=view)
 
@@ -1222,7 +1694,7 @@ sdl.basic@1 [![Telecom process](https://scratchbird-software-inc.github.io/Diagr
 
 Shows one process of such a system in detail.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sdl-process-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sdl-process-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sdl-process-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sdl-process-1--forest.svg)
 
 sdl.process@1 [![Function blocks](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/fbd-basic-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F100-fbd.ddn&view=d&mode=view)
 
@@ -1252,7 +1724,7 @@ Sketches, maps and simple diagrams for any purpose.
 
 Boxes and lines you place yourself, for anything the other types do not cover.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ddn-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ddn-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ddn-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ddn-1--forest.svg)
 
 ddn@1 [![Connection grid](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/matrix-relations-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fprojections%2Fviews.ddn&view=matrix_general&mode=view)
 
@@ -1300,7 +1772,7 @@ geo.outline@1 [![Mind map](https://scratchbird-software-inc.github.io/Diagram-De
 
 Spreads ideas out from one central thought.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mindmap-basic-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mindmap-basic-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mindmap-basic-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/mindmap-basic-1--forest.svg)
 
 mindmap.basic@1 [![Concept map](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/concept-map-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F29-concept-map.ddn&view=concepts&mode=view)
 
@@ -1316,7 +1788,7 @@ concept.map@1 [![Screen sketch](https://scratchbird-software-inc.github.io/Diagr
 
 A rough layout of a screen, before it is designed.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wireframe-ui-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wireframe-ui-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wireframe-ui-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wireframe-ui-1--forest.svg)
 
 wireframe.ui@1 [![Screen sketch, newer rules](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wireframe-ui-2.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F113-wireframe-v2.ddn&view=orders&mode=view)
 
@@ -1332,7 +1804,7 @@ wireframe.ui@2 [![Screen flow](https://scratchbird-software-inc.github.io/Diagra
 
 Shows how a user moves from one screen to the next.
 
-Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wireframe-flow-1--night.svg) , [Sketch](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wireframe-flow-1--sketch.svg)
+Same data, other looks: [Night](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wireframe-flow-1--night.svg) , [Forest](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wireframe-flow-1--forest.svg)
 
 wireframe.flow@1 [![Family tree](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/family-tree-1.svg)](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/tools/index.html?example=examples%2Fbasics%2F56-family-tree.ddn&view=family&mode=view)
 

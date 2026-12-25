@@ -4,6 +4,16 @@ Licence & sponsorship
 
 The DDN notation is open for everyone. The DDN tools are free software under GPL version 2 or later.
 
+## In short
+
+- The notation and its requirements, in the standard folder, are under the PostgreSQL License. Anyone may use, copy, change and share them without a fee or an agreement, if the copyright notice and licence text stay with them.
+
+- The proof-of-concept tools (viewer, visual designer and verifier), and DDN’s own documentation, examples and website code, are under GPL-2.0-or-later.
+
+- Anyone may make their own tools for DDN, under any licence. Code copied from the DDN tools stays under the GPL.
+
+This summary is not legal advice. The full licence texts below are what apply.
+
 ## The DDN notation
 
 The notation is free and open. Anyone may use it, copy it, change it and build on it, for any purpose, with no fee and no agreement. Keep the copyright notice with it. It is under the **PostgreSQL License**.
@@ -41,6 +51,8 @@ DDN’s licences are separate from Weaver’s commercial terms. Weaver’s comme
 ## Fonts, icons and other third-party resources
 
 Bundled resources retain their own licences and attribution. The [artwork catalogue](DDN-icons-art)  records the GPL, MIT and CC0/public-domain notices for its individual packs. The optional [font licence collection](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-fonts-LICENSES.txt)  preserves the SIL Open Font License notices. These notices accompany the resources when redistributed.
+
+The Hindi and Punjabi interface fonts, Noto Sans Devanagari and Noto Sans Gurmukhi (Copyright 2022 The Noto Project Authors), are used under the SIL Open Font License 1.1 and load only when one of those two languages is chosen. Licence texts: [Noto Sans Devanagari](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/assets/fonts/NotoSansDevanagari-OFL.txt)  and [Noto Sans Gurmukhi](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/assets/fonts/NotoSansGurmukhi-OFL.txt) .
 
 Product names and standards references identify their respective projects and notation conventions; they do not imply endorsement or certification.
 

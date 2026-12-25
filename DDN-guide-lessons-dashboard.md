@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Time, composition and linked documentation
+![Dashboard: Brings charts, numbers and notes together on one screen.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/panels-composed-1.svg)
 
-Time, composition and linked documentation
+[Field guide](DDN-guide)  / Time, composition and linked documentation
 
 # Composed dashboard / report page
 

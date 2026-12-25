@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Processes, interactions and lifecycle
+![States: Shows the conditions something can be in and what moves it between them.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/state-flat-1.svg)
 
-Processes, interactions and lifecycle
+[Field guide](DDN-guide)  / Processes, interactions and lifecycle
 
 # Lifecycle trace verification
 

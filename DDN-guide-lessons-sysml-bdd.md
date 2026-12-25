@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![System blocks, newer rules: The same, checked against newer rules.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/sysml-bdd-2.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # SysML block definition diagram
 

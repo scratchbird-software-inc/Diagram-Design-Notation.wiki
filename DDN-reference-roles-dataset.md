@@ -20,7 +20,7 @@ Place the definition in a view whose profile permits this role. Reuse a shared d
 
 ## Drawn in these profiles
 
-[`ddn@1`](DDN-reference-profiles-ddn-1)
+[`ddn@1`](DDN-reference-profiles-ddn-1) [`lineage.dataset@1`](DDN-reference-profiles-lineage-dataset-1)
 
 ## Also accepted as context or data in
 
@@ -58,7 +58,7 @@ Standard presentation values
 
 Registered metadata fields
 
-`x_activation, x_category, x_chen, x_diagram, x_duration, x_hmscref, x_icon, x_instance, x_invariant, x_record, x_requirement, x_sets, x_states, x_subdiagram, x_timeconstraint`
+`x_activation, x_category, x_chen, x_diagram, x_duration, x_hmscref, x_icon, x_instance, x_invariant, x_lineage, x_record, x_requirement, x_sets, x_states, x_subdiagram, x_timeconstraint`
 
 [Search properties for this role](DDN-reference-properties)
 

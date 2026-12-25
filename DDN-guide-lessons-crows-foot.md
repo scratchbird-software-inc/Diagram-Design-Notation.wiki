@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Data structures and meaning
+![Database tables (crow’s foot): Shows tables, their columns and how many of one link to the other.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/erd-crowfoot-1.svg)
 
-Data structures and meaning
+[Field guide](DDN-guide)  / Data structures and meaning
 
 # Crow's-foot ERD
 

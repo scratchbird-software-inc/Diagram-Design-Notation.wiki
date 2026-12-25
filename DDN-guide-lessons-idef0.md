@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Function model: Shows what a process does, with its inputs, outputs, controls and tools.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/idef0-basic-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # IDEF0 function model
 

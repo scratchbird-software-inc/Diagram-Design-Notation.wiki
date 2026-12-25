@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Processes, interactions and lifecycle
+![Standard flowchart: A flowchart drawn with the classic ISO symbols.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/flow-iso5807-1.svg)
 
-Processes, interactions and lifecycle
+[Field guide](DDN-guide)  / Processes, interactions and lifecycle
 
 # ISO 5807 flowchart — full symbol set
 

@@ -4,6 +4,8 @@ Standard
 
 The adopted ddn-next-1 language and codex define source spelling, data, defaults and rules independently of any one application.
 
+Everything in the standard is under the PostgreSQL License. Use it, copy it, change it and share it, with no fee and no agreement. Keep the copyright notice and licence text with it.
+
 ### [Language reference](DDN-guide-language)
 
 Declarations, indentation, table cells, quotes, notes, files and status.
@@ -14,7 +16,7 @@ Every property’s ownership, meaning, omission rule and CSS eligibility.
 
 ### [Profile contracts](DDN-reference-profiles)
 
-All 165 method-specific palettes, connections, projections and bounded rules.
+All 220 method-specific palettes, connections, projections and bounded rules.
 
 ### [Elements and relations](DDN-reference-roles)
 

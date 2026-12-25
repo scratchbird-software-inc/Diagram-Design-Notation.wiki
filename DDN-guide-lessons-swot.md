@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Matrices, tables and analysis panels
+![Page of panels: Fits several small pictures or notes onto one page.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/panels-basic-1.svg)
 
-Matrices, tables and analysis panels
+[Field guide](DDN-guide)  / Matrices, tables and analysis panels
 
 # SWOT and four-panel strategic analysis
 

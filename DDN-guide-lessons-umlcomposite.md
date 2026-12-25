@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Parts inside a part: Shows what a part is made of, and how the inside pieces connect.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-composite-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # UML component and composite structure
 

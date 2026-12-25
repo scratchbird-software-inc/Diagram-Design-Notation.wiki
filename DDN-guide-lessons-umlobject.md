@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Snapshot of objects: Shows real examples of the parts and their values at one moment.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-object-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # UML object diagram — instance snapshot
 

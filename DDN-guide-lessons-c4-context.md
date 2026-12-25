@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Architecture, distribution and integration
+![System in its surroundings: Shows a system and the people and systems around it.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/c4-context-1.svg)
 
-Architecture, distribution and integration
+[Field guide](DDN-guide)  / Architecture, distribution and integration
 
 # System context — C4-style
 

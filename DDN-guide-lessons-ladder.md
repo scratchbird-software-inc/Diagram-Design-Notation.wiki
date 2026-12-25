@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Processes, interactions and lifecycle
+![Ladder logic: Shows control logic as rungs, as used in factory controllers.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ladder-basic-1.svg)
 
-Processes, interactions and lifecycle
+[Field guide](DDN-guide)  / Processes, interactions and lifecycle
 
 # IEC 61131-3 ladder diagram / relay logic
 

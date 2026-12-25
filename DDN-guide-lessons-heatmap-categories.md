@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Matrices, tables and analysis panels
+![Colour grid: A grid where the colour of each square shows how big the number is.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/matrix-heatmap-1.svg)
 
-Matrices, tables and analysis panels
+[Field guide](DDN-guide)  / Matrices, tables and analysis panels
 
 # Categorical status matrix
 

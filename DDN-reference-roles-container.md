@@ -20,7 +20,7 @@ Place the definition in a view whose profile permits this role. Reuse a shared d
 
 ## Drawn in these profiles
 
-[`block.grid@1`](DDN-reference-profiles-block-grid-1) [`ddn@1`](DDN-reference-profiles-ddn-1)
+[`a3.sheet@1`](DDN-reference-profiles-a3-sheet-1) [`affinity.record@1`](DDN-reference-profiles-affinity-record-1) [`block.grid@1`](DDN-reference-profiles-block-grid-1) [`brain.record@1`](DDN-reference-profiles-brain-record-1) [`dd.diamond@1`](DDN-reference-profiles-dd-diamond-1) [`ddn@1`](DDN-reference-profiles-ddn-1) [`dmaic.project@1`](DDN-reference-profiles-dmaic-project-1) [`eightd.report@1`](DDN-reference-profiles-eightd-report-1) [`force.field@1`](DDN-reference-profiles-force-field-1) [`kanban.board@1`](DDN-reference-profiles-kanban-board-1) [`kano.model@1`](DDN-reference-profiles-kano-model-1) [`mvote.record@1`](DDN-reference-profiles-mvote-record-1) [`ngt.record@1`](DDN-reference-profiles-ngt-record-1) [`ooo.record@1`](DDN-reference-profiles-ooo-record-1) [`pdca.cycle@1`](DDN-reference-profiles-pdca-cycle-1) [`resource.load@1`](DDN-reference-profiles-resource-load-1) [`scen.board@1`](DDN-reference-profiles-scen-board-1) [`sipoc.table@1`](DDN-reference-profiles-sipoc-table-1) [`smap.map@1`](DDN-reference-profiles-smap-map-1) [`tm.model@1`](DDN-reference-profiles-tm-model-1)
 
 ## Also accepted as context or data in
 
@@ -58,7 +58,7 @@ Standard presentation values
 
 Registered metadata fields
 
-`x_activation, x_category, x_chen, x_diagram, x_duration, x_grid, x_hmscref, x_icon, x_instance, x_invariant, x_record, x_requirement, x_sets, x_states, x_subdiagram, x_timeconstraint`
+`x_a3, x_activation, x_affinity, x_brain, x_category, x_chen, x_dd, x_diagram, x_dmaic, x_duration, x_eightd, x_force, x_grid, x_hmscref, x_icon, x_instance, x_invariant, x_kanban, x_kano, x_load, x_mvote, x_ngt, x_ooo, x_pdca, x_record, x_requirement, x_scen, x_sets, x_sipoc, x_smap, x_states, x_subdiagram, x_timeconstraint, x_tm`
 
 [Search properties for this role](DDN-reference-properties)
 

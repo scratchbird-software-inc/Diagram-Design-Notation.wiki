@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Requirements, governance and enterprise review
+![Free-form diagram: Boxes and lines you place yourself, for anything the other types do not cover.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/ddn-1.svg)
 
-Requirements, governance and enterprise review
+[Field guide](DDN-guide)  / Requirements, governance and enterprise review
 
 # Balanced process contract
 

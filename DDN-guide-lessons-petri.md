@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Petri net: Shows how tokens move between places, to study what can happen.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/petri-basic-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # Petri net
 

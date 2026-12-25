@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
+![Work breakdown: Splits a big job into smaller pieces of work.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/wbs-tree-1.svg)
 
-Hierarchies, maps and symbol libraries
+[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
 
 # Work breakdown structure
 

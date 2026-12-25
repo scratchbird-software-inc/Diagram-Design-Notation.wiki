@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
+![Shaded map: Colours each region of a map by its value.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/geo-choropleth-1.svg)
 
-Hierarchies, maps and symbol libraries
+[Field guide](DDN-guide)  / Hierarchies, maps and symbol libraries
 
 # Geo choropleth
 

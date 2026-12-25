@@ -4,7 +4,7 @@ Rendering specification
 
 # Rendering conformance set
 
-630 small DDN files, the scene the reference code draws from each, and the width of every measured string in Inter.
+1856 small DDN files, the scene the reference code draws from each, and the width of every measured string in Inter.
 
 **Status: first cut, written for the owner's review.** It lets a program that draws DDN prove that it draws what the reference code draws. The reference code is the standard viewer's presentation package; the rules are in `standard/presentation/` ([`rendering-foundations.md`](DDN-standard-rendering-foundations)  and the chapters that follow it).
 
@@ -17,7 +17,7 @@ Rendering specification
 | `widths.json` | the width of every string the cases ask to measure, in Inter |
 | `cases.json`, `index.md` | the list of cases: what each shows and which rule it exercises |
 
-There are 630 cases: the first 100 (cases 001 to 100) are text on a card, the 13 named shapes and their variants, tables, role glyphs, connector routing (straight, offset, around an obstacle, pairs, fans, crossings, a diamond, curved, authored waypoints and sides), connector labels, arrowheads, the layout algorithms and group titles; cases 101 to 112 are sequence diagrams ([`rendering-sequence.md`](DDN-standard-rendering-sequence) ) and cases 113 to 120 are timing diagrams ([`rendering-timing.md`](DDN-standard-rendering-timing) ) cases 121 to 131 are railroad syntax diagrams ([`rendering-railroad.md`](DDN-standard-rendering-railroad) ) cases 132 to 139 are Chen diagrams ([`rendering-chen.md`](DDN-standard-rendering-chen) ) cases 140 to 147 are fishbone diagrams ([`rendering-fishbone.md`](DDN-standard-rendering-fishbone) ), cases 148 to 154 are tree profiles and cases 155 to 160 are event models ([`rendering-trees.md`](DDN-standard-rendering-trees) ); case 161 is a timing duration span and case 162 a long group title cut with an ellipsis, both added later. Cases 163 to 179 are mind maps ([`rendering-mindmap.md`](DDN-standard-rendering-mindmap) ) and cases 180 to 186 are rack elevations ([`rendering-rack.md`](DDN-standard-rendering-rack) ). Cases 187 to 208 are bar charts ([`rendering-chart-common.md`](DDN-standard-rendering-chart-common) , [`rendering-chart-bar.md`](DDN-standard-rendering-chart-bar) ). Cases 209 to 226 are line, area and point charts, trends and layers ([`rendering-chart-line.md`](DDN-standard-rendering-chart-line) ). Cases 227 to 249 are pie, donut, funnel and gauge charts ([`rendering-chart-pie.md`](DDN-standard-rendering-chart-pie) ). Cases 250 to 265 are radar, parallel-coordinate and candlestick charts ([`rendering-chart-radar.md`](DDN-standard-rendering-chart-radar) ). Cases 266 to 282 are histogram, Pareto and waterfall charts ([`rendering-chart-quality.md`](DDN-standard-rendering-chart-quality) ). Cases 283 to 305 are sample charts: the histogram, density, Q–Q and quantile dots ([`rendering-chart-samples.md`](DDN-standard-rendering-chart-samples) ); cases 306 to 319 are distribution charts: box, violin, dot plot and beeswarm ([`rendering-chart-distributions.md`](DDN-standard-rendering-chart-distributions) ); cases 320 to 340 are hierarchy charts: treemap, trees, sunburst, circle packing and packed bubbles ([`rendering-chart-hierarchy.md`](DDN-standard-rendering-chart-hierarchy) ); cases 341 to 352 are link charts: Sankey, arc, force and edge bundle ([`rendering-chart-links.md`](DDN-standard-rendering-chart-links) ); cases 353 to 370 are dense charts: heatmap, density heatmap, calendar and word cloud ([`rendering-chart-dense.md`](DDN-standard-rendering-chart-dense) ); cases 371 to 374 are added by the chart review of 2026-12-10 (a candlestick unit title, rounded Pareto names, and the zero line of a waterfall and of a line); cases 375 to 377 belong to part B of the review (an error interval on a grouped bar, a one-slice donut, a one-group sunburst); cases 378 to 383 belong to part C (a violin group of one value, packings of a zero weight, a heatmap and a calendar that fail with a message, a word cloud with omitted words); cases 384 to 386 are gauge bands ([`rendering-chart-pie.md`](DDN-standard-rendering-chart-pie) , section 6). Cases 387 to 398 are extruded charts ([`rendering-chart-extruded.md`](DDN-standard-rendering-chart-extruded) ): bars with a default, a declared and a per-bar depth, negative and grouped bars, areas, a pie, a donut, a treemap, a depth of 0 and a depth that is not allowed. Cases 399 to 438 are matrices ([`rendering-matrices.md`](DDN-standard-rendering-matrices) ): RACI, CRUD, relationships, the heatmap with its scales, the strategy matrices and the story map. Cases 439 to 464 are timelines ([`rendering-timelines.md`](DDN-standard-rendering-timelines) ): bars, milestones, time zones, the fiscal and business calendars, dependencies and errors. Cases 465 to 499 are maps ([`rendering-maps.md`](DDN-standard-rendering-maps) ): outlines in each projection, the graticule, the antimeridian and the horizon, plans in plain coordinates, choropleths, symbols and the errors. Cases 500 to 529 are panels and canvases ([`rendering-panels.md`](DDN-standard-rendering-panels) ): the grid, the six canvases, the pyramid, the Venn diagram, the journey map, a composed panel and the errors. Cases 530 to 558 are the grid settings ([`rendering-grid.md`](DDN-standard-rendering-grid) ): fixed, auto and fill columns, widths and maximums, wrapping, rows, padding, headers, fonts, alignment, stripes, borders, overrides and errors, and the five-forces canvas. Cases 559 to 584 put record tables and matrices on the grid ([`rendering-grid.md`](DDN-standard-rendering-grid) , sections 10 to 12): auto, fixed and filling columns, header and stripes, alignment, merged cells, the old column settings, overrides and errors. Cases 585 to 597 put the label column of a timeline on the grid ([`rendering-grid.md`](DDN-standard-rendering-grid) , section 13): wrapping, stripes, a header, fixed and capped widths, alignment, overrides and errors; the other timeline cases moved with the new layout of the label column. Cases 598 to 613 are the gantt chart ([`rendering-grid.md`](DDN-standard-rendering-grid) , section 14): the tree and its columns, collapsing, the shape and colour of the bars, weighted progress, milestones, a dependency to a hidden task, and the errors. Cases 614 to 624 are the gantt axis and routes: the weekly scale and its first day, its fallbacks, today, and elbow dependencies. Cases 625 to 630 are dark themes on drawn surfaces (`vision-aids.md`): a matrix, a table, a grid of panels and a canvas under a dark theme, a matrix under the high-contrast dark theme, and a pale colour the file chose. Each diagram family chapter adds its own cases.
+There are 1856 cases: the first 100 (cases 001 to 100) are text on a card, the 13 named shapes and their variants, tables, role glyphs, connector routing (straight, offset, around an obstacle, pairs, fans, crossings, a diamond, curved, authored waypoints and sides), connector labels, arrowheads, the layout algorithms and group titles; cases 101 to 112 are sequence diagrams ([`rendering-sequence.md`](DDN-standard-rendering-sequence) ) and cases 113 to 120 are timing diagrams ([`rendering-timing.md`](DDN-standard-rendering-timing) ) cases 121 to 131 are railroad syntax diagrams ([`rendering-railroad.md`](DDN-standard-rendering-railroad) ) cases 132 to 139 are Chen diagrams ([`rendering-chen.md`](DDN-standard-rendering-chen) ) cases 140 to 147 are fishbone diagrams ([`rendering-fishbone.md`](DDN-standard-rendering-fishbone) ), cases 148 to 154 are tree profiles and cases 155 to 160 are event models ([`rendering-trees.md`](DDN-standard-rendering-trees) ); case 161 is a timing duration span and case 162 a long group title cut with an ellipsis, both added later. Cases 163 to 179 are mind maps ([`rendering-mindmap.md`](DDN-standard-rendering-mindmap) ) and cases 180 to 186 are rack elevations ([`rendering-rack.md`](DDN-standard-rendering-rack) ). Cases 187 to 208 are bar charts ([`rendering-chart-common.md`](DDN-standard-rendering-chart-common) , [`rendering-chart-bar.md`](DDN-standard-rendering-chart-bar) ). Cases 209 to 226 are line, area and point charts, trends and layers ([`rendering-chart-line.md`](DDN-standard-rendering-chart-line) ). Cases 227 to 249 are pie, donut, funnel and gauge charts ([`rendering-chart-pie.md`](DDN-standard-rendering-chart-pie) ). Cases 250 to 265 are radar, parallel-coordinate and candlestick charts ([`rendering-chart-radar.md`](DDN-standard-rendering-chart-radar) ). Cases 266 to 282 are histogram, Pareto and waterfall charts ([`rendering-chart-quality.md`](DDN-standard-rendering-chart-quality) ). Cases 283 to 305 are sample charts: the histogram, density, Q–Q and quantile dots ([`rendering-chart-samples.md`](DDN-standard-rendering-chart-samples) ); cases 306 to 319 are distribution charts: box, violin, dot plot and beeswarm ([`rendering-chart-distributions.md`](DDN-standard-rendering-chart-distributions) ); cases 320 to 340 are hierarchy charts: treemap, trees, sunburst, circle packing and packed bubbles ([`rendering-chart-hierarchy.md`](DDN-standard-rendering-chart-hierarchy) ); cases 341 to 352 are link charts: Sankey, arc, force and edge bundle ([`rendering-chart-links.md`](DDN-standard-rendering-chart-links) ); cases 353 to 370 are dense charts: heatmap, density heatmap, calendar and word cloud ([`rendering-chart-dense.md`](DDN-standard-rendering-chart-dense) ); cases 371 to 374 are added by the chart review of 2026-12-10 (a candlestick unit title, rounded Pareto names, and the zero line of a waterfall and of a line); cases 375 to 377 belong to part B of the review (an error interval on a grouped bar, a one-slice donut, a one-group sunburst); cases 378 to 383 belong to part C (a violin group of one value, packings of a zero weight, a heatmap and a calendar that fail with a message, a word cloud with omitted words); cases 384 to 386 are gauge bands ([`rendering-chart-pie.md`](DDN-standard-rendering-chart-pie) , section 6). Cases 387 to 398 are extruded charts ([`rendering-chart-extruded.md`](DDN-standard-rendering-chart-extruded) ): bars with a default, a declared and a per-bar depth, negative and grouped bars, areas, a pie, a donut, a treemap, a depth of 0 and a depth that is not allowed. Cases 399 to 438 are matrices ([`rendering-matrices.md`](DDN-standard-rendering-matrices) ): RACI, CRUD, relationships, the heatmap with its scales, the strategy matrices and the story map. Cases 439 to 464 are timelines ([`rendering-timelines.md`](DDN-standard-rendering-timelines) ): bars, milestones, time zones, the fiscal and business calendars, dependencies and errors. Cases 465 to 499 are maps ([`rendering-maps.md`](DDN-standard-rendering-maps) ): outlines in each projection, the graticule, the antimeridian and the horizon, plans in plain coordinates, choropleths, symbols and the errors. Cases 500 to 529 are panels and canvases ([`rendering-panels.md`](DDN-standard-rendering-panels) ): the grid, the six canvases, the pyramid, the Venn diagram, the journey map, a composed panel and the errors. Cases 530 to 558 are the grid settings ([`rendering-grid.md`](DDN-standard-rendering-grid) ): fixed, auto and fill columns, widths and maximums, wrapping, rows, padding, headers, fonts, alignment, stripes, borders, overrides and errors, and the five-forces canvas. Cases 559 to 584 put record tables and matrices on the grid ([`rendering-grid.md`](DDN-standard-rendering-grid) , sections 10 to 12): auto, fixed and filling columns, header and stripes, alignment, merged cells, the old column settings, overrides and errors. Cases 585 to 597 put the label column of a timeline on the grid ([`rendering-grid.md`](DDN-standard-rendering-grid) , section 13): wrapping, stripes, a header, fixed and capped widths, alignment, overrides and errors; the other timeline cases moved with the new layout of the label column. Cases 598 to 613 are the gantt chart ([`rendering-grid.md`](DDN-standard-rendering-grid) , section 14): the tree and its columns, collapsing, the shape and colour of the bars, weighted progress, milestones, a dependency to a hidden task, and the errors. Cases 614 to 624 are the gantt axis and routes: the weekly scale and its first day, its fallbacks, today, and elbow dependencies. Cases 625 to 630 are dark themes on drawn surfaces (`vision-aids.md`): a matrix, a table, a grid of panels and a canvas under a dark theme, a matrix under the high-contrast dark theme, and a pale colour the file chose. Cases 631 to 638 are Kanban boards ([`rendering-kanban.md`](DDN-standard-rendering-kanban) ): three columns, a column over its limit and one at its limit, blocked cards, a card in no column, a done column with a long title, empty columns and a note. Cases 639 to 649 are flow metrics ([`rendering-flow-metrics.md`](DDN-standard-rendering-flow-metrics) ): a board of items in every status, no item finished, the oldest item, waiting items, a same-day item, a window start, an item after the cutoff, an item with an error in its dates, no cutoff, a long span and the night theme. Cases 650 to 663 are resource load ([`rendering-resource-load.md`](DDN-standard-rendering-resource-load) ): a team over five weeks, a load at capacity and one over it, assignments stacked in lanes, an assignment clipped to the range and one outside it, an error in the dates, day, week and month buckets, an assignment under no resource, a resource with no capacity, no range, a note and the night theme. Cases 664 to 676 are dataset lineage ([`rendering-lineage.md`](DDN-standard-rendering-lineage) ): a chain with version and owner, a diamond, the observed, declared and inferred lines, a link with a transform, day and source, a link with only a source and day, the connector title as caption, a link with no confidence, a cycle, a day that is not real, a dataset with no links and the night theme. Cases 677 to 692 are incident timelines ([`rendering-incident.md`](DDN-standard-rendering-incident) ): a small complete incident, an open one, each kind and each state, a rejected hypothesis, two entries at the same time, a runbook line, an entry out of order, a time that cannot be read, long titles, an entry with no kind, times with offsets, no header, no entries, a note and the night theme. Cases 693 to 706 are SIPOC tables ([`rendering-sipoc.md`](DDN-standard-rendering-sipoc) ): a full table, a process of two steps and one of nine, an empty column and a column no container names, the start and end captions, links between adjacent columns and a link that is not drawn, two containers for one column, long titles, columns written in another order, an entry in no column, a note and the night theme. Cases 707 to 722 are PDCA cycles ([`rendering-pdca.md`](DDN-standard-rendering-pdca) ): a complete loop, the PDSA variant, a Check entry that meets its target and one that does not, a target to stay under, a target or an observed value alone, an observed value that is not a number, an empty stage, a container with no stage, two containers for one stage, an entry in no stage, the three decision words and an unknown one, long titles, a note and the night theme. Cases 723 to 737 are DMAIC projects ([`rendering-dmaic.md`](DDN-standard-rendering-dmaic) ): a complete project with passed and open gates, a passed gate after an open one, a measure with its baseline, target and unit, a baseline or a target alone, a target that is not a number, an empty phase, a container with no phase, two containers for one phase, a passed gate with nothing to review, the five kinds, an entry in no phase, long titles and gate notes, a note and the night theme. Cases 738 to 753 are eight disciplines reports ([`rendering-eight-disciplines.md`](DDN-standard-rendering-eight-disciplines) ): a complete report, the three statuses, the seven kinds, verified and unverified causes with the count, actions with no verified cause, a done fix with no validation, a later discipline done early, a report with no team member, an active discipline with no entries, a container with no discipline, two containers for one discipline, an unknown discipline, an entry in no discipline, long titles, a note and the night theme. Cases 754 to 769 are why-trees ([`rendering-five-whys.md`](DDN-standard-rendering-five-whys) ): a single chain, competing explanations, the three statuses, evidence and action nodes with notes and owners, a chain of seven levels, a supported why with no evidence, an action under an unsupported why, two problems, a loop, a node with two parents, a node with no parent, no problem, a status on evidence, long titles, a note and the night theme. Cases 770 to 788 are A3 problem-solving sheets ([`rendering-a3.md`](DDN-standard-rendering-a3) ): a complete sheet with a header, a header with owner and date, a sheet with no header, the four kinds, measures as written, a Target with no numeric target, countermeasures with no analysis, an action with no owner and the owner counts, a bad due date, a target that is not a number, a container with no section, two containers for one section, an unknown section, an entry in no section, empty sections, uneven section heights, long titles, a note and the night theme. Cases 789 to 806 are force-field diagrams ([`rendering-force-field.md`](DDN-standard-rendering-force-field) ): a balanced picture with scores on both sides, the five line weights, forces with no scores, scored and unscored forces mixed on one side, an uneven count, a force with no evidence, a score of 6 and a score of 2.5, no change, a container with no side, two containers for one side, an unknown side, a force on no side, an empty side, a goal, long titles, a note and the night theme. Cases 807 to 820 are interrelationship diagrams ([`rendering-interrelationship.md`](DDN-standard-rendering-interrelationship) ): five issues on the circle with the in and out badges, the smallest case of two issues, twelve issues, two opposite influences drawn as arcs, labelled influences, an issue with no influence, a self influence, a repeated influence, thirteen issues, one issue, long titles, a note on an issue, a note and the night theme. Cases 821 to 835 are process decision program charts ([`rendering-pdpc.md`](DDN-standard-rendering-pdpc) ): three steps with failures and countermeasures, the three feasible marks, a step with no failure, a failure with no countermeasure, a countermeasure linked straight to a step, a node with two parents, a cycle, two objectives, no objective, marks that are not read, an orphan, long titles, the smallest chart, a note and the night theme. Cases 836 to 850 are product backlogs ([`rendering-backlog.md`](DDN-standard-rendering-backlog) ): a plain backlog, sizes in two scales, the ready marks, a sprint with its goal, two sprints, the rank as the written position, an item selected that is not ready, no goal, no items, a bad ready word, a duplicate title, owner note and evidence, long text, a note and the night theme. Cases 851 to 865 are daily progress boards ([`rendering-daily.md`](DDN-standard-rendering-daily) ): a full board, links from impediments to work items, an empty column, no goal, no kind, an unknown kind, a status on work, a bad status, a bad link, an open impediment with no date, owners as written, long text, many cards, a note and the night theme. Cases 1803 to 1856 are the hand-drawn look ([`rendering-handdrawn.md`](DDN-standard-rendering-handdrawn) ), 26 cases each beside a twin without the look, plus two source cases: thirteen named shapes, a graph of ellipses with connectors, a table, a dense grid table, a bar chart, a matrix, a canvas, a record type, a Kanban board, a Gantt chart, an organisation chart, a mind map, a fishbone, a sequence diagram, a curved connector, two connectors that cross, a Chen diagram, map outlines, a pyramid, a Venn diagram, the night theme, the high-contrast dark theme, a panel that holds another view, a different seed, roughness 2 and roughness 0. Each is drawn twice from the same content, as `handplain-X` without the look and `hand-X` with it, so that the layout can be compared (the bounds, the text and `widths.json` are the same). Each diagram family chapter adds its own cases.
 
 ## How to use it
 
@@ -49,7 +49,7 @@ The cases are described in `tooling/website/conformance-cases.mjs`. Do not edit 
 
 ## Not covered yet
 
-Charts, matrices, timelines, maps, the profile views with regions and their own layouts, the visual look settings (hand-drawn, high contrast), and the export formats. The cases for them come with their chapters.
+Charts, matrices, timelines, maps, the profile views with regions and their own layouts, the visual look settings (hand-drawn, high contrast), and the export formats. The cases for them come with their chapters. (Annotation, 2026-12-23: this list is out of date; the hand-drawn look is covered by cases 1803 to 1856, the dark and high-contrast themes by the cases of section 44, and charts, matrices, timelines and maps by their chapters.)
 
 ## The cases
 
@@ -685,6 +685,1232 @@ Charts, matrices, timelines, maps, the profile views with regions and their own 
 | `628-dark-canvas` | A business model canvas under the night theme | vision-aids | 13 |
 | `629-dark-matrix-high-contrast` | A matrix under the high-contrast dark theme | rendering-grid §11 | 11 |
 | `630-dark-matrix-own-colour` | A pale cell colour the file chose follows the night theme | rendering-grid §11 | 11 |
+| `631-kanban-board` | A board of three columns: a start column, a column with a limit, a done column | rendering-kanban | 8 |
+| `632-kanban-over-limit` | A column over its limit draws its count in a warning pill | rendering-kanban | 5 |
+| `633-kanban-at-limit` | A column at its limit shows the limit without the warning | rendering-kanban | 4 |
+| `634-kanban-blocked` | A blocked card has a red stripe and the word blocked, with or without an owner and a size | rendering-kanban | 5 |
+| `635-kanban-no-column` | A card in no column is listed under the board | rendering-kanban | 5 |
+| `636-kanban-done` | A done column has a check mark; a long column title wraps | rendering-kanban | 5 |
+| `637-kanban-empty` | Columns with no cards keep the minimum height | rendering-kanban | 3 |
+| `638-kanban-note` | A note stands to the right of the board | rendering-kanban | 9 |
+| `639-flow-board` | A board of items that are done, in progress and waiting, with a class colour for each kind | rendering-flow-metrics | 9 |
+| `640-flow-none-finished` | No item finished: the average cycle time is n/a | rendering-flow-metrics | 6 |
+| `641-flow-oldest` | The oldest item in progress is named under its age; a long title wraps | rendering-flow-metrics | 6 |
+| `642-flow-waiting` | Items that have only arrived are thin outlined stubs | rendering-flow-metrics | 6 |
+| `643-flow-same-day` | An item finished on the day it started has a cycle time of 0 and a bar 2 pixels wide | rendering-flow-metrics | 5 |
+| `644-flow-window` | A window start after some finishes leaves them out of the throughput and the average | rendering-flow-metrics | 9 |
+| `645-flow-after-cutoff` | An item with a date after the cutoff is ignored and not drawn | rendering-flow-metrics | 5 |
+| `646-flow-error-no-start` | An item with a finish date and no start date is an error and has no bar | rendering-flow-metrics | 5 |
+| `647-flow-no-cutoff` | A view with no cutoff shows a message instead of the figures | rendering-flow-metrics | 4 |
+| `648-flow-many-days` | A long span: ticks are further apart | rendering-flow-metrics | 5 |
+| `649-flow-dark` | The flow picture under the night theme | rendering-flow-metrics | 9 |
+| `650-load-board` | A team of three over five weeks: loads within capacity, at capacity and over it | rendering-resource-load | 12 |
+| `651-load-at-capacity` | A load exactly at capacity is plain, not a warning | rendering-resource-load | 6 |
+| `652-load-over` | A load over capacity is a number in a red-outlined pill | rendering-resource-load | 6 |
+| `653-load-lanes` | Assignments that share a bucket are stacked in lanes; a lane is used again when it is free | rendering-resource-load | 8 |
+| `654-load-clipped` | An assignment past the range is clipped; one wholly outside is listed and not drawn | rendering-resource-load | 7 |
+| `655-load-error-dates` | An assignment that ends before it starts is an error; it is listed and counts nowhere | rendering-resource-load | 6 |
+| `656-load-day` | Day buckets | rendering-resource-load | 6 |
+| `657-load-week-start` | A week starts on Monday: Sunday 8 March and Monday 9 March are in different weeks | rendering-resource-load | 6 |
+| `658-load-month` | Month buckets, with capacity as a percentage | rendering-resource-load | 6 |
+| `659-load-no-resource` | An assignment under no resource is an error and is listed | rendering-resource-load | 6 |
+| `660-load-no-capacity` | A resource with no capacity is an error; it is drawn with its loads and is never over capacity | rendering-resource-load | 5 |
+| `661-load-empty` | No assignments and no range: a line says what to add | rendering-resource-load | 3 |
+| `662-load-note` | A note stands to the right of the picture | rendering-resource-load | 13 |
+| `663-load-dark` | The load picture under the night theme | rendering-resource-load | 12 |
+| `664-lineage-chain` | A chain from a source through a derived dataset to an output, with version and owner | rendering-lineage | 7 |
+| `665-lineage-diamond` | Two sources flowing into one dataset | rendering-lineage | 9 |
+| `666-lineage-observed` | An arrow whose link is observed: a solid line | rendering-lineage | 5 |
+| `667-lineage-declared` | An arrow whose link is declared: a dashed line | rendering-lineage | 5 |
+| `668-lineage-inferred` | An arrow whose link is inferred: a dotted line | rendering-lineage | 5 |
+| `669-lineage-detail` | A link with a transform, the day it was recorded and where the claim comes from | rendering-lineage | 5 |
+| `670-lineage-source-only` | A link with a source and a day but no transform: the small text stands alone | rendering-lineage | 5 |
+| `671-lineage-title-fallback` | With no transform, the connector's own title is the caption | rendering-lineage | 5 |
+| `672-lineage-no-confidence` | A link with no confidence: its own line, and a fourth entry in the key | rendering-lineage | 7 |
+| `673-lineage-cycle` | Datasets derived from one another are an error; they stay together in one column | rendering-lineage | 8 |
+| `674-lineage-error-date` | A day that is not a real day is an error; the text is drawn as written | rendering-lineage | 5 |
+| `675-lineage-orphan` | A dataset with no links is drawn alone, in the first column | rendering-lineage | 8 |
+| `676-lineage-dark` | The lineage picture under the night theme | rendering-lineage | 7 |
+| `677-incident-complete` | A small complete incident: header, summary with both spans, entries in time order | rendering-incident | 9 |
+| `678-incident-open` | An open incident with no mitigated or resolved entry: both spans are n/a | rendering-incident | 7 |
+| `679-incident-kinds` | Each kind has its own badge | rendering-incident | 9 |
+| `680-incident-states` | Each state: open is an empty circle, done and confirmed a filled one, rejected a crossed one | rendering-incident | 9 |
+| `681-incident-rejected` | A rejected hypothesis: its title is struck through and its marker is a crossed circle | rendering-incident | 5 |
+| `682-incident-same-time` | Two entries at the same time keep the order written; an entry written first but later in time moves down | rendering-incident | 7 |
+| `683-incident-runbook` | A runbook is a small line of text, never a link | rendering-incident | 5 |
+| `684-incident-out-of-order` | A mitigated entry earlier than detected is a warning; the span is n/a | rendering-incident | 5 |
+| `685-incident-error-time` | A time that cannot be read is an error; the entry is drawn last, with an empty red dot on the rail | rendering-incident | 6 |
+| `686-incident-long-titles` | Long titles wrap at spaces; the row grows with them | rendering-incident | 6 |
+| `687-incident-no-kind` | An entry with no kind has a dashed grey badge: a warning while drafting, an error in a review | rendering-incident | 6 |
+| `688-incident-offsets` | Times with offsets are shown as written and ordered by the instant they name | rendering-incident | 6 |
+| `689-incident-no-header` | No header options: the summary strip comes first | rendering-incident | 3 |
+| `690-incident-empty` | No entries, only a note: the summary shows zeros and a line says what to add | rendering-incident | 4 |
+| `691-incident-note` | A note stands to the right of the picture | rendering-incident | 7 |
+| `692-incident-dark` | The incident timeline under the night theme | rendering-incident | 9 |
+| `693-sipoc-full` | A full SIPOC: five columns, notes under two entries, a four-step process | rendering-sipoc | 16 |
+| `694-sipoc-steps-two` | A process of two steps is a warning: the chain is drawn as written | rendering-sipoc | 14 |
+| `695-sipoc-steps-nine` | A process of nine steps is a warning: the chain is drawn as written | rendering-sipoc | 21 |
+| `696-sipoc-empty-column` | A column with no entries shows a dashed box saying None written | rendering-sipoc | 13 |
+| `697-sipoc-no-container` | A column that no container names is drawn empty | rendering-sipoc | 15 |
+| `698-sipoc-captions` | The captions above and below the chain come from starts_when and ends_when; long ones wrap | rendering-sipoc | 18 |
+| `699-sipoc-links` | Links join entries of adjacent columns: a thin line across the gap | rendering-sipoc | 20 |
+| `700-sipoc-link-far` | A link between columns that are not neighbours is a warning and is not drawn | rendering-sipoc | 17 |
+| `701-sipoc-duplicate-column` | Two containers for the same column are an error; their entries are drawn together in the one column | rendering-sipoc | 18 |
+| `702-sipoc-long-titles` | Long titles and notes wrap at spaces; the box grows with them | rendering-sipoc | 13 |
+| `703-sipoc-written-order` | Containers written in any order are still drawn left to right in the fixed order | rendering-sipoc | 13 |
+| `704-sipoc-no-column` | An entry in no column is listed under the table | rendering-sipoc | 17 |
+| `705-sipoc-note` | A note stands to the right of the picture | rendering-sipoc | 17 |
+| `706-sipoc-dark` | The SIPOC table under the night theme | rendering-sipoc | 18 |
+| `707-pdca-full` | A complete PDCA loop: four stages, four arrows, a met and a not met mark, a decision | rendering-pdca | 16 |
+| `708-pdca-pdsa` | The PDSA variant titles the third stage Study | rendering-pdca | 16 |
+| `709-pdca-met` | A Check entry whose observed number reaches its target is marked met | rendering-pdca | 13 |
+| `710-pdca-not-met` | A Check entry whose observed number falls short of its target is marked not met | rendering-pdca | 13 |
+| `711-pdca-lower` | With direction lower, an observed number at or below the target is met; equal is met | rendering-pdca | 15 |
+| `712-pdca-target-only` | A target without an observed value, or the other way round, is a warning; no mark is drawn | rendering-pdca | 14 |
+| `713-pdca-error-number` | An observed value that is not a number is an error; the text is not drawn and no mark is shown | rendering-pdca | 13 |
+| `714-pdca-empty-stage` | A stage with a container but no entries shows a dashed box saying None written | rendering-pdca | 15 |
+| `715-pdca-no-stage` | A container with no stage is an error in a review; it is listed under the picture and its stage is drawn empty | rendering-pdca | 18 |
+| `716-pdca-duplicate-stage` | Two containers for the same stage are an error; their entries are drawn together in the one stage | rendering-pdca | 18 |
+| `717-pdca-unplaced` | An entry in no stage is listed under the picture | rendering-pdca | 17 |
+| `718-pdca-decisions` | The three decision words, each as a small pill | rendering-pdca | 18 |
+| `719-pdca-decision-unknown` | A decision that is not adopt, adapt or abandon is a warning; the word is drawn as written in a dashed pill | rendering-pdca | 16 |
+| `720-pdca-long-titles` | Long titles, notes and measures wrap at spaces; the boxes and the rows grow with them | rendering-pdca | 13 |
+| `721-pdca-note` | A note stands to the right of the picture | rendering-pdca | 17 |
+| `722-pdca-dark` | The PDCA cycle under the night theme | rendering-pdca | 16 |
+| `723-dmaic-full` | A complete DMAIC project: five chevrons, three passed gates and one open gate, entries with kind badges, two measures and two evidence marks | rendering-dmaic | 20 |
+| `724-dmaic-gates` | A passed gate is a filled tick, an open gate an outlined circle; the note stands under each | rendering-dmaic | 20 |
+| `725-dmaic-order` | A passed gate after an open one is a warning; both are drawn as written | rendering-dmaic | 20 |
+| `726-dmaic-measure` | A measure shows its baseline and target as written, with the unit after them: 12.5 -> 8 min | rendering-dmaic | 17 |
+| `727-dmaic-measure-one` | A baseline alone or a target alone is shown with its word; a unit with no number is not drawn; other kinds ignore the numbers | rendering-dmaic | 17 |
+| `728-dmaic-error-number` | A target that is not a number is an error; the number is not drawn | rendering-dmaic | 20 |
+| `729-dmaic-empty-phase` | A phase with a container but no entries shows a dashed box saying None written | rendering-dmaic | 19 |
+| `730-dmaic-no-phase` | A container with no phase is an error in a review; it is listed under the picture and its phase is drawn empty | rendering-dmaic | 22 |
+| `731-dmaic-duplicate-phase` | Two containers for the same phase are an error; their entries are drawn together in the one phase | rendering-dmaic | 22 |
+| `732-dmaic-no-evidence` | A passed gate on a phase with no evidence or artifact entry is a warning | rendering-dmaic | 19 |
+| `733-dmaic-kinds` | The five kinds, each a small word badge; evidence also has a small magnifier; an entry with no kind has no badge | rendering-dmaic | 20 |
+| `734-dmaic-unplaced` | An entry in no phase is listed under the picture | rendering-dmaic | 21 |
+| `735-dmaic-long-titles` | Long titles, notes, measures and gate notes wrap at spaces; the columns grow with the tallest phase and the gate note grows down the gap | rendering-dmaic | 15 |
+| `736-dmaic-note` | A note stands to the right of the picture | rendering-dmaic | 21 |
+| `737-dmaic-dark` | The DMAIC project under the night theme | rendering-dmaic | 20 |
+| `738-eightd-full` | A complete eight disciplines report: two rows of four panels, three done, two active, three open, a verified and an unverified cause | rendering-eight-disciplines | 20 |
+| `739-eightd-status` | The three statuses: open is an outlined circle, active a half-filled circle, done a filled circle with a tick | rendering-eight-disciplines | 18 |
+| `740-eightd-kinds` | The seven kinds, each a small word badge; an entry with no kind has no badge; a note and an owner are drawn under the title | rendering-eight-disciplines | 25 |
+| `741-eightd-causes` | In D4 the count says how many causes are verified: a verified cause has a filled tick, an unverified or unmarked cause an outlined circle; verified on another kind is not drawn | rendering-eight-disciplines | 21 |
+| `742-eightd-cause-warning` | Corrective actions with no verified cause are a warning; both are drawn as written | rendering-eight-disciplines | 20 |
+| `743-eightd-validation` | D6 done with no validation entry is a warning: completing the form does not prove the fix worked | rendering-eight-disciplines | 20 |
+| `744-eightd-order` | A later discipline done while an earlier one is not is a warning; both are drawn as written | rendering-eight-disciplines | 20 |
+| `745-eightd-no-member` | D1 with no entry of kind member is a warning | rendering-eight-disciplines | 20 |
+| `746-eightd-empty-active` | A discipline that is active with no entries is a warning and shows a dashed box saying None written | rendering-eight-disciplines | 20 |
+| `747-eightd-no-discipline` | A container with no discipline is an error in a review; it is listed under the picture and its panel is drawn empty | rendering-eight-disciplines | 22 |
+| `748-eightd-duplicate` | Two containers for the same discipline are an error; their entries are drawn together in the one panel | rendering-eight-disciplines | 22 |
+| `749-eightd-unknown` | A container that names a discipline that does not exist is an error; it is listed under the picture | rendering-eight-disciplines | 22 |
+| `750-eightd-unplaced` | An entry in no discipline is listed under the picture | rendering-eight-disciplines | 21 |
+| `751-eightd-long-titles` | Long titles, notes and owners wrap at spaces; both rows grow with the tallest panel in them | rendering-eight-disciplines | 18 |
+| `752-eightd-note` | A note stands to the right of the picture | rendering-eight-disciplines | 21 |
+| `753-eightd-dark` | The eight disciplines report under the night theme | rendering-eight-disciplines | 20 |
+| `754-whys-chain` | A single chain: the problem and four whys, each level numbered from 1 and the caption saying the deepest level is 4 | rendering-five-whys | 11 |
+| `755-whys-branch` | Competing explanations: a why with two or three answers branches, the parents centred on their children | rendering-five-whys | 15 |
+| `756-whys-status` | The three statuses: proposed is an outlined circle, supported a filled circle with a tick, rejected a circle with a cross and a struck title | rendering-five-whys | 11 |
+| `757-whys-kinds` | Evidence is a small box with a document mark, an action a box with an arrow mark and its owner; a note is drawn under the title of any node | rendering-five-whys | 9 |
+| `758-whys-deep` | A chain of seven levels is allowed: the caption says 7 and there is no warning, because the tree has no fixed depth | rendering-five-whys | 17 |
+| `759-whys-no-evidence` | A supported why with no evidence under it is a warning; it is drawn as written | rendering-five-whys | 5 |
+| `760-whys-action-warning` | An action whose parent is not a supported why is a warning; it is drawn as written | rendering-five-whys | 7 |
+| `761-whys-two-problems` | Two nodes of kind problem are an error; both start a tree of their own | rendering-five-whys | 8 |
+| `762-whys-cycle` | Links that go round in a circle are an error; the nodes in the circle have no level | rendering-five-whys | 9 |
+| `763-whys-two-parents` | A node with two parents is an error; it is drawn under the first parent that reaches it and both links are drawn | rendering-five-whys | 10 |
+| `764-whys-no-parent` | A node other than the problem with no parent is a warning while drafting and an error in a review; it is drawn as a tree of its own | rendering-five-whys | 8 |
+| `765-whys-no-problem` | No node of kind problem is a warning while drafting and an error in a review; the whys are drawn and the levels are unknown | rendering-five-whys | 5 |
+| `766-whys-status-warning` | A status on a node that is not a why is a warning; it is not drawn | rendering-five-whys | 7 |
+| `767-whys-long-titles` | Long titles, notes and owners wrap at spaces; the rows grow with the tallest node | rendering-five-whys | 9 |
+| `768-whys-note` | A note stands to the right of the picture | rendering-five-whys | 12 |
+| `769-whys-dark` | The why-tree under the night theme | rendering-five-whys | 15 |
+| `770-a3-full` | A complete A3 sheet: a header strip, four sections in the left column, three in the right, each as high as its own content | rendering-a3 | 20 |
+| `771-a3-header` | The header strip shows the owner and the date as written, the owner at the left and the date at the right | rendering-a3 | 17 |
+| `772-a3-no-header` | With no owner and no date there is no header strip and the sections start higher | rendering-a3 | 19 |
+| `773-a3-kinds` | The four kinds, each a small word badge; an entry with no kind has no badge; a note, an owner and a due date are drawn under the title | rendering-a3 | 20 |
+| `774-a3-measure` | A measure is drawn as written: baseline and target with the unit, a baseline alone, a target alone; no arithmetic | rendering-a3 | 18 |
+| `775-a3-target-warning` | A Target section with no measure that has a numeric target is a warning; it is drawn as written | rendering-a3 | 20 |
+| `776-a3-analysis-warning` | Countermeasures with an empty Analysis section are a warning; the empty section shows None written | rendering-a3 | 19 |
+| `777-a3-owner-warning` | An action with no owner is a warning; the counts say 1 of 2 and 2 of 3 actions have an owner | rendering-a3 | 22 |
+| `778-a3-date-error` | A due date that is not a real date is an error; it is drawn as written | rendering-a3 | 20 |
+| `779-a3-number-error` | A target that is not a number is an error; it is drawn as written | rendering-a3 | 20 |
+| `780-a3-no-section` | A container with no section is an error in a review; it is listed under the sheet and its section is drawn empty | rendering-a3 | 22 |
+| `781-a3-duplicate` | Two containers for the same section are an error; their entries are drawn together in the one section | rendering-a3 | 22 |
+| `782-a3-unknown` | A container that names a section that does not exist is an error; it is listed under the sheet | rendering-a3 | 22 |
+| `783-a3-unplaced` | An entry in no section is listed under the sheet | rendering-a3 | 21 |
+| `784-a3-empty` | A section with no entries, and a section no container names, are warnings; each is drawn with a dashed box saying None written | rendering-a3 | 17 |
+| `785-a3-uneven` | Section heights follow their content: three entries in Background and Plan, one in the others, so the columns end at different heights | rendering-a3 | 21 |
+| `786-a3-long-titles` | Long titles, notes, owners and due dates wrap at spaces; each section grows with its content | rendering-a3 | 17 |
+| `787-a3-note` | A note stands to the right of the sheet | rendering-a3 | 21 |
+| `788-a3-dark` | The A3 sheet under the night theme | rendering-a3 | 20 |
+| `789-force-full` | A balanced picture: scored forces on both sides, each arrow drawn with the weight of its score, the counts under each heading | rendering-force-field | 14 |
+| `790-force-weights` | All five line weights: scores 1 to 5 on the driving side, and no score on the restraining side (drawn with the weight of score 1 and no badge) | rendering-force-field | 16 |
+| `791-force-unscored` | Forces with no scores: every arrow has the same thin weight and no force has a badge | rendering-force-field | 12 |
+| `792-force-mixed` | Some forces on a side have a score and some do not: a warning, since an unscored force looks weaker; the picture is drawn as written | rendering-force-field | 14 |
+| `793-force-uneven` | An uneven count: three driving forces and one restraining force; the counts say 3 forces and 1 force | rendering-force-field | 12 |
+| `794-force-no-evidence` | A force with no evidence text is a warning; it is drawn without an Evidence line | rendering-force-field | 14 |
+| `795-force-score-six` | A score of 6 is an error; the force is drawn with the weight of score 1 and no badge | rendering-force-field | 14 |
+| `796-force-score-decimal` | A score of 2.5 is an error; the force is drawn with the weight of score 1 and no badge | rendering-force-field | 14 |
+| `797-force-no-change` | No change option is a warning in a draft and an error in a review; the centre box says No change written | rendering-force-field | 14 |
+| `798-force-no-side` | A container with no side is an error in a review; it is listed under the picture and its side is drawn empty | rendering-force-field | 14 |
+| `799-force-duplicate-side` | Two containers for the driving side are an error; their forces are drawn together on the one side | rendering-force-field | 17 |
+| `800-force-unknown-side` | A container that names a side that does not exist is an error; it is listed under the picture | rendering-force-field | 16 |
+| `801-force-unplaced` | A force on no side is listed under the picture | rendering-force-field | 15 |
+| `802-force-empty` | A side with no forces is a warning; it shows a dashed box saying None written and the count 0 forces | rendering-force-field | 9 |
+| `803-force-goal` | The goal is drawn under the change, in the centre box | rendering-force-field | 14 |
+| `804-force-long-titles` | Long titles, notes and evidence wrap at spaces; each force box grows and the picture takes the height of the taller side | rendering-force-field | 8 |
+| `805-force-note` | A note stands to the right of the picture | rendering-force-field | 15 |
+| `806-force-dark` | The force field under the night theme | rendering-force-field | 14 |
+| `807-irel-five` | Five issues on the circle with seven influences: the first at the top, the others clockwise, and the badges out n and in m on every box | rendering-interrelationship | 14 |
+| `808-irel-two` | The smallest case: two issues, one above the other, and one influence | rendering-interrelationship | 5 |
+| `809-irel-twelve` | Twelve issues, the largest allowed with no warning: each influences the next one | rendering-interrelationship | 26 |
+| `810-irel-opposite` | Two issues that influence each other: two separate arcs, each bulging to the right of the way it goes, with a label each | rendering-interrelationship | 8 |
+| `811-irel-label` | A label is drawn on its arrow, in a small white box at the middle of the line | rendering-interrelationship | 11 |
+| `812-irel-orphan` | An issue with no influence at all is a warning; it is drawn with out 0 and in 0 | rendering-interrelationship | 11 |
+| `813-irel-self` | An influence from an issue to itself is an error; it is not drawn and not counted | rendering-interrelationship | 14 |
+| `814-irel-duplicate` | The same influence written twice is a warning; it is drawn once and counted once | rendering-interrelationship | 14 |
+| `815-irel-thirteen` | Thirteen issues are a warning, because the circle is hard to read; the picture is drawn as written | rendering-interrelationship | 28 |
+| `816-irel-one` | One issue is a warning; it is drawn in the middle with out 0 and in 0 | rendering-interrelationship | 3 |
+| `817-irel-long-titles` | Long titles and notes wrap at spaces; each box grows, and the radius follows the tallest box | rendering-interrelationship | 9 |
+| `818-irel-issue-note` | A note on an issue is drawn under its title; a note on an influence is not drawn | rendering-interrelationship | 7 |
+| `819-irel-note` | A note stands to the right of the picture | rendering-interrelationship | 15 |
+| `820-irel-dark` | The interrelationship diagram under the night theme | rendering-interrelationship | 14 |
+| `821-pdpc-three-steps` | An objective with three steps in a row, joined by sequence arrows; failures stacked under their step and countermeasures under their failure; the caption counts the nodes | rendering-pdpc | 29 |
+| `822-pdpc-feasible` | The three feasible marks on a countermeasure: a circle for yes, a cross for no, and nothing when it is absent | rendering-pdpc | 13 |
+| `823-pdpc-no-failures` | A step with no failure under it is not reported: the chart does not say the list is complete, and its count reads 0 | rendering-pdpc | 15 |
+| `824-pdpc-uncovered` | A failure with no countermeasure is a warning; it is drawn as written | rendering-pdpc | 17 |
+| `825-pdpc-straight` | A countermeasure linked straight to a step is an error; it stands in the extra column and its link is a dashed red line | rendering-pdpc | 15 |
+| `826-pdpc-two-parents` | A node with two parents is an error; it hangs under the first step and both links are drawn | rendering-pdpc | 16 |
+| `827-pdpc-cycle` | Links that go round in a circle are an error; the drawing still finishes | rendering-pdpc | 11 |
+| `828-pdpc-two-objectives` | Two objectives are an error; the first stands at the top and the second in the extra column | rendering-pdpc | 9 |
+| `829-pdpc-no-objective` | No objective is a warning while drafting and an error in a review; the steps are drawn in a row | rendering-pdpc | 7 |
+| `830-pdpc-feasible-warning` | A feasible mark on a step, or a word other than yes or no, is a warning; neither is drawn | rendering-pdpc | 9 |
+| `831-pdpc-orphan` | A node with no parent is a warning; it is drawn in the extra column, followed by what hangs under it | rendering-pdpc | 18 |
+| `832-pdpc-long-titles` | Long titles and notes wrap at spaces inside boxes of fixed width; each box grows, and the rows start below the tallest step | rendering-pdpc | 14 |
+| `833-pdpc-small` | The smallest chart: an objective and one step | rendering-pdpc | 5 |
+| `834-pdpc-note` | A note stands to the right of the picture | rendering-pdpc | 30 |
+| `835-pdpc-dark` | The process decision program chart under the night theme | rendering-pdpc | 29 |
+| `836-backlog-plain` | A plain backlog: a product goal and five items in priority order, numbered, with a size badge and a ready mark; one Backlog heading counts the items | rendering-backlog | 8 |
+| `837-backlog-scales` | Sizes are drawn as written, in any scale: story points on some items, T-shirt sizes on others, and a long size cut with an ellipsis | rendering-backlog | 9 |
+| `838-backlog-ready` | The ready mark: a tick for yes, an open circle for no, and nothing when it is absent | rendering-backlog | 6 |
+| `839-backlog-sprint` | Items selected into a sprint are drawn together under its name, with the sprint goal in the header; the items that are not selected follow under Backlog, and the rank numbers run on | rendering-backlog | 9 |
+| `840-backlog-two-sprints` | Two sprints: the groups follow the order the sprint names first appear, then Backlog; each heading counts its own items | rendering-backlog | 11 |
+| `841-backlog-rank-order` | The rank is the written position: an item written after an unselected one keeps its own number although it is drawn in the sprint group above | rendering-backlog | 8 |
+| `842-backlog-not-ready-selected` | An item selected into a sprint that is not ready is a warning: the ready mark is no, or absent; the picture is the same | rendering-backlog | 6 |
+| `843-backlog-no-goal` | No product goal is a warning while drafting and an error in a review; the band is dashed and says so | rendering-backlog | 5 |
+| `844-backlog-empty` | No items is a warning; a dashed box says so (the note stands to the right) | rendering-backlog | 4 |
+| `845-backlog-bad-ready` | A ready that is neither yes nor no is a warning; it draws no mark | rendering-backlog | 5 |
+| `846-backlog-duplicate` | Two items with the same title are a warning; both are drawn | rendering-backlog | 6 |
+| `847-backlog-details` | The owner, the refinement note and the evidence are drawn in small type under the title, in that order, as written | rendering-backlog | 6 |
+| `848-backlog-long-titles` | Long titles, notes, goals and sprint names wrap at spaces; each row grows with its lines and a long heading grows with its lines | rendering-backlog | 6 |
+| `849-backlog-note` | A note stands to the right of the picture | rendering-backlog | 9 |
+| `850-backlog-dark` | The product backlog under the night theme | rendering-backlog | 9 |
+| `851-daily-full` | A full board: the sprint goal and the day in the header, three work items, an open and a resolved impediment and two updates in their columns; the caption counts them | rendering-daily | 13 |
+| `852-daily-link` | Impediments linked to the work items they block: a plain line between each pair of cards; the lines run between the facing edges of the cards | rendering-daily | 16 |
+| `853-daily-empty-column` | An empty column is drawn and is not a diagnostic: no impediments today | rendering-daily | 9 |
+| `854-daily-no-goal` | No sprint goal is a warning while drafting and an error in a review; the band is dashed and says so | rendering-daily | 8 |
+| `855-daily-no-kind` | An entry with no kind is a warning while drafting and an error in a review; it stands in a dashed column Unsorted after the three, and the caption does not count it | rendering-daily | 10 |
+| `856-daily-unknown-kind` | A kind that is not work, impediment or update is an error; the entry stands in the column Unsorted | rendering-daily | 10 |
+| `857-daily-status-on-work` | A status on something that is not an impediment is a warning; it draws no mark | rendering-daily | 8 |
+| `858-daily-bad-status` | A status other than open or resolved is a warning; it draws no mark | rendering-daily | 9 |
+| `859-daily-bad-link` | A link that does not run from an impediment to a work item is an error; it is drawn dashed and red | rendering-daily | 11 |
+| `860-daily-stale` | An open impediment with no raised text is a warning; the card shows Open and no date | rendering-daily | 9 |
+| `861-daily-owners` | Owners, states and notes are drawn exactly as written, in small type under the title; nobody is assigned | rendering-daily | 9 |
+| `862-daily-long-titles` | Long titles, states, notes and a long goal wrap at spaces; each card grows with its lines and the columns are as tall as the tallest | rendering-daily | 9 |
+| `863-daily-many` | Many entries stack down their column with a gap of 8; the other columns stay as tall as the longest | rendering-daily | 14 |
+| `864-daily-note` | A note stands to the right of the picture | rendering-daily | 15 |
+| `865-daily-dark` | The daily progress inspection under the night theme | rendering-daily | 14 |
+| `866-review-full` | A full review: the sprint goal and the sprint label in the header, evidence, outcomes with evidence linked, feedback and changes with each status in their columns; the caption counts them | rendering-review | 18 |
+| `867-review-link` | Evidence linked to outcomes and feedback linked to changes: a plain line between each pair of cards, between the facing edges of the cards | rendering-review | 21 |
+| `868-review-empty-column` | An empty column is drawn and is not a diagnostic: no feedback was received | rendering-review | 11 |
+| `869-review-no-goal` | No sprint goal is a warning while drafting and an error in a review; the band is dashed and says so | rendering-review | 10 |
+| `870-review-no-kind` | An entry with no kind is a warning while drafting and an error in a review; it stands in a dashed column Unsorted after the four, and the caption does not count it | rendering-review | 11 |
+| `871-review-unknown-kind` | A kind that is not evidence, outcome, feedback or change is an error; the entry stands in the column Unsorted | rendering-review | 11 |
+| `872-review-status-on-feedback` | A status on something that is not a change is a warning; it is not drawn | rendering-review | 9 |
+| `873-review-bad-status` | A status other than proposed, accepted or declined is a warning; it is not drawn | rendering-review | 10 |
+| `874-review-bad-link` | A link between any other pair of kinds is an error; it is drawn dashed and red | rendering-review | 14 |
+| `875-review-no-evidence` | An outcome with no evidence linked to it is a warning: outcome claimed without linked evidence; the card is drawn as any other | rendering-review | 11 |
+| `876-review-sources` | Sources and notes are drawn exactly as written, in small type under the title; nothing says who attended | rendering-review | 10 |
+| `877-review-long-titles` | Long titles, sources, notes and a long goal wrap at spaces; each card grows with its lines and the columns are as tall as the tallest | rendering-review | 10 |
+| `878-review-many` | Many entries stack down their column with a gap of 8; the other columns stay as tall as the longest | rendering-review | 15 |
+| `879-review-note` | A note stands to the right of the picture | rendering-review | 19 |
+| `880-review-dark` | The sprint review sheet under the night theme | rendering-review | 19 |
+| `881-retro-full` | A full retrospective: the sprint label in the header, prompts, contributions linked to prompts and themes, themes linked to actions, actions with each status; the caption counts them | rendering-retro | 24 |
+| `882-retro-anonymous` | An author called anonymous is drawn as written and nothing more: no marker, no diagnostic | rendering-retro | 12 |
+| `883-retro-action-owner` | An action shows its status, owner and due text as written; the due text is never computed | rendering-retro | 14 |
+| `884-retro-no-owner` | An open action with no owner is a warning; the card is drawn as any other | rendering-retro | 14 |
+| `885-retro-done-no-followup` | A done action with no follow-up is a warning: claimed done without a recorded follow-up | rendering-retro | 14 |
+| `886-retro-done-followup` | A done action with a follow-up shows the follow-up text as written; there is no warning | rendering-retro | 14 |
+| `887-retro-theme-empty` | A theme with no contributions linked into it is a warning; the card is drawn as any other | rendering-retro | 13 |
+| `888-retro-bad-link` | A link in the wrong direction, or between another pair of kinds, is an error; it is drawn dashed and red | rendering-retro | 16 |
+| `889-retro-unknown-kind` | A kind that is not prompt, contribution, theme or action is an error; the entry stands in the column Unsorted | rendering-retro | 12 |
+| `890-retro-no-kind` | An entry with no kind is a warning while drafting and an error in a review; it stands in a dashed column Unsorted after the four, and the caption does not count it | rendering-retro | 12 |
+| `891-retro-bad-status` | A status other than open, done or dropped is a warning; it is not drawn | rendering-retro | 10 |
+| `892-retro-empty-column` | An empty column is drawn and is not a diagnostic: no themes were grouped yet | rendering-retro | 11 |
+| `893-retro-long-titles` | Long titles, authors, owners, follow-ups and notes wrap at spaces; each card grows with its lines and the columns are as tall as the tallest | rendering-retro | 11 |
+| `894-retro-many` | Many entries stack down their column with a gap of 8; the other columns stay as tall as the longest | rendering-retro | 15 |
+| `895-retro-note` | A note stands to the right of the picture | rendering-retro | 25 |
+| `896-retro-dark` | The retrospective board under the night theme | rendering-retro | 24 |
+| `897-dod-full` | A full sheet: the version and increment in the header, scope items, criteria with a ticked box, an open box and no mark, evidence with its source; the caption counts them | rendering-dod | 19 |
+| `898-dod-checked-evidence` | A criterion the author marked checked, with evidence linked to it: a ticked box and no warning | rendering-dod | 9 |
+| `899-dod-checked-no-evidence` | A criterion marked checked with no evidence linked to it is a warning, checked without recorded evidence; the card is drawn as any other | rendering-dod | 9 |
+| `900-dod-unchecked` | An open box for no and no mark when nothing was written; neither is a diagnostic | rendering-dod | 11 |
+| `901-dod-scope-links` | Scope items linked to the criteria they are checked against: plain lines from the Scope column to the Criteria column | rendering-dod | 15 |
+| `902-dod-bad-link` | A link in the wrong direction, or between another pair of kinds, is an error; it is drawn dashed and red | rendering-dod | 14 |
+| `903-dod-unknown-kind` | A kind that is not scope, criterion or evidence is an error; the entry stands in the column Unsorted | rendering-dod | 11 |
+| `904-dod-no-kind` | An entry with no kind is a warning while drafting and an error in a review; it stands in a dashed column Unsorted after the three, and the caption does not count it | rendering-dod | 11 |
+| `905-dod-bad-checked` | A checked that is not yes or no, or is written on something that is not a criterion, is a warning; it is not drawn | rendering-dod | 9 |
+| `906-dod-no-version` | A sheet with no version is a warning while drafting and an error in a review; the header says only Definition of Done | rendering-dod | 9 |
+| `907-dod-no-criteria` | A sheet with no criteria is a warning; the Criteria column says no entries were written | rendering-dod | 8 |
+| `908-dod-empty-column` | An empty column is drawn and is not a diagnostic: no evidence was written yet | rendering-dod | 10 |
+| `909-dod-source` | The source of evidence is drawn as written, a link or a test name, and is never followed | rendering-dod | 11 |
+| `910-dod-long-titles` | Long titles, sources and notes wrap at spaces; a criterion with a box wraps earlier to leave room for it; each card grows with its lines and the columns are as tall as the tallest | rendering-dod | 12 |
+| `911-dod-many` | Many entries stack down their column with a gap of 8; the other columns stay as tall as the longest | rendering-dod | 15 |
+| `912-dod-note` | A note stands to the right of the picture | rendering-dod | 20 |
+| `913-dod-dark` | The Definition of Done sheet under the night theme | rendering-dod | 19 |
+| `914-burndown-full` | A ten-day sprint with the remaining and the ideal series: the axis goes from 0 to 40 in steps of 10, the points and their numbers lie where the numbers say, the ideal line is dashed, the caption says 10 days | rendering-burndown | 16 |
+| `915-burndown-no-ideal` | A chart with no ideal series: one solid line, and the legend names only Remaining | rendering-burndown | 11 |
+| `916-burndown-one-day` | One day: one point in the middle of a plot 280 wide, no line, the caption says 1 day | rendering-burndown | 6 |
+| `917-burndown-goes-up` | The remaining numbers go up on day 3: drawn as written, no diagnostic | rendering-burndown | 10 |
+| `918-burndown-bad-remaining` | A remaining that is not a number is an error and the day is not plotted: the line has a gap and nothing is interpolated | rendering-burndown | 11 |
+| `919-burndown-negative` | A negative number is an error and is not plotted, whether it is a remaining or an ideal value | rendering-burndown | 10 |
+| `920-burndown-no-day` | A day with no label is a warning while drafting and an error in a review; it is still plotted and its slot has no label | rendering-burndown | 8 |
+| `921-burndown-empty` | A chart with no days is a warning: the empty plot says No days written and the caption says 0 days | rendering-burndown | 5 |
+| `922-burndown-duplicate` | Two days with the same label are a warning; both are plotted in the order written | rendering-burndown | 9 |
+| `923-burndown-partial-ideal` | Ideal values on some days only are a warning: the dashed line is drawn in runs and a single value is a short dash | rendering-burndown | 13 |
+| `924-burndown-future` | Days still to come have no remaining: they are not plotted, they are not an error, and their ideal values are still drawn | rendering-burndown | 12 |
+| `925-burndown-large` | Large numbers: the largest is 1234, so the step is 500 and the axis goes to 1500; the numbers are shown as written | rendering-burndown | 11 |
+| `926-burndown-zero` | Every number is zero: the step is 1 and the axis goes from 0 to 1; the points lie on the bottom line | rendering-burndown | 9 |
+| `927-burndown-decimal` | Small numbers: the largest is 0.3, so the step is 0.1 and the axis goes to 0.3; the tick labels are the numbers as written | rendering-burndown | 9 |
+| `928-burndown-unit` | A unit label is drawn as written above the vertical axis; with no sprint label the header row holds only the legend | rendering-burndown | 11 |
+| `929-burndown-long-labels` | A day label longer than its slot is cut with an ellipsis; the narrow slots of a long sprint do not overlap | rendering-burndown | 18 |
+| `930-burndown-note` | A note stands to the right of the picture | rendering-burndown | 12 |
+| `931-burndown-dark` | The burndown chart under the night theme | rendering-burndown | 16 |
+| `932-okr-full` | Two objectives with key results and initiatives: the period band above, the progress under each measured key result, the caption counts the nodes of each kind | rendering-okr | 19 |
+| `933-okr-small` | The smallest tree: one objective and one key result | rendering-okr | 6 |
+| `934-okr-progress-values` | Progress by the linear formula for a positive value (50%), no movement (0%), more than the target (150%) and a value that went the wrong way (-20%): nothing is clamped | rendering-okr | 12 |
+| `935-okr-rounding` | Rounding to a whole number, a half rounding up: 1 of 3 is 33%, 2 of 3 is 67%, 12.5 is 13% and -12.5 is -12% | rendering-okr | 12 |
+| `936-okr-decreasing` | A target below the start (errors reduced from 40 to 10): the same formula gives 50% at 25 errors | rendering-okr | 6 |
+| `937-okr-no-numbers` | A key result with no numbers draws no progress line and no numbers line, and says nothing about it | rendering-okr | 8 |
+| `938-okr-no-target` | A key result with no target is a warning (not measurable as written); the numbers it has are drawn and no progress line | rendering-okr | 6 |
+| `939-okr-target-equals-start` | A target equal to the start is an error: the formula would divide by zero, and no progress line is drawn | rendering-okr | 6 |
+| `940-okr-bad-number` | A current value that is not a number is an error: the numbers line leaves it out and no progress line is drawn | rendering-okr | 6 |
+| `941-okr-initiative-under-objective` | An initiative may hang directly under an objective: it stands in the stack in the order written, with its rail running to its own left edge | rendering-okr | 10 |
+| `942-okr-result-under-result` | A key result under a key result is an error; it stands in the extra column and its link is a dashed red line | rendering-okr | 8 |
+| `943-okr-two-parents` | A key result linked from two objectives is an error; it hangs under the first and both links are drawn | rendering-okr | 8 |
+| `944-okr-cycle` | Links that go round in a circle are an error; the drawing still finishes | rendering-okr | 11 |
+| `945-okr-no-owner` | An objective with no owner is a warning; nothing is drawn for the missing owner | rendering-okr | 6 |
+| `946-okr-orphan` | A key result and an initiative with no parent are warnings; they stand in the extra column, the initiative under its key result | rendering-okr | 9 |
+| `947-okr-no-period` | No review period is a warning while drafting and an error in a review; there is no band and the objectives start higher | rendering-okr | 11 |
+| `948-okr-unknown-kind` | A kind that is not objective, result or initiative is an error; the node is drawn as a key result | rendering-okr | 6 |
+| `949-okr-no-kind` | A node with no kind is a warning while drafting and an error in a review; it is drawn as a key result | rendering-okr | 6 |
+| `950-okr-long-titles` | Long titles, owners, notes and statuses wrap at spaces inside boxes of fixed width; every box grows to fit | rendering-okr | 8 |
+| `951-okr-note` | A note stands to the right of the picture | rendering-okr | 20 |
+| `952-okr-dark` | The OKR tree under the night theme | rendering-okr | 19 |
+| `953-smap-full` | Four perspectives with seven objectives and seven hypotheses: the bands in the order written, the fixed note under the title, a number badge on each arrow, the caption counts and the numbered list of the seven hypotheses | rendering-strategy-map | 35 |
+| `954-smap-small` | The smallest map: one perspective with one objective, no hypothesis and no warning about it | rendering-strategy-map | 5 |
+| `955-smap-wrap` | A perspective with six objectives: four in the first row, the fifth and sixth in a second row; every band is as wide as the widest | rendering-strategy-map | 21 |
+| `956-smap-directions` | A hypothesis may run up, down or sideways: upward (a daily task helps a result), downward (a result is believed to help a daily task) and sideways in one band; none is a warning | rendering-strategy-map | 17 |
+| `957-smap-text` | The text of a hypothesis: the belief with its strength as written (nothing computed or coloured), the strength alone, a very long text and a text between two close boxes; every one is drawn in full in the numbered list under the caption | rendering-strategy-map | 21 |
+| `958-smap-no-hypothesis` | A link with no hypothesis text is a warning while drafting and an error in a review, because a bare arrow could be read as proven; the arrow is drawn with its badge and the list line says (no hypothesis written) | rendering-strategy-map | 10 |
+| `959-smap-outside` | An objective inside no perspective is an error; it is drawn in a dashed band marked No perspective under the others, and its arrows are drawn | rendering-strategy-map | 10 |
+| `960-smap-self` | A hypothesis from an objective to itself is an error; it is not drawn and not counted | rendering-strategy-map | 9 |
+| `961-smap-duplicate` | The same hypothesis written twice in the same direction is a warning; it is drawn once and counted once | rendering-strategy-map | 9 |
+| `962-smap-opposite` | Two hypotheses between the same two objectives, one each way, are not an error: each is moved 6 to the right of the way it goes, so the two arrows run side by side | rendering-strategy-map | 13 |
+| `963-smap-empty` | A perspective with no objectives is a warning; its band is drawn at the least height with its label | rendering-strategy-map | 10 |
+| `964-smap-orphan` | An objective with no hypothesis in or out is a warning when there are two or more objectives; it is drawn like any other | rendering-strategy-map | 10 |
+| `965-smap-unknown-kind` | A kind that is not perspective or objective is an error; the element is drawn in its place all the same | rendering-strategy-map | 9 |
+| `966-smap-wrong-kind` | A kind that is known but in the wrong place is an error: an objective that says it is a perspective, and a perspective that says it is an objective | rendering-strategy-map | 9 |
+| `967-smap-no-kind` | A perspective or an objective with no kind is a warning while drafting and an error in a review; both are drawn as usual | rendering-strategy-map | 9 |
+| `968-smap-long-titles` | Long perspective names, titles, owners and notes wrap at spaces; the label column and the boxes keep their width, and every box in a row grows to the tallest | rendering-strategy-map | 14 |
+| `969-smap-note` | A note stands to the right of the picture | rendering-strategy-map | 36 |
+| `970-smap-dark` | The strategy map under the night theme | rendering-strategy-map | 35 |
+| `971-scen-full` | A baseline with three scenarios: shared assumption and measure rows, differences with plus, minus and zero signs, a row (Delivery) written in one scenario and not in the baseline, cells that are absent shown as a dash, and the caption counts | rendering-scenario | 66 |
+| `972-scen-baseline-only` | The smallest board: only a baseline with one assumption; no difference, no warning, and the caption counts no scenario | rendering-scenario | 7 |
+| `973-scen-one-scenario` | One scenario only: the baseline and one scenario side by side, with one assumption row and one measure row | rendering-scenario | 22 |
+| `974-scen-differences` | The difference is the scenario number minus the baseline number, with an explicit sign and at most four decimals with no trailing zeros: +0.2 (0.3 minus 0.1, not 0.19999999999999998), a difference too small to show (0.00004) is 0, +1.2654 (rounded to four decimals), -2.75, +0.5 and a zero difference is 0 with no sign | rendering-scenario | 45 |
+| `975-scen-unit-differs` | A measure with different units in different columns is a warning; the difference is still drawn but marked with a question mark, and a measure with the same unit is not marked | rendering-scenario | 20 |
+| `976-scen-not-number` | A measure value that is not a finite number is an error; it is drawn as written, with a dash for its difference | rendering-scenario | 20 |
+| `977-scen-no-baseline` | No baseline column is a warning while drafting and an error in a review; the columns are drawn and every difference is a dash | rendering-scenario | 22 |
+| `978-scen-two-baselines` | More than one baseline is a warning while drafting and an error in a review; the differences are taken from the first baseline and the second baseline shows none | rendering-scenario | 19 |
+| `979-scen-outside` | An entry that is in no column is an error; it is drawn in a dashed column marked No column after the others, and its text is not hidden | rendering-scenario | 15 |
+| `980-scen-nested` | A column inside another column is an error; both are drawn as columns, the inner one after the outer one, with the entries each holds | rendering-scenario | 15 |
+| `981-scen-unknown-kind` | A kind that is not known is an error: a column of kind plan has no tag, and an entry of kind forecast is drawn under Other entries with its text | rendering-scenario | 20 |
+| `982-scen-no-kind` | A column or an entry with no kind is a warning while drafting and an error in a review; both are drawn, the column with no tag and the entry under Other entries | rendering-scenario | 15 |
+| `983-scen-duplicate` | The same label twice in one column is a warning; the second one is drawn on a row of its own, lined up with the second occurrence of that label in the other columns | rendering-scenario | 25 |
+| `984-scen-no-narrative` | A scenario with no narrative is a warning; its narrative cell shows a dash | rendering-scenario | 15 |
+| `985-scen-no-change` | A scenario whose assumptions are all equal to the baseline's is a warning (nothing changed); it is drawn as written | rendering-scenario | 20 |
+| `986-scen-long-text` | Long narratives, long labels, long values, owners and notes wrap at spaces; the label column and the cells keep their width and every row grows to the tallest cell | rendering-scenario | 22 |
+| `987-scen-note` | A note stands to the right of the picture | rendering-scenario | 67 |
+| `988-scen-dark` | The scenario board under the night theme | rendering-scenario | 66 |
+| `989-dd-full` | All four phases with seven records and six arrows: the columns in the fixed order under the two diamonds, kind words and stripes, rounds, sources and notes on the cards, number badges on the arrows, the caption counts and the numbered list of the reasons | rendering-double-diamond | 32 |
+| `990-dd-small` | The smallest record: one phase with one record and no arrow; the other three phases are empty dashed columns labelled with their phase word, and nothing is warned about | rendering-double-diamond | 8 |
+| `991-dd-iteration` | An arrow that goes back to an earlier phase (arrow 3, from a concept to the problem) is iteration and is not a warning; it is drawn like any other, with its own badge and its line in the list | rendering-double-diamond | 19 |
+| `992-dd-skip` | An arrow that skips a phase (arrow 2, from research straight to a concept) is not a warning either | rendering-double-diamond | 16 |
+| `993-dd-missing-phase` | A phase that is not written (Develop) is drawn as an empty dashed column labelled with its phase word; the diamonds and the order do not change and nothing is warned about | rendering-double-diamond | 16 |
+| `994-dd-out-of-order` | Phases written in the order Deliver, Discover, Develop, Define are drawn in the fixed order Discover, Define, Develop, Deliver; the arrows are numbered in the order written | rendering-double-diamond | 20 |
+| `995-dd-phase-twice` | A phase written twice is an error; the first one is the column, the second one stands in a dashed extra column after the four with its own title and records | rendering-double-diamond | 13 |
+| `996-dd-unknown-phase` | A phase word that is not discover, define, develop or deliver is an error; the phase stands in a dashed extra column after the four with its own title and records, and the four stay empty | rendering-double-diamond | 9 |
+| `997-dd-outside` | A record inside no phase is an error; it is drawn in a dashed column marked No phase after the four, and its arrow is drawn | rendering-double-diamond | 13 |
+| `998-dd-rounds` | Rounds are shown on the cards as written and counted as different non-empty texts: the texts 1, 1 and round 2 are two rounds, and a card with no round counts for none | rendering-double-diamond | 20 |
+| `999-dd-no-why` | An arrow with no why text is a warning while drafting and an error in a review; it has its badge and no line in the list | rendering-double-diamond | 11 |
+| `1000-dd-self` | An arrow from a record to itself is an error; it is not drawn, not numbered and not counted | rendering-double-diamond | 12 |
+| `1001-dd-duplicate` | The same arrow written twice in the same direction is a warning; it is drawn, numbered and counted once | rendering-double-diamond | 12 |
+| `1002-dd-no-evidence` | A Deliver phase with records but no evidence record is a warning; it is drawn as written | rendering-double-diamond | 12 |
+| `1003-dd-orphan` | A record with no arrow in or out is a warning when there are two or more records; it is drawn like any other | rendering-double-diamond | 13 |
+| `1004-dd-unknown-kind` | A record kind that is not research, problem, concept or evidence is an error; the card is drawn with the kind word as written and a grey stripe | rendering-double-diamond | 12 |
+| `1005-dd-no-kind` | A phase or a record with no kind is a warning while drafting and an error in a review; the card has no kind line and a grey stripe | rendering-double-diamond | 12 |
+| `1006-dd-opposite` | Two arrows between the same two records, one each way, are not an error: each is moved 6 to the right of the way it goes, so the two run side by side, each with its own badge | rendering-double-diamond | 15 |
+| `1007-dd-crowded` | Many arrows leaving one card: a badge that would touch an earlier badge is moved 20 further along its arrow; every badge stays apart | rendering-double-diamond | 24 |
+| `1008-dd-long-text` | Long titles, sources, notes, rounds, phase titles and reasons wrap at spaces; the cards and the columns keep their width, every column grows to the longest, and the numbered list wraps and grows | rendering-double-diamond | 16 |
+| `1009-dd-note` | A note stands to the right of the picture | rendering-double-diamond | 33 |
+| `1010-dd-dark` | The Double Diamond under the night theme | rendering-double-diamond | 32 |
+| `1011-ost-full` | A tree of an outcome, four opportunities (one a sub-opportunity), four solutions, four assumptions and five tests with each status and result text; the caption counts each kind and the tests that are done | rendering-opportunity-tree | 37 |
+| `1012-ost-small` | The smallest tree: an outcome with one opportunity | rendering-opportunity-tree | 5 |
+| `1013-ost-marks` | Three opportunities: a customer one has a solid outline and the tag customer, an inferred one has a dashed outline and the tag inferred, and one with no evidence word has a solid outline and no tag | rendering-opportunity-tree | 9 |
+| `1014-ost-customer-no-source` | Customer evidence with no source is a warning; the tag is still drawn as the author wrote it | rendering-opportunity-tree | 5 |
+| `1015-ost-unknown-evidence` | An evidence word other than customer or inferred is a warning; no tag is drawn and the word is written out as an Evidence line | rendering-opportunity-tree | 5 |
+| `1016-ost-untested` | An assumption with no test is a warning; the picture is the same | rendering-opportunity-tree | 9 |
+| `1017-ost-status-on-solution` | A status written on a node that is not a test is a warning; it is still drawn | rendering-opportunity-tree | 7 |
+| `1018-ost-no-outcome` | A tree with no outcome is a warning while drafting and an error in a review; the opportunities stand in the top row | rendering-opportunity-tree | 4 |
+| `1019-ost-two-outcomes` | Two outcomes are a warning while drafting and an error in a review; each is the top of a tree of its own | rendering-opportunity-tree | 8 |
+| `1020-ost-wrong-parent` | A solution under the outcome is an error; the link is drawn as a dashed red line and the solution stands in the top row | rendering-opportunity-tree | 7 |
+| `1021-ost-two-parents` | A solution under two opportunities is an error; it hangs under the first and the second link is a dashed red line | rendering-opportunity-tree | 10 |
+| `1022-ost-cycle` | Opportunities linked in a circle are an error; the link that closes the circle is a dashed red line and the drawing still finishes | rendering-opportunity-tree | 8 |
+| `1023-ost-orphan` | A solution with no parent is a warning; it stands in the top row as a tree of its own, with its assumption under it | rendering-opportunity-tree | 10 |
+| `1024-ost-unknown-kind` | A kind that is not one of the five is an error; the node is drawn plain with no kind name; a node with no kind is the same, as a warning while drafting | rendering-opportunity-tree | 7 |
+| `1025-ost-long-text` | Long titles, owners, sources, notes and results wrap at spaces; every card keeps its width and grows, and a row is as tall as its tallest card | rendering-opportunity-tree | 11 |
+| `1026-ost-long-word` | A word wider than the space inside a card is never split: the card is made wide enough for it | rendering-opportunity-tree | 5 |
+| `1027-ost-many-siblings` | Eight opportunities under one outcome stand side by side, each cell as wide as the widest card; a parent is centred over its children | rendering-opportunity-tree | 19 |
+| `1028-ost-note` | A note stands to the right of the picture | rendering-opportunity-tree | 12 |
+| `1029-ost-dark` | The opportunity solution tree under the night theme | rendering-opportunity-tree | 37 |
+| `1030-impact-full` | A map of a goal with a measure, three actors, four impacts and five deliverables with each status word and evidence text; the caption counts each kind and the shipped deliverables | rendering-impact-map | 28 |
+| `1031-impact-small` | The smallest useful map: a goal with one actor and one impact | rendering-impact-map | 8 |
+| `1032-impact-shipped` | A shipped deliverable with evidence text and one without: the one without is a warning that says no evidence was recorded and does not say whether the impact was realised; the picture shows only the words the author wrote | rendering-impact-map | 12 |
+| `1033-impact-unknown-status` | A status word other than idea, planned, building or shipped is a warning; it is drawn as written and the deliverable is not counted as shipped | rendering-impact-map | 10 |
+| `1034-impact-status-on-actor` | A status written on a node that is not a deliverable is a warning; it is still drawn | rendering-impact-map | 10 |
+| `1035-impact-no-goal` | A map with no goal is a warning while drafting and an error in a review; the actors stand in the top row | rendering-impact-map | 5 |
+| `1036-impact-two-goals` | Two goals are a warning while drafting and an error in a review; each is the top of a map of its own | rendering-impact-map | 9 |
+| `1037-impact-empty` | An actor with no impact and an impact with no deliverable are warnings; the picture is the same | rendering-impact-map | 10 |
+| `1038-impact-wrong-parent` | A deliverable under an actor is an error; the link is drawn as a dashed red line and the deliverable stands in the top row | rendering-impact-map | 8 |
+| `1039-impact-two-parents` | A deliverable under two impacts is an error; it hangs under the first and the second link is a dashed red line | rendering-impact-map | 13 |
+| `1040-impact-cycle` | An actor and an impact linked in a circle are an error; the link that closes the circle is a dashed red line and the drawing still finishes | rendering-impact-map | 9 |
+| `1041-impact-orphan` | An impact with no parent is a warning; it stands in the top row as a map of its own, with its deliverable under it | rendering-impact-map | 9 |
+| `1042-impact-unknown-kind` | A kind that is not one of the four is an error; the node is drawn plain with no kind name; a node with no kind is the same, as a warning while drafting | rendering-impact-map | 8 |
+| `1043-impact-no-measure` | A goal with no measure is a warning; the picture shows no Measure line | rendering-impact-map | 6 |
+| `1044-impact-long-text` | Long titles, owners, measures, notes and evidence wrap at spaces; every card keeps its width and grows, and a row is as tall as its tallest card | rendering-impact-map | 10 |
+| `1045-impact-long-word` | A word wider than the space inside a card is never split: the card is made wide enough for it | rendering-impact-map | 6 |
+| `1046-impact-many-siblings` | Eight actors under one goal stand side by side, each cell as wide as the widest card; a parent is centred over its children | rendering-impact-map | 20 |
+| `1047-impact-note` | A note stands to the right of the picture | rendering-impact-map | 15 |
+| `1048-impact-dark` | The impact map under the night theme | rendering-impact-map | 28 |
+| `1049-exp-full` | A record of two hypotheses, each with a decision and its reason, with experiments that show their status and method, criteria and observations with date and source; the caption counts each kind | rendering-experiment | 22 |
+| `1050-exp-small` | The smallest useful record: a hypothesis with one experiment and one criterion | rendering-experiment | 7 |
+| `1051-exp-inconclusive` | A hypothesis the author marks inconclusive: the badge shows the word as written, in grey, with the reason beneath | rendering-experiment | 9 |
+| `1052-exp-no-decision` | A hypothesis with no decision is fine: no badge is drawn and there is no warning | rendering-experiment | 7 |
+| `1053-exp-no-observation` | A decision with no observation beneath its experiments is a warning that says it does not judge the decision; the picture shows only what the author wrote | rendering-experiment | 7 |
+| `1054-exp-no-reason` | A decision with no reason is a warning; the badge is drawn and no Reason line | rendering-experiment | 9 |
+| `1055-exp-bad-decision` | A decision word other than accept, reject or inconclusive is an error; the badge shows the word as written, in plain colours | rendering-experiment | 9 |
+| `1056-exp-decision-on-experiment` | A decision written on a node that is not a hypothesis is a warning; it is still drawn as a badge | rendering-experiment | 7 |
+| `1057-exp-no-criterion` | An experiment with no criterion is a warning; the picture is the same | rendering-experiment | 7 |
+| `1058-exp-no-experiment` | A hypothesis with no experiment is a warning; it stands alone at the top | rendering-experiment | 3 |
+| `1059-exp-status-on-hypothesis` | A status written on a node that is not an experiment is a warning; it is still drawn | rendering-experiment | 7 |
+| `1060-exp-unknown-status` | A status word other than planned, running or done is a warning; it is drawn as written | rendering-experiment | 7 |
+| `1061-exp-wrong-parent` | An observation under a hypothesis is an error; the link is drawn as a dashed red line and the observation stands in the top row | rendering-experiment | 5 |
+| `1062-exp-two-parents` | An observation under two experiments is an error; it hangs under the first and the second link is a dashed red line | rendering-experiment | 12 |
+| `1063-exp-cycle` | Two experiments linked in a circle are an error; the link that closes the circle is a dashed red line and the drawing still finishes | rendering-experiment | 9 |
+| `1064-exp-orphan` | An experiment with no parent is a warning; it stands in the top row as a tree of its own, with its criterion under it | rendering-experiment | 8 |
+| `1065-exp-unknown-kind` | A kind that is not one of the four is an error; the node is drawn plain with no kind name; a node with no kind is the same, as a warning while drafting | rendering-experiment | 7 |
+| `1066-exp-observation-details` | An observation shows its date and its source exactly as written; a date is never read or reformatted | rendering-experiment | 11 |
+| `1067-exp-long-text` | Long titles, owners, methods, reasons, dates and sources wrap at spaces; every card keeps its width and grows, and a row is as tall as its tallest card | rendering-experiment | 9 |
+| `1068-exp-long-word` | A word wider than the space inside a card is never split: the card is made wide enough for it | rendering-experiment | 5 |
+| `1069-exp-many-siblings` | Eight experiments under one hypothesis stand side by side, each cell as wide as the widest card; a parent is centred over its children | rendering-experiment | 19 |
+| `1070-exp-note` | A note stands to the right of the picture | rendering-experiment | 10 |
+| `1071-exp-dark` | The experiment record under the night theme | rendering-experiment | 22 |
+| `1072-brain-full` | A prompt and two rounds of ideas, with ideas outside any round first: contributors and notes in small type, a kept and two parked ideas (dashed), an anonymous contributor drawn as written, and the caption counts | rendering-brainstorm | 15 |
+| `1073-brain-small` | The smallest record: a prompt and two ideas outside any round, in one unlabelled block | rendering-brainstorm | 6 |
+| `1074-brain-rounds-only` | Two rounds and no idea outside them: no unlabelled block, each round a block with its heading and ideas | rendering-brainstorm | 8 |
+| `1075-brain-round-text` | Ideas outside every container with the same round text stand together under a heading made of that text, in the order of first appearance, after the unlabelled block; an idea with no round text is in the unlabelled block | rendering-brainstorm | 10 |
+| `1076-brain-round-text-ignored` | An idea inside a container ignores its own round text: it stands under the container heading and the other words are not drawn | rendering-brainstorm | 7 |
+| `1077-brain-anonymous` | The word anonymous is drawn as written, after From:, and is no guarantee of anonymity | rendering-brainstorm | 7 |
+| `1078-brain-details` | One card with a status, a contributor and a note: the status word at the top, the idea, then the contributor and the note in small type; a card is as tall as the tallest card of its row | rendering-brainstorm | 7 |
+| `1079-brain-unknown-status` | A status word other than kept or parked is a warning; it is drawn as written and the card has a plain outline | rendering-brainstorm | 7 |
+| `1080-brain-unknown-kind` | A kind other than idea on an object, or other than round on a container, is an error; both are still drawn as an idea and a round | rendering-brainstorm | 7 |
+| `1081-brain-no-prompt` | No prompt is a warning while drafting and an error in a review: no header band is drawn and the blocks start at the top | rendering-brainstorm | 5 |
+| `1082-brain-no-ideas` | A record with a prompt and no idea is a warning (and so is its one empty round): the header band, the round heading alone and the caption | rendering-brainstorm | 4 |
+| `1083-brain-empty-round` | A round with no idea is a warning: it is drawn as its heading alone, below the rounds that hold ideas | rendering-brainstorm | 7 |
+| `1084-brain-duplicate` | Two ideas with the same text, ignoring capitals and the spaces at the ends, are a warning on the later one; both are drawn | rendering-brainstorm | 7 |
+| `1085-brain-round-in-round` | A round inside a round is an error: the inner round is drawn as a round of its own after the others, with its own ideas | rendering-brainstorm | 7 |
+| `1086-brain-idea-in-idea` | An idea inside another idea is an error: the inner idea is drawn right after its holder, in the same block | rendering-brainstorm | 7 |
+| `1087-brain-long-idea` | A long idea wraps at spaces inside its card; the cards of its row grow to the same height | rendering-brainstorm | 7 |
+| `1088-brain-long-prompt` | A long prompt wraps at spaces inside the header band, which grows; the blocks start below it | rendering-brainstorm | 6 |
+| `1089-brain-long-word` | A word wider than the space inside a card is never split: every card, and so every block, is made wide enough for it | rendering-brainstorm | 6 |
+| `1090-brain-many-ideas` | Thirteen ideas in one round fill three full rows of four and a last row of one: the grid wraps left to right and the rows are stacked | rendering-brainstorm | 17 |
+| `1091-brain-note` | A note stands to the right of the picture | rendering-brainstorm | 7 |
+| `1092-brain-dark` | The brainstorm record under the night theme | rendering-brainstorm | 15 |
+| `1093-affinity-full` | Three groups with eight numbered notes: a group remark, contributors, notes tagged into other groups with the +m also count on the group named, two pins with their reasons, and the caption counts | rendering-affinity | 13 |
+| `1094-affinity-small` | The smallest record: one group with two notes, numbered #1 and #2 in the order written | rendering-affinity | 5 |
+| `1095-affinity-also` | A note annotated into another group: it stays in its own group with its own number, carries a tag with the other group name, and the other group counts it as +1 also | rendering-affinity | 7 |
+| `1096-affinity-also-match` | An also name is matched ignoring capitals and spaces at the ends, a name written twice counts once, and several names are separate tags; the tags are drawn as written | rendering-affinity | 8 |
+| `1097-affinity-pin` | A pin is a mark and the author's reason on the card; it is counted only in the caption, never as a vote, and a note without a pin has no mark | rendering-affinity | 5 |
+| `1098-affinity-also-unknown` | An also name that matches no group is a warning; the tag is still drawn as written and no group counts it | rendering-affinity | 5 |
+| `1099-affinity-also-own` | An also that names the own group of the note is an error; the tag is drawn as written and the group does not count it | rendering-affinity | 6 |
+| `1100-affinity-group-in-group` | A group inside a group is an error: the inner group is drawn as a group of its own after the others, with its own notes | rendering-affinity | 6 |
+| `1101-affinity-note-in-note` | A note inside another note is an error: the inner note is drawn right after its holder, in the same block, with its own number | rendering-affinity | 6 |
+| `1102-affinity-ungrouped` | Notes outside every group are drawn in a dashed Ungrouped block after the groups, with their original numbers (a warning in a draft, an error in a review); the Ungrouped block is not a group in the caption | rendering-affinity | 8 |
+| `1103-affinity-duplicate-group` | Two groups with the same title, ignoring capitals and spaces at the ends, are a warning on the later one; both are drawn | rendering-affinity | 6 |
+| `1104-affinity-duplicate-note` | Two notes with the same text in one group are a warning on the later one; both are drawn with their own numbers, and the same text in another group is no duplicate | rendering-affinity | 7 |
+| `1105-affinity-empty-group` | A group with no note is a warning: it is drawn as its heading and 0 notes, after the groups before it | rendering-affinity | 6 |
+| `1106-affinity-no-notes` | A view with one group and no note is a warning (and so is the empty group): the heading, 0 notes and the caption | rendering-affinity | 3 |
+| `1107-affinity-unknown-kind` | A kind other than group on a container, or other than note on an object, is an error; both are still drawn as a group and a note | rendering-affinity | 6 |
+| `1108-affinity-contributors` | Contributors are drawn as written under the note, From: and the name, in small type; a note without one has no line | rendering-affinity | 6 |
+| `1109-affinity-long-note` | A long note wraps at spaces inside its card, with a long contributor, pin reason and tag; the card grows and the block, and the blocks of its row, grow with it | rendering-affinity | 7 |
+| `1110-affinity-long-word` | A word wider than the space inside a card is never split: every card, and so every block, is made wide enough for it | rendering-affinity | 5 |
+| `1111-affinity-many-groups` | Six groups fill a row of four blocks and a second row of two: the grid wraps left to right, the blocks of a row are as tall as the tallest, and the numbers run on in the written order | rendering-affinity | 15 |
+| `1112-affinity-dark` | The affinity grouping record under the night theme | rendering-affinity | 13 |
+| `1113-ngt-full` | A question, a scale and participants, three private lists, four combined ideas numbered #1 to #4 with By lines, two clarifications and ranks from three participants: the table with the plain sums as totals (12, 9, 4 and 6.5, no ordering by total) and the caption counts | rendering-nominal-group | 27 |
+| `1114-ngt-small` | The smallest record: a question and two combined ideas written outside every list, no ranks, so only the round-robin list is drawn under its heading | rendering-nominal-group | 6 |
+| `1115-ngt-missing-cells` | An idea nobody ranked shows a dash in every cell and as its total; a participant who left one idea out (Ana ranked 2 of 3 ideas) is a warning and has a dash in that cell | rendering-nominal-group | 20 |
+| `1116-ngt-decimals` | Numbers are drawn with up to four decimals and the trailing zeros trimmed: 2.50 is 2.5, 3.14159 is 3.1416, 1e2 is 100, and the sum 0.1 + 0.2 is 0.3 and not 0.30000000000000004; negative numbers are summed as they are | rendering-nominal-group | 19 |
+| `1117-ngt-participant-partial` | A participant who ranks only some of the combined ideas is a warning (the message says Ben ranked only 1 of 2 ideas); the other cell shows a dash and the total counts what was written | rendering-nominal-group | 17 |
+| `1118-ngt-private-unmatched` | A combined idea whose text is in no private list is a warning (the text is matched ignoring capitals and the spaces at the ends: TEXT THEM matches); it is drawn like any other idea | rendering-nominal-group | 17 |
+| `1119-ngt-no-scale` | Ranks written with no ranking_scale are a warning while drafting and an error in a review: the band holds the question only and the table is drawn as usual | rendering-nominal-group | 17 |
+| `1120-ngt-ranks-unparsable` | A ranks part that does not read as a name, a colon and a number is an error: the parts that do read are drawn, the part that does not is left out of the table and the sum | rendering-nominal-group | 17 |
+| `1121-ngt-ranks-nonfinite` | A number that is not finite (1e999) is an error and is left out like a part that does not read; the others are drawn and summed | rendering-nominal-group | 17 |
+| `1122-ngt-ranks-twice` | The same participant named twice in one idea is a warning: both numbers are drawn in the cell joined with a plus sign and both are added to the total (3 + 4 makes 7 with Ben:2 giving 9) | rendering-nominal-group | 17 |
+| `1123-ngt-no-question` | No question is a warning while drafting and an error in a review: the band holds the scale and the participants and the phases start below it | rendering-nominal-group | 17 |
+| `1124-ngt-no-ideas` | A record with a question and private lists but no combined idea is a warning: the band, the private lists, the heading of the round-robin list and the caption | rendering-nominal-group | 8 |
+| `1125-ngt-unknown-kind` | A kind other than private on a container, or other than idea on an object, is an error; both are still drawn as a private list and an idea | rendering-nominal-group | 11 |
+| `1126-ngt-list-in-list` | A private list inside a private list is an error: the inner list is drawn as a list of its own after the others, with its own ideas | rendering-nominal-group | 13 |
+| `1127-ngt-idea-in-idea` | An idea inside another idea is an error: the inner idea is drawn right after its holder, in the same list, with the next number | rendering-nominal-group | 12 |
+| `1128-ngt-private-details` | A private idea that carries by, clarification or ranks draws them as written in small type under the idea; they are not added to any total and the ranks written there do not make a table column | rendering-nominal-group | 12 |
+| `1129-ngt-no-privates` | With no private list the first phase is left out: the round-robin list, the clarification and the ranking are drawn from the left and keep their phase numbers | rendering-nominal-group | 12 |
+| `1130-ngt-privates-only` | Private lists and combined ideas with no clarification and no ranks: only the phases 1 and 2 are drawn, the caption counts the participants named by the lists (two) and no idea is ranked | rendering-nominal-group | 13 |
+| `1131-ngt-long-text` | A long idea, a long By line, a long clarification, a long scale and a long question wrap at spaces; the card, the note and the table row grow to the tallest of the three and the band grows | rendering-nominal-group | 15 |
+| `1132-ngt-long-word` | A word wider than the space inside a card is never split: the private column, the card and the clarification note are made wide enough for it | rendering-nominal-group | 13 |
+| `1133-ngt-many-ideas` | Twelve combined ideas and four participants: the numbers #1 to #12 run in the order written, the table has four participant columns and the Total, and the rows stack top to bottom | rendering-nominal-group | 33 |
+| `1134-ngt-dark` | The nominal group technique record under the night theme | rendering-nominal-group | 27 |
+| `1135-mvote-full` | A question and an allowance, one round of six items and four ballots: the table with the plain sums as totals (9, 3, 3, 2, 1 and 2, no ordering by total), the votes used of each voter (5 each) and the caption counts | rendering-multivote | 16 |
+| `1136-mvote-two-rounds` | A first round of six items and a runoff round of three items with the same voters: each round is its own block under its heading, one under the other, and the caption counts two rounds, six items and four voters | rendering-multivote | 26 |
+| `1137-mvote-over-allowance` | A voter who used more than the allowance (6 votes against 5 votes each) is a warning: votes used exceeds the allowance written; the table is drawn as written and the votes used cell is not coloured | rendering-multivote | 11 |
+| `1138-mvote-no-allowance` | Ballots written with no allowance are a warning while drafting and an error in a review: the band holds the question only and the table is drawn as usual | rendering-multivote | 10 |
+| `1139-mvote-allowance-no-number` | An allowance text with no number is drawn as written and turns the over-allowance check off: a voter with 12 votes draws no warning | rendering-multivote | 9 |
+| `1140-mvote-unknown-item` | A vote for an item that is not in the round is an error: it is drawn as an extra row marked not in this round, counted in the totals and in the votes used | rendering-multivote | 12 |
+| `1141-mvote-votes-unparsable` | A votes part that does not read as a title, a colon and a number is an error: the parts that do read are drawn, the part that does not is drawn under the table as written and is in no sum | rendering-multivote | 10 |
+| `1142-mvote-nonfinite` | A number that is not finite (1e999) is an error and is left out like a part that does not read; it is drawn under the table | rendering-multivote | 9 |
+| `1143-mvote-negative` | A negative number is an error and is left out of the table and the sums; it is drawn under the table as written | rendering-multivote | 9 |
+| `1144-mvote-voter-twice` | The same voter on two ballots of one round is a warning (compared ignoring capitals): both ballots are drawn as two columns | rendering-multivote | 10 |
+| `1145-mvote-item-twice` | Two items with the same title in one round are a warning: both rows are drawn and the votes go to the first of them | rendering-multivote | 10 |
+| `1146-mvote-no-ballots` | A round with items and no ballot is a warning: the table has the Item and Total columns, every total is a dash and the votes used row has no voter | rendering-multivote | 8 |
+| `1147-mvote-no-items` | A round with ballots and no item is a warning: the header row, the voters and the votes used row are drawn and the caption counts no item | rendering-multivote | 8 |
+| `1148-mvote-no-question` | No question is a warning while drafting and an error in a review: the band holds the allowance only and the round starts below it | rendering-multivote | 10 |
+| `1149-mvote-unknown-kind` | A kind other than round on a container, or other than item or ballot on an object, is an error; all three are still drawn | rendering-multivote | 8 |
+| `1150-mvote-round-in-round` | A round inside a round is an error: the inner round is drawn as a block of its own after the outer one, with its own items | rendering-multivote | 13 |
+| `1151-mvote-object-in-object` | An object inside another object is an error: the inner object is drawn right after its holder, in the same round | rendering-multivote | 9 |
+| `1152-mvote-no-round` | Items and ballots written outside every container form one unnamed round: a block with no heading, and the caption counts one round | rendering-multivote | 10 |
+| `1153-mvote-no-voter` | A ballot with no voter uses its own title as the column header; a title that differs from the voter is drawn under the voter in small type; a ballot with no voter is not counted in the caption | rendering-multivote | 11 |
+| `1154-mvote-decimals` | Numbers are drawn with up to four decimals and the trailing zeros trimmed: 2.50 is 2.5, 3.14159 is 3.1416, 1e2 is 100, and the sum 0.1 + 0.2 is 0.3; the same item twice in one ballot shows both numbers joined with a plus sign | rendering-multivote | 11 |
+| `1155-mvote-long-text` | A long item, a long voter name, a long round name, a long allowance and a long question wrap at spaces; the item column, the rows, the header and the band grow | rendering-multivote | 10 |
+| `1156-mvote-long-word` | A word wider than the space is never split: the item column and the voter column are made wide enough for it | rendering-multivote | 9 |
+| `1157-mvote-many` | Twelve items and eight voters: the rows stack top to bottom, the table has eight ballot columns and the Total, and the votes used row sums each column | rendering-multivote | 26 |
+| `1158-mvote-dark` | The multivoting record under the night theme | rendering-multivote | 16 |
+| `1159-ooo-full` | A full record: the prompt and the minutes in the band, four stages in the fixed order with nine entries (who and note on the cards), nine numbered links feeding forward, the caption counts and the numbered list | rendering-one-two-four-all | 43 |
+| `1160-ooo-skip` | A link that skips stages (solo straight to all) is allowed and is not a diagnostic; stages written between are left empty and dashed | rendering-one-two-four-all | 12 |
+| `1161-ooo-missing-stage` | A stage that is not written (fours) is an empty dashed column labelled with its word, in its fixed place; nothing is warned about | rendering-one-two-four-all | 16 |
+| `1162-ooo-out-of-order` | Stages written in the order all, fours, pairs, solo are drawn in the fixed order solo, pairs, fours, all; the links are numbered in the order written | rendering-one-two-four-all | 20 |
+| `1163-ooo-stage-twice` | A stage written twice is an error: the second one is drawn in a dashed extra column after the four, with its own entries | rendering-one-two-four-all | 17 |
+| `1164-ooo-unknown-stage` | An unknown stage word is an error: the stage is drawn in a dashed extra column after the four, headed with its title, and its entries are not counted | rendering-one-two-four-all | 10 |
+| `1165-ooo-outside` | An entry written outside every stage is an error: it is drawn in a dashed column headed No stage after the four and is not counted in the caption | rendering-one-two-four-all | 10 |
+| `1166-ooo-no-stage-word` | A stage container with no stage word is a warning while drafting and an error in a review: it is drawn in a dashed extra column headed with its title | rendering-one-two-four-all | 10 |
+| `1167-ooo-unknown-kind` | A container kind other than stage is an error; the stage is still drawn as a stage in its fixed place | rendering-one-two-four-all | 12 |
+| `1168-ooo-backward-link` | A link from a later stage back to an earlier one is an error; it is still drawn and numbered (link 2 goes from pairs to solo) | rendering-one-two-four-all | 16 |
+| `1169-ooo-same-stage-link` | A link between two entries of the same stage is an error; it is still drawn and numbered, straight down the column | rendering-one-two-four-all | 16 |
+| `1170-ooo-self-link` | A link from an entry to itself is an error: it is not drawn and not counted | rendering-one-two-four-all | 12 |
+| `1171-ooo-duplicate-link` | The same link written twice is a warning: it is drawn and counted once, with one badge and one line in the list | rendering-one-two-four-all | 12 |
+| `1172-ooo-orphan` | An entry in pairs, fours or all with no incoming link is a warning, output with no recorded input; the card is drawn as any other, and solo entries are never warned about | rendering-one-two-four-all | 14 |
+| `1173-ooo-empty` | A record with the prompt and stages but no entry at all is a warning; the four columns are drawn and the caption counts zero | rendering-one-two-four-all | 7 |
+| `1174-ooo-no-prompt` | No prompt is a warning while drafting and an error in a review: the band holds the minutes only | rendering-one-two-four-all | 12 |
+| `1175-ooo-prompt-only` | A prompt with no minutes: the band holds the prompt only | rendering-one-two-four-all | 12 |
+| `1176-ooo-long-text` | A long prompt, long minutes, long entries, long who and note texts and a long numbered list wrap at spaces: the band, the cards and the list lines grow and no text is cut | rendering-one-two-four-all | 19 |
+| `1177-ooo-long-word` | A word wider than the space is never split: the cards and the columns are made wide enough for it | rendering-one-two-four-all | 12 |
+| `1178-ooo-many` | Ten entries in one stage and six in the next: the cards stack top to bottom, the other columns stay short, and the many links are straight lines that cross, each with its own badge and list line | rendering-one-two-four-all | 53 |
+| `1179-ooo-dark` | The 1-2-4-All record under the night theme | rendering-one-two-four-all | 43 |
+| `1180-check-full` | A full sheet: the sheet name and the period in the band, two groups, five columns, tallies for counts of 1, 4, 5, 6, 12 and 20, the number alone for 21, empty cells where nothing was counted, the row and column totals, the grand total and the caption | rendering-check-sheet | 14 |
+| `1181-check-tallies` | Every count from 1 to 20 in turn: single strokes, groups of four crossed by a fifth, and the digits beside each tally | rendering-check-sheet | 9 |
+| `1182-check-blank` | A blank template: columns and categories but no counts. The cells and the totals stay empty and nothing is warned about; the caption counts 0 observations | rendering-check-sheet | 10 |
+| `1183-check-inferred` | No check_columns: the columns are the labels of the counts in order of first appearance, and a label matches a column ignoring capitals and the spaces at the ends | rendering-check-sheet | 8 |
+| `1184-check-off-sheet` | A count for a column that is not on the sheet is an error: it is left out of every total and drawn as written under the table | rendering-check-sheet | 8 |
+| `1185-check-not-parsed` | A counts part that does not read as Label:number is an error: it is left out of every total and drawn as written under the table | rendering-check-sheet | 8 |
+| `1186-check-fraction` | A fractional number and a negative number are errors: they are left out of every total and drawn as written under the table | rendering-check-sheet | 8 |
+| `1187-check-duplicate-category` | Two categories with the same title and group (ignoring capitals) are a warning; both rows are drawn and counted | rendering-check-sheet | 10 |
+| `1188-check-duplicate-column` | The same column label twice in check_columns is a warning: the column is drawn once | rendering-check-sheet | 7 |
+| `1189-check-duplicate-in-row` | The same column twice in one row is a warning: the numbers are added (here Mon 1 + 2 = 3) | rendering-check-sheet | 7 |
+| `1190-check-unknown-kind` | A kind other than category is an error; the row is still drawn as a category | rendering-check-sheet | 7 |
+| `1191-check-empty` | A sheet with columns and no category is a warning; the band and the header row are drawn with the Total row and the caption says 0 categories | rendering-check-sheet | 6 |
+| `1192-check-no-columns` | No column can be determined (no check_columns and no counts): a warning while drafting and an error in a review; the table has only the category and Total columns | rendering-check-sheet | 7 |
+| `1193-check-zero` | A zero count is drawn as an empty cell, as is a column with no count; the row total still shows the sum (0 for a row whose counts are all zero) | rendering-check-sheet | 8 |
+| `1194-check-groups` | Consecutive rows with the same group text (ignoring capitals) stand under one group cell; the same group written again later is a new cell; rows with no group have an empty group cell | rendering-check-sheet | 15 |
+| `1195-check-over-20` | A count above 20 is the number alone, with no tally: 21, 100 and 12345 (the column grows to hold the digits) | rendering-check-sheet | 7 |
+| `1196-check-long-text` | Long category, note, group, sheet and period texts and long column labels wrap at spaces: rows, group cells, the band and the header row grow and no text is cut | rendering-check-sheet | 8 |
+| `1197-check-long-word` | A word wider than the space is never split: the category, group and column columns are made wide enough for it | rendering-check-sheet | 7 |
+| `1198-check-many-columns` | Fourteen columns: the table grows to the right; every label is drawn in full and each column and row has its total | rendering-check-sheet | 7 |
+| `1199-check-period-only` | Only the period is written: the band holds the period alone | rendering-check-sheet | 6 |
+| `1200-check-dark` | The check sheet under the night theme | rendering-check-sheet | 14 |
+| `1201-spc-full` | A 20-point chart with a baseline of the first 12: X-bar 10.0667, MR-bar 0.4636, UCL 11.2999 and LCL 8.8334 from the baseline alone; points 14 and 19 are outside the limits and are drawn with a ring and the word outside; the caption says 20 points, 12 in the baseline, 2 outside the limits | rendering-control-chart | 29 |
+| `1202-spc-all-points` | The same data with no spc_baseline: the baseline is ALL 20 points, so the limits are wider (UCL is exactly 11.9) and no point is outside them; point 14, whose value 11.9 equals UCL, is not flagged because the test is strictly greater | rendering-control-chart | 29 |
+| `1203-spc-stable` | A stable series: every point lies inside the limits, nothing is flagged and nothing is said about control | rendering-control-chart | 21 |
+| `1204-spc-below` | A point below the lower limit is flagged under its marker: the word outside is drawn below the ring | rendering-control-chart | 19 |
+| `1205-spc-equal` | Every value equal: MR-bar is 0, UCL and LCL equal X-bar, no point is strictly outside and the three labels of the right column are moved 14 apart | rendering-control-chart | 15 |
+| `1206-spc-equal-decimal` | Six values of 0.1: the sum is not exact in binary, yet the mean is 0.1 after rounding to 12 significant digits, so nothing is flagged | rendering-control-chart | 15 |
+| `1207-spc-negative` | Negative values: the range of the vertical axis runs from -6 to 2 and covers both limits and every value; the later point 1.5 is above UCL (0.3055) | rendering-control-chart | 17 |
+| `1208-spc-gap` | A missing value (point 5) and a value that is not a number (point 3, written abc) are not plotted: the line breaks, nothing is interpolated, both are skipped by every computation, the moving range 4 to 6 spans the gap, and both are written under the chart | rendering-control-chart | 18 |
+| `1209-spc-baseline-one` | A spc_baseline of 1 is an error: no limits are computed or drawn and the points are drawn alone; the baseline option is written under the chart | rendering-control-chart | 13 |
+| `1210-spc-baseline-large` | A spc_baseline larger than the number of valid points (9 written, 6 points) is an error: no limits are computed; the profile does not fall back to all points | rendering-control-chart | 13 |
+| `1211-spc-one-valid` | Fewer than 2 valid points: no X-bar, no moving range and no limits; the one point is drawn alone and the caption says 1 point, 0 in the baseline | rendering-control-chart | 7 |
+| `1212-spc-empty` | A chart with no points is a warning: the empty plot says No points written and the caption says 0 points | rendering-control-chart | 5 |
+| `1213-spc-duplicate` | Two points with the same label are a warning; both are plotted in the order written | rendering-control-chart | 16 |
+| `1214-spc-decimals` | Numbers in the labels are rounded to at most 4 decimals: X-bar 10.0573, MR-bar 0.0985, UCL 10.3194, LCL 9.7952; the tick labels are the numbers of the axis | rendering-control-chart | 16 |
+| `1215-spc-trimmed` | Trailing zeros are removed: X-bar is 3, MR-bar is 1 and the limits read 5.66 and 0.34 | rendering-control-chart | 15 |
+| `1216-spc-long-labels` | Long point labels: the slot grows to the longest word (here 34 letters) and a longer phrase wraps at spaces inside it; no label is cut and none touches its neighbour | rendering-control-chart | 17 |
+| `1217-spc-many` | Sixty points with a baseline of the first 30: the plot grows to 60 slots of 44; two later points are outside the limits | rendering-control-chart | 69 |
+| `1218-spc-unit` | The unit is drawn as written above the vertical axis, even when it is long | rendering-control-chart | 15 |
+| `1219-spc-notes` | The notes of points are written under the caption with the label of their point; a note element stands to the right of the picture | rendering-control-chart | 17 |
+| `1220-spc-dark` | The control chart under the night theme | rendering-control-chart | 29 |
+| `1221-qfd-full` | A full house: five needs with weights, six characteristics with directions (arrow up, arrow down, ring), strengths 1, 3 and 9 in the three ring styles, a roof with two plus and two minus marks, the Importance row (51, 63, 36, 32, 22 and 42), the legend and the caption 5 needs, 6 characteristics | rendering-qfd | 21 |
+| `1222-qfd-no-roof` | No correlation is written: no roof is drawn and the headings start at the top | rendering-qfd | 16 |
+| `1223-qfd-no-links` | A need with no links is a blank row with its weight; it adds nothing to any importance | rendering-qfd | 9 |
+| `1224-qfd-unlinked-char` | A characteristic nobody links has importance 0, drawn as 0 | rendering-qfd | 9 |
+| `1225-qfd-link-missing` | A link to a characteristic that does not exist is an error: the part is drawn under the house as written and adds nothing | rendering-qfd | 8 |
+| `1226-qfd-links-unparsable` | A links part that does not read as title:number is an error: it is drawn under the house as written; the parts that do read are used | rendering-qfd | 9 |
+| `1227-qfd-links-negative` | A negative number is an error: the part is drawn under the house as written and the cell stays empty | rendering-qfd | 9 |
+| `1228-qfd-other-strength` | A number other than 1, 3 or 9 is drawn as the number alone, with no ring style: 5, 0.5, 2 and 0 | rendering-qfd | 11 |
+| `1229-qfd-direction-unknown` | A direction other than up, down or target is an error: no glyph is drawn and the word is written under the house | rendering-qfd | 9 |
+| `1230-qfd-correlation-unknown` | A correlation word other than positive or negative is an error: nothing is drawn in the roof and the pair is written under the house | rendering-qfd | 9 |
+| `1231-qfd-correlation-need` | A correlation from a need to a characteristic is an error: it is not drawn and is written under the house | rendering-qfd | 11 |
+| `1232-qfd-correlation-self` | A correlation from a characteristic to itself is an error: it is not drawn and is written under the house | rendering-qfd | 9 |
+| `1233-qfd-correlation-none` | A correlation with no word is a warning while drafting: it is not drawn and is written under the house | rendering-qfd | 9 |
+| `1234-qfd-duplicate` | Two needs or two characteristics with one title (ignoring capitals) are a warning, and so is the same pair correlated twice (the first one written is kept) and a characteristic named twice in one links text (the first number is used and the repeat is written under the house) | rendering-qfd | 13 |
+| `1235-qfd-no-weight` | A need with no weight is a warning while drafting: the weight cell is empty and the need adds nothing to the importance | rendering-qfd | 8 |
+| `1236-qfd-weight-wrong` | A weight that is text, or negative, is an error: it is drawn as written in the weight column and adds nothing | rendering-qfd | 9 |
+| `1237-qfd-no-legend` | No qfd_strengths text is a warning while drafting: the key keeps the ring styles and the arithmetic and has no Strengths line | rendering-qfd | 7 |
+| `1238-qfd-kind` | An unknown kind is an error and a missing kind is a warning while drafting: neither object is part of the house and each is written under it | rendering-qfd | 8 |
+| `1239-qfd-empty` | No need and no characteristic is a warning: only the note of the drawing, the heading row without characteristics, the Importance row and the caption 0 needs, 0 characteristics | rendering-qfd | 6 |
+| `1240-qfd-decimals` | Decimal weights and strengths: the sum 0.5 x 0.5 + 1.25 x 3 = 4 and the sum 0.1 x 3 + 0.2 x 3 = 0.9 are rounded to 12 digits and shown with trailing zeros removed; a weight of 0.00004 is drawn as 0 and the importance 1.23456 + 0.00004 as 1.2346 | rendering-qfd | 13 |
+| `1241-qfd-colon-title` | The number is the text after the LAST colon: a characteristic whose title contains a colon is linked by its whole title | rendering-qfd | 8 |
+| `1242-qfd-long-titles` | Long titles wrap at spaces inside the column width and a long word widens every characteristic column; no text is cut | rendering-qfd | 9 |
+| `1243-qfd-notes` | Notes and units: the note of a need stands under its title, the unit and the note of a characteristic under its title in the heading; a note element of the drawing stands to the right | rendering-qfd | 8 |
+| `1244-qfd-many` | Twelve characteristics: the roof grows to six columns of height and every diamond keeps the same size; correlations in the written order and in the reverse order land in the same diamond | rendering-qfd | 25 |
+| `1245-qfd-dark` | The house of quality under the night theme | rendering-qfd | 21 |
+| `1246-kano-full` | A full record: the table the author wrote (the commonly published one), four features with 12, 15, 20 and 8 responses across all six categories, bars on one scale (the 20 responses are 360 wide), the counts as text, the most common category of each (attractive, must-be, indifferent, attractive) and the caption 4 features, 55 responses | rendering-kano | 13 |
+| `1247-kano-one` | The smallest record: one feature with one response gives the caption 1 feature, 1 response | rendering-kano | 7 |
+| `1248-kano-tie` | Two categories share the highest count: the text is most common: tie and no category is named (a 4 and 4, and a 3, 3 and 1) | rendering-kano | 9 |
+| `1249-kano-no-responses` | A feature with no response is a warning: no bar, the six counts as zeros, the text no responses and 0 responses | rendering-kano | 9 |
+| `1250-kano-mode-none` | A feature whose responses are all outside the table has no classified response: 2 responses, the bar is empty, the text is most common: none and not classified: 2, and each response is written as not classified | rendering-kano | 7 |
+| `1251-kano-cell-missing` | The author left out the cell like/neutral and one response needs it: an error; the response is counted in the responses (3) and in no category, and is written as not classified; the blank cell is drawn blank | rendering-kano | 7 |
+| `1252-kano-table-unknown-category` | A table part with a category word that is not one of the six is an error: it is not used, the cell stays blank and the part is written under the picture as written | rendering-kano | 8 |
+| `1253-kano-table-unknown-answer` | A table part with an answer word that is not one of the five (and a capital letter, which is not lowercase) is an error and is written under the picture as written | rendering-kano | 8 |
+| `1254-kano-table-unparsable` | Table parts that do not read (no equals sign, no slash, three words) are errors and are written under the picture as written; the parts that read are used | rendering-kano | 8 |
+| `1255-kano-table-twice` | A cell written twice with different categories is an error: the first one written is kept and the second is written under the picture; a cell written twice with the same category is not an error | rendering-kano | 8 |
+| `1256-kano-answer-unknown` | A functional word that is not one of the five, one with a capital letter and a dysfunctional word that is not one of the five are errors: the three responses are counted and written as not classified with the words as written | rendering-kano | 7 |
+| `1257-kano-no-functional` | A response with no functional word is an error: it is counted, drawn as not classified with a dash for the missing word, and gives no category | rendering-kano | 7 |
+| `1258-kano-outside` | A response outside every feature is an error: it is not counted and is written under the panels with its who, note and words | rendering-kano | 8 |
+| `1259-kano-feature-in-feature` | A feature inside a feature is an error: the inner feature is drawn as a panel of its own after the outer one and each keeps its own responses | rendering-kano | 9 |
+| `1260-kano-response-in-response` | A response inside a response is an error: the inner response is not counted and is written under the panels as outside every feature | rendering-kano | 8 |
+| `1261-kano-kind` | An unknown kind is an error: an object of another kind is not counted and is written under the panels with its kind word; a container of another kind is still drawn as a feature with Kind not read under its name | rendering-kano | 8 |
+| `1262-kano-no-table` | No kano_table is a warning while drafting: the grid is drawn with every cell blank and the line No kano_table is written, every response is counted but none is classified (not classified is written for each) | rendering-kano | 7 |
+| `1263-kano-duplicate-features` | Two features with one title (ignoring capitals) are a warning; both are drawn and counted separately | rendering-kano | 9 |
+| `1264-kano-no-features` | No feature at all is a warning: the grid, the key and the caption 0 features, 0 responses (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-kano | 6 |
+| `1265-kano-who-note` | The who and note texts of the responses are drawn as a list under the feature (who: note, only a note, only a who, a title and both); a response with none of them is not listed; the feature note stands under its name | rendering-kano | 7 |
+| `1266-kano-long-names` | Long feature names and notes wrap at spaces inside the name column and a long word widens the column; the long who and note texts wrap in the list; nothing is cut | rendering-kano | 9 |
+| `1267-kano-large-count` | One feature with 120 responses next to features with 1 to 3: all bars share one scale (the 120 are 360 wide, 3 per response), so the small features have segments of the 24 minimum width, which is wider than their share | rendering-kano | 11 |
+| `1268-kano-many` | Ten features of three responses each: the panels stack in the written order and the caption is 10 features, 30 responses | rendering-kano | 25 |
+| `1269-kano-notes` | A note element of the drawing stands to the right of the picture | rendering-kano | 8 |
+| `1270-kano-dark` | The Kano model under the night theme | rendering-kano | 13 |
+| `1271-spag-full` | A full diagram: six places on a floor plan, two alternatives (current with 7 steps and proposed with 4) on a calibration of 0.05 m per drawing unit, steps between the same two places drawn side by side, the order numbers, the legend, the table with the lengths in metres and the caption 6 places, 2 alternatives, 11 steps | rendering-spaghetti | 24 |
+| `1272-spag-uncalibrated` | The same diagram with no spag_scale: no real length is drawn, every length is in drawing units and marked uncalibrated | rendering-spaghetti | 23 |
+| `1273-spag-unit-no-scale` | A spag_unit with no spag_scale is a warning: the lengths stay in drawing units, marked uncalibrated, and the unit is not used | rendering-spaghetti | 23 |
+| `1274-spag-scale-no-unit` | A spag_scale with no spag_unit is a warning: the lengths are multiplied and written as bare numbers | rendering-spaghetti | 23 |
+| `1275-spag-scale-zero` | A spag_scale of 0 is an error: no real length is computed and the lengths are in drawing units marked uncalibrated | rendering-spaghetti | 23 |
+| `1276-spag-scale-negative` | A negative spag_scale is an error: no real length is computed and the lengths are in drawing units marked uncalibrated | rendering-spaghetti | 23 |
+| `1277-spag-scale-text` | A spag_scale that is text and not a number is an error: no real length is computed and the lengths are in drawing units marked uncalibrated | rendering-spaghetti | 23 |
+| `1278-spag-scale-as-text` | A spag_scale written as text that reads as a number (0.05) is used like a number: lengths in metres, no diagnostic | rendering-spaghetti | 23 |
+| `1279-spag-kind-unknown` | An unknown kind is an error: an object of kind room is not a place and is written under the table with its kind, and a step of kind move is not drawn and is written as not read | rendering-spaghetti | 12 |
+| `1280-spag-order-fraction` | An order that is not a whole number (1.5) is an error: the step is still drawn and counted, in the place its written position gives it, and the table counts it | rendering-spaghetti | 12 |
+| `1281-spag-step-to-note` | A step whose end is not a place (a note) is an error: it is not drawn and is written under the table as not read | rendering-spaghetti | 12 |
+| `1282-spag-step-self` | A step from a place to itself is an error: it is not drawn and is written under the table as not read | rendering-spaghetti | 12 |
+| `1283-spag-order-twice` | Two steps of one alternative with the same order are a warning: both are drawn with their own number n (the position after sorting, ties keep the order written), and the path stays continuous | rendering-spaghetti | 12 |
+| `1284-spag-broken-path` | A path that is broken (the second step does not start where the first ended) is a warning: both steps are drawn and counted | rendering-spaghetti | 13 |
+| `1285-spag-duplicate-places` | Two places with the same title ignoring capitals are a warning: both are drawn and each counts as a place | rendering-spaghetti | 11 |
+| `1286-spag-step-twice` | The same step twice (the same alternative, ends and order, next to each other) is a warning: both are drawn side by side and both are counted | rendering-spaghetti | 12 |
+| `1287-spag-same-pair` | Four steps between the same two places in both directions, two alternatives: the lines are drawn side by side, 20 drawing units apart (offsets -30, -10, 10 and 30 across the line), in the order written | rendering-spaghetti | 12 |
+| `1288-spag-single-step` | An alternative with a single step: 1 step, 2 places, one length | rendering-spaghetti | 9 |
+| `1289-spag-unnamed` | Steps with no path name belong to the unnamed alternative, written (unnamed) in the legend and the table, listed first because its step is written first; a named alternative follows | rendering-spaghetti | 14 |
+| `1290-spag-no-steps` | Places and no step is a warning: the places are drawn on the plan, the line No step is written stands under it, and the caption is 6 places, 0 alternatives, 0 steps; there is no legend and no table | rendering-spaghetti | 11 |
+| `1291-spag-empty` | No place and no step is a warning: an empty plan, the line No place is written and the caption 0 places, 0 alternatives, 0 steps (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-spaghetti | 6 |
+| `1292-spag-long-names` | Long place names wrap at spaces inside the box, the box grows taller about its centre (and wider when a word is wider than the box); a long alternative name wraps in the legend and in the table; nothing is cut | rendering-spaghetti | 11 |
+| `1293-spag-many-places` | Twelve places in a grid of four by three and a path through all of them (11 steps) with a second alternative of 3 steps | rendering-spaghetti | 32 |
+| `1294-spag-four-alternatives` | Four alternatives between the same places: each takes the next line style and colour of the fixed sequence (solid, dashed, dotted, dash-dot), the legend and the table list them in the order written | rendering-spaghetti | 18 |
+| `1295-spag-seven-alternatives` | Seven alternatives: the seventh starts the sequence of six styles again (solid, in the first colour) | rendering-spaghetti | 17 |
+| `1296-spag-no-position` | Places with no position are drawn in a row under the plan, left to right, and a step that touches one is drawn but not measured: the table says how many steps were not measured, and a line under the table names the places | rendering-spaghetti | 15 |
+| `1297-spag-same-position` | Two places at the same centre (the second has no title, so no text lies over text): the step between them cannot be drawn and is written under the table, and its length is zero | rendering-spaghetti | 11 |
+| `1298-spag-sizes` | Sizes and negative positions: places of 200 by 100, 80 by 40 and the default 140 by 56, one at a negative position; the plan frame grows to hold them and the distances use the centres of the sizes written | rendering-spaghetti | 12 |
+| `1299-spag-notes` | The step notes and a note element of the drawing: each step note is drawn as written under the table (alternative, step number, places, note) and the note element stands to the right of the picture | rendering-spaghetti | 14 |
+| `1300-spag-dark` | The spaghetti diagram under the night theme: the plan frame, the places, the line styles, the arrowheads, the legend and the table keep their contrast | rendering-spaghetti | 24 |
+| `1301-qplan-full` | A full plan: the band with the plan name and the scope, five steps with 2, 1, 3, 2 and 4 controls (12 in all), owners, evidence and notes, two feeds links with number badges in the flow column, the caption 5 steps, 12 controls and the numbered list | rendering-quality-plan | 15 |
+| `1302-qplan-auto-numbers` | Steps with no number are numbered 1, 2, 3 by their position in the order written and drawn with that number | rendering-quality-plan | 9 |
+| `1303-qplan-written-numbers` | Written numbers are drawn exactly as written (10, 20A, 20B, 100), a number written without quotes (30) is drawn as its digits, a step with no number takes its position (5 here, the fifth in the order written) | rendering-quality-plan | 10 |
+| `1304-qplan-no-characteristics` | A step with no characteristics is one row with its name only: the step cell, the owner and four empty cells; it counts as a step and adds no control | rendering-quality-plan | 7 |
+| `1305-qplan-short-lists` | Lists shorter than the characteristics are allowed: the missing cells are drawn empty; evidence shorter than characteristics is no diagnostic (the method and criterion warnings are about those two lists only) | rendering-quality-plan | 5 |
+| `1306-qplan-lists-longer` | A methods, criteria or evidence list with more items than characteristics is an error: the extra items are still drawn, in rows with an empty characteristic cell | rendering-quality-plan | 5 |
+| `1307-qplan-no-criterion` | A characteristic with no acceptance criterion at its position is a warning: its criterion cell is empty and the plan is still drawn and counted | rendering-quality-plan | 5 |
+| `1308-qplan-no-method` | A characteristic with no method at its position is a warning: an empty item in the middle of a list keeps its position | rendering-quality-plan | 5 |
+| `1309-qplan-no-owner` | A step with controls and no owner is a warning: the owner cell is empty; a step with no controls and no owner (step 20) is not | rendering-quality-plan | 6 |
+| `1310-qplan-link-to-note` | A link to something that is not a step (a note) is an error: it is not drawn and not counted | rendering-quality-plan | 10 |
+| `1311-qplan-link-self` | A link from a step to itself is an error: it is not drawn and not counted | rendering-quality-plan | 10 |
+| `1312-qplan-link-earlier` | A link to an earlier step in the order written is an error: it is not drawn and not counted | rendering-quality-plan | 10 |
+| `1313-qplan-link-twice` | The same link written twice is a warning: it is drawn and counted once, with one badge and one list line | rendering-quality-plan | 13 |
+| `1314-qplan-link-shared` | Several links that start or end at one step are drawn 8 apart around the middle of its block, each with its own lane and badge | rendering-quality-plan | 24 |
+| `1315-qplan-number-twice` | Two steps with the same number text (compared ignoring capitals and extra spaces) are a warning: both are drawn as written | rendering-quality-plan | 6 |
+| `1316-qplan-no-plan` | No plan text is a warning while drafting and an error in a review: there is no band when neither a plan nor a scope is written, and the table starts at the top | rendering-quality-plan | 5 |
+| `1317-qplan-scope-only` | A scope with no plan name: the band holds the scope line only and the missing plan name is a warning while drafting | rendering-quality-plan | 6 |
+| `1318-qplan-kind-unknown` | An unknown kind is an error: the object is still drawn as a step | rendering-quality-plan | 5 |
+| `1319-qplan-kind-missing` | A missing kind is accepted as step: no diagnostic | rendering-quality-plan | 5 |
+| `1320-qplan-no-steps` | A plan with no step is a warning: the band, the column heads and the caption 0 steps, 0 controls (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-quality-plan | 5 |
+| `1321-qplan-one-step` | One step with one control: the caption says 1 step, 1 control | rendering-quality-plan | 5 |
+| `1322-qplan-semicolons` | A list is split at every semicolon: a semicolon inside brackets is not special, so the item (length; width) is two items, and the second one has no method | rendering-quality-plan | 5 |
+| `1323-qplan-long-text` | Long text wraps at spaces in every column (step name and note, characteristic, method, criterion, owner, evidence), the rows and the step block grow and a word wider than its column widens the column; nothing is cut | rendering-quality-plan | 6 |
+| `1324-qplan-many-steps` | Fourteen steps with one or two controls each: the table grows downward row by row, the numbers run 1 to 14 by position, and three links cross the flow column | rendering-quality-plan | 27 |
+| `1325-qplan-note-element` | A note element of the drawing stands to the right of the band and the table (the table is the widest block) | rendering-quality-plan | 10 |
+| `1326-qplan-dark` | The quality plan under the night theme: the band, the table cells, the arrows and the badges keep their contrast | rendering-quality-plan | 15 |
+| `1327-adr-full` | A full log: the band with the log name and the note, six records with the five statuses (accepted twice), every section, two supersession links with number badges in the left column, the numbered list and the caption 6 records: 2 accepted, 1 proposed, 1 rejected, 1 deprecated, 1 superseded | rendering-adr | 15 |
+| `1328-adr-proposed-only` | Only proposed records: the caption names only proposed; a proposed record needs no decision and no warning is given for its missing decision | rendering-adr | 5 |
+| `1329-adr-title-only` | A record with only a title and a status: the chip, the title and nothing else (no section is drawn and nothing is invented); the missing context is a warning | rendering-adr | 4 |
+| `1330-adr-alternatives` | Several alternatives: one line each with a bullet; a long item wraps with its bullet on the first line; empty items between semicolons are dropped | rendering-adr | 4 |
+| `1331-adr-long-text` | Long text wraps at spaces in every field (log name, note, number, title, date, context, decision, alternatives, rationale, consequences), the card grows and a word wider than the card widens every card; nothing is cut | rendering-adr | 5 |
+| `1332-adr-status-unknown` | An unknown status word (approved) is an error: the word is still drawn in a plain chip and the record is counted in the total only | rendering-adr | 5 |
+| `1333-adr-status-case` | The right word in other capitals (Accepted) is an error too: only the five lowercase words are statuses | rendering-adr | 4 |
+| `1334-adr-status-missing` | A missing status is a warning while drafting and an error in a review: no chip is drawn and the record is counted in the total only | rendering-adr | 5 |
+| `1335-adr-no-decision` | An accepted record with no decision text is a warning: the Decision section is simply absent | rendering-adr | 4 |
+| `1336-adr-no-context` | A record with no context is a warning for every status: the Context section is absent | rendering-adr | 4 |
+| `1337-adr-superseded-no-link` | A record with the status superseded that no link supersedes is a warning: it is drawn as written, without an arrow | rendering-adr | 5 |
+| `1338-adr-link-target-active` | A record that a link supersedes but whose status is not superseded is a warning: the link is drawn and counted | rendering-adr | 8 |
+| `1339-adr-link-to-note` | A link to something that is not a record (a note) is an error: it is not drawn and not counted (the note is needed as the other end of the link) | rendering-adr | 10 |
+| `1340-adr-link-self` | A link from a record to itself is an error: it is not drawn and not counted | rendering-adr | 9 |
+| `1341-adr-link-cycle` | A link that closes a cycle is an error: the third link (r1 supersedes r3) would close the cycle r3, r1 and is not drawn and not counted | rendering-adr | 12 |
+| `1342-adr-link-twice` | The same link written twice is a warning: it is drawn and counted once, with one badge and one list line | rendering-adr | 12 |
+| `1343-adr-link-up` | The newer record may be written first: the arrow runs upward from the newer card to the older one, and the badge stands on the middle of its lane | rendering-adr | 9 |
+| `1344-adr-link-shared` | Several links that start or end at one card are drawn 8 apart around the middle of the card, each with its own lane and badge | rendering-adr | 20 |
+| `1345-adr-number-twice` | Two records with the same number text (compared ignoring capitals and extra spaces) are a warning: both are drawn as written | rendering-adr | 5 |
+| `1346-adr-number-unquoted` | A number written without quotes (7) is drawn as its digits; a record with no number is drawn with the chip and the title only and is named by its title in the list | rendering-adr | 8 |
+| `1347-adr-no-log` | No log name is a warning while drafting and an error in a review: with a note only, the band holds the note; with neither there is no band (this case has a note) | rendering-adr | 5 |
+| `1348-adr-no-records` | A log with no record is a warning: the band and the caption 0 records (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-adr | 4 |
+| `1349-adr-many-records` | Twelve records stacked in the order written with the statuses in turn: the page grows downward and the caption counts them | rendering-adr | 18 |
+| `1350-adr-note-element` | A note element of the drawing stands to the right of the band and the cards | rendering-adr | 9 |
+| `1351-adr-dark` | The decision log under the night theme: the band, the cards, the status chips, the arrows and the badges keep their contrast | rendering-adr | 15 |
+| `1352-tm-full` | A full model: the band with checklist, scope and review, six assets of several types, two boundaries, seven flows with name, data and protocol (the flows between the customer and the shop are drawn side by side), five flows that cross a boundary (the save and charge flows cross two, so they carry two bars), nine threats of all four statuses on assets, flows and a boundary, the table and the caption 6 assets, 7 flows, 2 boundaries, 9 threats: 4 open, 3 mitigated, 1 accepted, 1 transferred | rendering-threat-model | 28 |
+| `1353-tm-worked` | The worked example of the chapter: three assets, one boundary around two of them, two flows (the login flow crosses the boundary and carries one bar, the query flow stays inside), three threats on a flow, on the boundary and on an asset (their badges), the table and the caption 3 assets, 2 flows, 1 boundary, 3 threats: 1 open, 1 mitigated, 1 accepted | rendering-threat-model | 13 |
+| `1354-tm-nested` | A boundary inside a boundary (two levels): the inner region is drawn inside the outer one with its own title, the flow from the database to the cache crosses the inner boundary only, the flow to the client crosses both (two bars) and the threat on the inner boundary has its badge on its top edge from the right | rendering-threat-model | 16 |
+| `1355-tm-badge-pile` | Four threats on one asset: the four badges stand side by side along the top edge of the box from the left (1, 2, 3 and 4 in the order written, 22 apart), and a fifth threat on the same asset starts a second row above when the first row is full | rendering-threat-model | 11 |
+| `1356-tm-badge-row-two` | Seven threats on one 140 wide asset: six badges fill the first row (6 x 22 = 132, the room for each badge is 22) and the seventh stands in a second row 22 above the first | rendering-threat-model | 12 |
+| `1357-tm-crossings` | Crossing marks: a flow inside one boundary has none, a flow from outside to inside has one, a flow between two different boundaries has two (one on each border), and a flow from inside to outside has one; the bar is across the line where it meets the border | rendering-threat-model | 13 |
+| `1358-tm-flows-side-by-side` | Three flows between the same two assets (in both directions) are drawn side by side in the order written; with three or more the lines are as far apart as the tallest label plus 20, so that every label has room: the outer labels stand outside the group and the middle label between two lines; the outer lines miss the boxes and stop at the box grown by their offset | rendering-threat-model | 8 |
+| `1359-tm-flow-badges` | Threats on flows: the badges stand on the line, 20 from its first end and 22 apart, beside the name; two threats on one flow and one on another | rendering-threat-model | 12 |
+| `1360-tm-unplaced` | Assets with no position stand in a row under the diagram (left edge of the diagram, 40 below the lowest box, 24 apart); the one written inside a boundary is named under the table as written inside it and is not inside the drawn region; the boundary with nothing placed inside stands as an empty region in the row | rendering-threat-model | 10 |
+| `1361-tm-target-flow` | A threat whose target is the name of a flow: its badge stands on that flow and the table shows the target as written | rendering-threat-model | 8 |
+| `1362-tm-target-case` | A target in other capitals with spaces at both ends ( WEB SHOP ) matches the asset: the badge is drawn and the table shows the text as written | rendering-threat-model | 6 |
+| `1363-tm-target-none` | A target that matches no asset, boundary or flow name is an error: the threat is numbered and listed with its target as written and has no badge | rendering-threat-model | 5 |
+| `1364-tm-target-spaces` | A target with extra spaces inside (Web shop) does not match: only spaces at both ends are ignored, so this is an error and the threat has no badge | rendering-threat-model | 5 |
+| `1365-tm-target-two` | A target that matches two things (an asset and a flow with the same name) is a warning: a badge is drawn on each match with the same number | rendering-threat-model | 9 |
+| `1366-tm-target-missing` | A threat with no target is an error: it is numbered and listed with an empty target cell and has no badge | rendering-threat-model | 5 |
+| `1367-tm-status-unknown` | An unknown status word (closed) is an error: the word is drawn as written in the table with a grey dot and the threat is counted in the total only | rendering-threat-model | 7 |
+| `1368-tm-status-missing` | A missing status is a warning while drafting and an error in a review: the status cell is empty and the threat is counted in the total only | rendering-threat-model | 6 |
+| `1369-tm-no-mitigations` | A mitigated threat with no mitigations is a warning: the cell is empty | rendering-threat-model | 6 |
+| `1370-tm-no-evidence` | A mitigated threat and an accepted threat with no evidence are warnings: the evidence cells are empty | rendering-threat-model | 7 |
+| `1371-tm-flow-to-boundary` | A flow whose end is a boundary (not an asset) is an error: it is not drawn and not counted, and is named under the table | rendering-threat-model | 8 |
+| `1372-tm-flow-self` | A flow from an asset to itself is an error: it is not drawn and not counted | rendering-threat-model | 7 |
+| `1373-tm-boundary-three` | A boundary inside a boundary inside a boundary is an error: it is still drawn, nested as written, so that the author sees what was written | rendering-threat-model | 7 |
+| `1374-tm-threat-in-container` | A threat written inside a boundary is an error: the threat is still numbered and listed and its badge stands on its target | rendering-threat-model | 7 |
+| `1375-tm-duplicates` | Two assets, two flows and two threats with the same text (ignoring capitals and extra spaces) are warnings: all are drawn as written | rendering-threat-model | 11 |
+| `1376-tm-no-checklist` | No checklist is a warning while drafting and an error in a review: with a scope only, the band holds the scope; the model is a drawing and the checklist word is not invented | rendering-threat-model | 6 |
+| `1377-tm-no-assets` | A model with no asset is a warning: the message No asset is written and the caption 0 assets (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-threat-model | 5 |
+| `1378-tm-no-threats` | Assets, flows and a boundary with no threat are no diagnostic (the model may be in progress): no table is drawn and the caption has no threat count | rendering-threat-model | 13 |
+| `1379-tm-kind-unknown` | An object whose kind is not asset or threat is an error: it is not read and its title is named under the table with its kind as written | rendering-threat-model | 5 |
+| `1380-tm-long-text` | Long text wraps at spaces in every place: the asset name and type, the boundary name, the flow name, data and protocol, and every column of the table (threat, category, target, status, three mitigations, evidence), the rows grow and a word wider than its column widens the column; the note of an asset and of a threat are drawn as written under the table; nothing is cut | rendering-threat-model | 10 |
+| `1381-tm-many` | Ten assets and fourteen threats: the boxes at their positions in two rows (the second row runs from right to left, so that the flows do not cross the picture), nine flows, the table grows downward row by row and the numbers run 1 to 14 in the order written | rendering-threat-model | 37 |
+| `1382-tm-note-element` | A note element of the drawing stands to the right of the band, the diagram and the table | rendering-threat-model | 9 |
+| `1383-tm-dark` | The threat model under the night theme: the band, the boundaries (dashed outlines), the boxes, the flow lines and heads, the crossing bars, the badges, the table and the status dots keep their contrast | rendering-threat-model | 28 |
+| `1384-csf-full` | A full profile: the band with the profile name, the ladder of four state names and the note, twelve outcomes under the three function headings Govern, Identify and Protect, all three gap words, evidence and actions, and the caption 12 outcomes: 8 below target, 2 at target, 2 above target | rendering-csf-profile | 19 |
+| `1385-csf-worked` | The worked example of the chapter: three levels (none, some, full), three outcomes under two function headings with the gap words below target, at target and above target, and the caption 3 outcomes: 1 below target, 1 at target, 1 above target | rendering-csf-profile | 9 |
+| `1386-csf-above-target` | Outcomes whose current state is above the target are drawn with the gap word above target and need neither an action nor a diagnostic; the ladder strips show the current ladder longer than the target ladder | rendering-csf-profile | 8 |
+| `1387-csf-no-function` | Outcomes with no function text stand under no heading: the table starts straight under the column heads | rendering-csf-profile | 7 |
+| `1388-csf-function-repeats` | A function that comes back after another one gets a heading again (Govern, Protect, Govern); neighbouring outcomes with the same function text in other capitals and extra spaces share one heading, which shows the text as first written | rendering-csf-profile | 11 |
+| `1389-csf-function-mixed` | An outcome with no function text that follows an outcome with a function begins a heading of the fixed words No function written; the next outcome with no function stands under it, and a function written again later gets its own heading | rendering-csf-profile | 11 |
+| `1390-csf-state-missing` | A missing current state and a missing target state are each a warning while drafting and an error in a review: the cell shows a ladder of empty boxes, the gap is blank and the outcome is counted as unset in the caption | rendering-csf-profile | 9 |
+| `1391-csf-state-unrecognised` | A state that is not one of the levels is an error: the text is drawn as written, the ladder is empty, the gap is blank and the outcome is counted as unset | rendering-csf-profile | 7 |
+| `1392-csf-state-case` | A state written in other capitals and with spaces at both ends ( PARTIAL , Implemented ) matches the level: no diagnostic, the level name is drawn as written in csf_levels | rendering-csf-profile | 7 |
+| `1393-csf-levels-one` | csf_levels with one name is an error: the ladder has one box, every state that matches it is at target | rendering-csf-profile | 7 |
+| `1394-csf-levels-repeat` | A level name written twice (also in other capitals) is an error: both names are drawn in the ladder and the first one is used when a state is read | rendering-csf-profile | 7 |
+| `1395-csf-levels-missing` | No csf_levels is a warning while drafting and an error in a review: no state can be read, so the states are drawn as written without a ladder, every gap is blank and every outcome is counted as unset | rendering-csf-profile | 7 |
+| `1396-csf-no-profile` | No profile name is a warning while drafting and an error in a review: the band holds the ladder and the note only | rendering-csf-profile | 8 |
+| `1397-csf-kind-unknown` | An unknown kind is an error: the object is still drawn as an outcome | rendering-csf-profile | 6 |
+| `1398-csf-kind-missing` | A missing kind is accepted as outcome: no diagnostic | rendering-csf-profile | 6 |
+| `1399-csf-no-evidence` | A state above the lowest level with no evidence is a warning (state claimed without evidence): the evidence cell is empty; the lowest level (not started) needs none | rendering-csf-profile | 7 |
+| `1400-csf-no-action` | An outcome below target with no action is a warning: the action cell is empty; an outcome at or above target needs none | rendering-csf-profile | 7 |
+| `1401-csf-duplicates` | Two outcomes with the same identifier text (compared ignoring capitals and extra spaces) are a warning: both are drawn as written | rendering-csf-profile | 7 |
+| `1402-csf-no-outcomes` | A profile with no outcome is a warning: the band, the column heads and the caption 0 outcomes (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-csf-profile | 5 |
+| `1403-csf-two-levels` | A ladder of two levels (no, yes): two boxes in each cell and in the band; a state is either the first box or both | rendering-csf-profile | 7 |
+| `1404-csf-eight-levels` | A ladder of eight levels: eight boxes in each cell (94 wide), the band holds eight names left to right in one line with arrows between them | rendering-csf-profile | 9 |
+| `1405-csf-long-levels` | Six long level names: each name in the band wraps at spaces inside a box at most 200 wide, the boxes that do not fit on the first line start a second line (no arrow at the start of a line), and the level name in a cell wraps above the ladder | rendering-csf-profile | 7 |
+| `1406-csf-category-note` | The category and the note of an outcome are drawn in the Outcome cell as written (Category: ... then the note, both smaller); the note option of the profile is drawn in the band | rendering-csf-profile | 7 |
+| `1407-csf-long-text` | Long text wraps at spaces in every column (profile name, note, function heading, identifier, statement, category, note, evidence, action) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-csf-profile | 7 |
+| `1408-csf-many` | Twenty-four outcomes under six function headings, four outcomes each, with every gap word: the table grows downward row by row and the caption counts all twenty-four | rendering-csf-profile | 34 |
+| `1409-csf-note-element` | A note element of the drawing stands to the right of the band and the table (the table is the widest block) | rendering-csf-profile | 8 |
+| `1410-csf-dark` | The profile under the night theme: the band, the ladder names and arrows, the function headings, the table cells and the ladder strips keep their contrast, filled boxes are filled with the ink of the theme and empty boxes show an outline | rendering-csf-profile | 19 |
+| `1411-air-full` | A full record: the band with the system, the purpose and the note, the strip of six stages, four stakeholder chips with interests, eight risks that use all five response words and all three statuses with framework mappings, evaluations and actions, and the caption 8 risks: 3 mitigate, 2 accept, 1 transfer, 1 avoid, 1 monitor; 4 stakeholders | rendering-ai-risk | 18 |
+| `1412-air-worked` | The worked example of the chapter: the system Demo, two stages (design, run), two stakeholders and three risks (mitigate, accept, monitor) with one risk naming two stakeholders, a status of open and done and none, and the caption 3 risks: 1 mitigate, 1 accept, 1 monitor; 2 stakeholders | rendering-ai-risk | 11 |
+| `1413-air-no-stages` | No air_stages: no strip is drawn and the stage text of each risk is drawn as written without checking (no error about a stage name); a risk with no stage has a blank cell and a warning | rendering-ai-risk | 10 |
+| `1414-air-stakeholders-lists` | A risk that names two stakeholders lists both names, one to a line; a risk with no stakeholders has an empty cell and a warning | rendering-ai-risk | 10 |
+| `1415-air-stakeholder-case` | A stakeholder name written in other capitals and with spaces at both ends ( LOAN APPLICANTS ,credit OFFICERS) matches the stakeholder: no diagnostic, the names are drawn as written in the risk | rendering-ai-risk | 9 |
+| `1416-air-stakeholder-unknown` | A risk that names a stakeholder that no stakeholder element has is an error: the name is drawn as written; the matching name is drawn as well | rendering-ai-risk | 9 |
+| `1417-air-stage-unknown` | A risk stage that is not one of the names of air_stages is an error: the stage is drawn as written, the strip is the same for every risk and is not highlighted | rendering-ai-risk | 10 |
+| `1418-air-stage-missing` | A risk with no stage, when air_stages is written, is a warning: the stage cell is blank | rendering-ai-risk | 9 |
+| `1419-air-stages-repeat` | air_stages that repeats a name (also in other capitals) is an error: every written name is drawn in the strip | rendering-ai-risk | 9 |
+| `1420-air-response-unknown` | A response word that is not one of the five is an error: it is drawn as written in a grey chip (the capital M of Mitigate makes it another word) and is not counted in the caption | rendering-ai-risk | 10 |
+| `1421-air-response-missing` | A missing response is a warning while drafting and an error in a review: the response cell is blank and the risk is counted in the first number of the caption only | rendering-ai-risk | 10 |
+| `1422-air-accept-no-evaluation` | Accept or monitor with no evaluation text is a warning (response chosen without an evaluation): the evaluation cell is empty; mitigate needs none | rendering-ai-risk | 11 |
+| `1423-air-mitigate-no-action` | Mitigate, transfer or avoid with no action is a warning: the action cell is empty; accept needs none | rendering-ai-risk | 12 |
+| `1424-air-status-unknown` | A status that is not open, in progress or done is an error: the word is drawn as written | rendering-ai-risk | 9 |
+| `1425-air-status-missing` | A missing status is allowed and drawn blank: no diagnostic | rendering-ai-risk | 10 |
+| `1426-air-kind-unknown` | An unknown kind is an error: the object is still drawn as a risk (a missing kind is accepted as a risk: the second risk) | rendering-ai-risk | 10 |
+| `1427-air-duplicates` | Two stakeholders with the same title and two risks with the same title (compared ignoring capitals and extra spaces) are warnings: all four are drawn as written | rendering-ai-risk | 10 |
+| `1428-air-no-system` | No system name and no purpose are warnings while drafting and errors in a review: the band holds the note only | rendering-ai-risk | 10 |
+| `1429-air-no-risks` | A record with stakeholders and no risk is a warning: the band, the strip, the chips, the column heads and the caption 0 risks; 2 stakeholders | rendering-ai-risk | 8 |
+| `1430-air-one-each` | One stakeholder and one risk: the caption uses the singular forms 1 risk: 1 mitigate; 1 stakeholder, the chip row has one chip and the table one row | rendering-ai-risk | 8 |
+| `1431-air-no-stakeholders` | Risks and no stakeholder element: a risk with no stakeholders is a warning (each one), a risk that names one is an error because no element has it; no chips are drawn and the caption ends with 0 stakeholders | rendering-ai-risk | 8 |
+| `1432-air-long-stages` | Nine long stage names: each name wraps at spaces inside a box at most 200 wide, the boxes that do not fit on the first line start a second line (no arrow at the start of a line) | rendering-ai-risk | 9 |
+| `1433-air-long-text` | Long text wraps at spaces in every column (system, purpose, note, stakeholder, interest, risk, risk note, stakeholders, stage, framework, evaluation, action, status words) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-ai-risk | 10 |
+| `1434-air-many` | Sixteen risks and ten stakeholders: the stakeholder chips fill lines of the band width and start new lines, the table grows downward row by row and the caption counts all sixteen risks and ten stakeholders | rendering-ai-risk | 32 |
+| `1435-air-note-element` | A note element of the drawing stands to the right of the band and the table (the table is the widest block) | rendering-ai-risk | 11 |
+| `1436-air-dark` | The record under the night theme: the band, the stage boxes and arrows, the stakeholder chips, the table cells and the response chips (white chip, coloured outline and dot) keep their contrast and every word stays readable | rendering-ai-risk | 18 |
+| `1437-cte-full` | A full map: the band with the name, the scope and the note, six controls (all four review words and one with none), seven evidence items, nine numbered mappings (EV-02 is shared by three controls, AC-2 has two evidence items) with coverage texts in the list, and the caption 6 controls, 7 evidence items, 9 mappings; 2 reviewed, 1 in review, 1 draft, 1 rejected | rendering-control-evidence | 45 |
+| `1438-cte-worked` | The worked example of the chapter: the map Demo, two controls (one with all fields and the review word draft, one with only an id and a title), two evidence items and three mappings, the second with a coverage text | rendering-control-evidence | 18 |
+| `1439-cte-no-id` | A control with no id: the card starts with the title in bold; the numbered list names the control by its title | rendering-control-evidence | 15 |
+| `1440-cte-title-only` | An evidence item with only a title: the card is the title alone; an evidence item with only an id is the id alone; the list names evidence by id when one is written and by title otherwise | rendering-control-evidence | 14 |
+| `1441-cte-unmapped` | A control with no evidence is a warning (control without evidence): the card is drawn like any other and has no line; nothing is said about compliance | rendering-control-evidence | 16 |
+| `1442-cte-unused` | An evidence item mapped to no control is a warning: the card is drawn like any other and has no line | rendering-control-evidence | 16 |
+| `1443-cte-reviewed-bare` | A control with the review word reviewed and no evidence is a warning (reviewed without evidence, in addition to the warning control without evidence); a draft control with no evidence has the first warning only | rendering-control-evidence | 12 |
+| `1444-cte-review-unknown` | A review word that is not one of the four is an error (Reviewed with a capital letter is another word): it is drawn as written in a grey chip and is not counted in the caption | rendering-control-evidence | 18 |
+| `1445-cte-review-missing` | No review word is allowed and drawn blank: no chip and no diagnostic; the caption has no review part when no control has a review word | rendering-control-evidence | 14 |
+| `1446-cte-link-reverse` | A mapping written from an evidence item to a control is an error: it is not drawn and not counted (the other mapping is) | rendering-control-evidence | 12 |
+| `1447-cte-link-controls` | A mapping between two controls is an error: it is not drawn and not counted | rendering-control-evidence | 11 |
+| `1448-cte-link-evidence` | A mapping between two evidence items is an error: it is not drawn and not counted | rendering-control-evidence | 11 |
+| `1449-cte-link-self` | A mapping from a control to itself is an error: it is not drawn and not counted | rendering-control-evidence | 10 |
+| `1450-cte-kind-unknown` | An unknown kind is an error: the element is still drawn as a control (a missing kind is accepted as a control: the second card) | rendering-control-evidence | 14 |
+| `1451-cte-duplicate-ids` | Two controls with the same id and two evidence items with the same id (compared ignoring capitals and extra spaces) are warnings: all four cards are drawn as written | rendering-control-evidence | 15 |
+| `1452-cte-duplicate-link` | The same mapping written twice is a warning: it is drawn and counted once, with one badge and one line in the list | rendering-control-evidence | 14 |
+| `1453-cte-no-map` | No map name is a warning while drafting and an error in a review: the band holds the scope and the note only | rendering-control-evidence | 10 |
+| `1454-cte-no-controls` | A map with evidence and no control is a warning (no control): only the Evidence column has cards and the caption is 0 controls, 2 evidence items, 0 mappings | rendering-control-evidence | 7 |
+| `1455-cte-fan` | One control with five evidence items and one evidence item with four controls: the line ends are spread 8 apart around the middle of the card edge, the badges are moved along the lines when they would touch, and the numbered list names every mapping | rendering-control-evidence | 38 |
+| `1456-cte-long-text` | Long text wraps at spaces in every field (map, scope, note, title, id, version, scope, owner, note, date, source, coverage) and the cards, the band and the list lines grow; nothing is cut | rendering-control-evidence | 10 |
+| `1457-cte-long-word` | A word wider than the room is never split: the cards and the columns are made wide enough for it | rendering-control-evidence | 10 |
+| `1458-cte-many` | Ten controls and twelve evidence items with seventeen mappings: the cards stack top to bottom, the columns have different heights, the straight lines cross, each with its own badge, and the list under the caption names every mapping | rendering-control-evidence | 78 |
+| `1459-cte-note-element` | A note element of the drawing stands to the right of the band and the columns | rendering-control-evidence | 16 |
+| `1460-cte-dark` | The map under the night theme: the band, the cards with their stripes, the review chips (white chip, coloured outline and dot), the lines, the badges and the list keep their contrast and every word stays readable | rendering-control-evidence | 45 |
+| `1461-rrp-full` | A full plan: the band with the plan name, the ladder of four level names and the note, eight plans with all five responses and all three statuses, an accepted-by name, evidence, a bulleted action list, all three Change words (lower, same and higher) and the caption | rendering-risk-response | 12 |
+| `1462-rrp-worked` | The worked example of the chapter: three levels (low, medium, high), three plans with the responses mitigate, accept and avoid, the Change words lower and same and the caption 3 plans: 1 mitigate, 1 avoid, 1 accept; 2 lower, 1 same | rendering-risk-response | 7 |
+| `1463-rrp-no-actions` | A plan with no actions: the Actions cell is empty and no owner is needed | rendering-risk-response | 5 |
+| `1464-rrp-accept-no-acceptor` | A plan with the response accept and no accepted-by name is a warning (residual risk accepted by no named person): the Accepted by cell is empty | rendering-risk-response | 6 |
+| `1465-rrp-higher` | An assessment after that is above the one before is a warning (residual assessment above the starting assessment): the Change word is higher | rendering-risk-response | 6 |
+| `1466-rrp-state-missing` | A missing before and a missing after are each a warning: the cell shows a ladder of empty boxes and the Change cell is blank | rendering-risk-response | 7 |
+| `1467-rrp-state-unrecognised` | An assessment that is not one of the levels is an error: the text is drawn as written, the ladder is empty, the Change cell is blank for both plans | rendering-risk-response | 6 |
+| `1468-rrp-state-case` | An assessment written in other capitals and with spaces at both ends ( HIGH , Medium ) matches the level: no diagnostic, the level name is drawn as written in rrp_levels | rendering-risk-response | 6 |
+| `1469-rrp-levels-one` | rrp_levels with one name is an error: the ladder has one box, every assessment that matches it is the same | rendering-risk-response | 5 |
+| `1470-rrp-levels-repeat` | A level name written twice (also in other capitals) is an error: both names are drawn in the ladder and the first one is used when an assessment is read | rendering-risk-response | 5 |
+| `1471-rrp-levels-missing` | No rrp_levels is a warning while drafting and an error in a review: no assessment can be read, so the assessments are drawn as written without a ladder and every Change cell is blank | rendering-risk-response | 6 |
+| `1472-rrp-no-plan` | No plan name is a warning while drafting and an error in a review: the band holds the ladder and the note only | rendering-risk-response | 6 |
+| `1473-rrp-response-unknown` | An unknown response word is an error: the word is drawn in a grey chip, the plan is counted in the first number of the caption only | rendering-risk-response | 6 |
+| `1474-rrp-response-missing` | A missing response is a warning while drafting and an error in a review: the Response cell is empty and the plan is counted in the first number of the caption only | rendering-risk-response | 6 |
+| `1475-rrp-status-unknown` | An unknown status word is an error: the word is drawn as written in the Status cell | rendering-risk-response | 6 |
+| `1476-rrp-kind-unknown` | An unknown kind is an error: the object is still drawn as a plan | rendering-risk-response | 5 |
+| `1477-rrp-no-trigger` | A plan with no trigger is a warning: the Trigger cell is empty | rendering-risk-response | 5 |
+| `1478-rrp-no-owner` | A plan with actions and no owner is a warning: the Owner cell is empty (a plan with no actions needs no owner) | rendering-risk-response | 6 |
+| `1479-rrp-closed-no-evidence` | A closed plan with no follow-up evidence is a warning (closed without follow-up evidence): the Evidence cell is empty | rendering-risk-response | 6 |
+| `1480-rrp-duplicates` | Two plans with the same id text (compared ignoring capitals and extra spaces) are a warning: both are drawn as written | rendering-risk-response | 6 |
+| `1481-rrp-no-plans` | A plan with no plan elements is a warning: the band, the column heads and the caption 0 plans (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-risk-response | 5 |
+| `1482-rrp-two-levels` | A ladder of two levels (no, yes): two boxes in each cell and in the band | rendering-risk-response | 6 |
+| `1483-rrp-eight-levels` | A ladder of eight levels: eight boxes in each cell (94 wide), the band holds eight names left to right in one line with arrows between them | rendering-risk-response | 7 |
+| `1484-rrp-long-levels` | Six long level names: each name in the band wraps at spaces inside a box at most 200 wide, the boxes that do not fit on the first line start a second line (no arrow at the start of a line), and the level name in a cell wraps above the ladder | rendering-risk-response | 5 |
+| `1485-rrp-long-text` | Long text wraps at spaces in every column (plan name, note, identifier, statement, row note, owner, trigger, each action, accepted by, evidence, status) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-risk-response | 6 |
+| `1486-rrp-many` | Fourteen plans with every response, every status and every Change word: the table grows downward row by row and the caption counts all fourteen | rendering-risk-response | 18 |
+| `1487-rrp-note-element` | A note element of the drawing stands to the right of the band and the table (the table is the widest block) | rendering-risk-response | 7 |
+| `1488-rrp-dark` | The plan under the night theme: the band, the ladder names and arrows, the table cells, the response chips (white chip, coloured outline and dot) and the ladder strips keep their contrast, filled boxes are filled with the accent of the theme and empty boxes show an outline | rendering-risk-response | 12 |
+| `1489-pm-full` | A full record: the band with the title, incident, summary, impact and note, eight events with times and sources (one with a note), five factors (four with a category, one with a note), six actions with all four statuses (one addressing two factors) and the caption 8 events, 5 factors, 6 actions: 3 open, 1 in progress, 1 done, 1 dropped | rendering-postmortem | 27 |
+| `1490-pm-worked` | The worked example of the chapter: three events, two factors and three actions (open, done and in progress, one addressing both factors) and the caption 3 events, 2 factors, 3 actions: 1 open, 1 in progress, 1 done | rendering-postmortem | 16 |
+| `1491-pm-header-minimal` | Only a title: the band holds the title and nothing else (the incident, the summary, the impact and the note are not written, so no small heading is drawn) | rendering-postmortem | 9 |
+| `1492-pm-no-events` | No events: the Timeline heading is drawn with the words none written (a record may start with factors) | rendering-postmortem | 11 |
+| `1493-pm-no-factors` | No factors: the Contributing factors heading is drawn with the words none written; each action addresses no factor (a warning for each) and the Addresses cell is empty | rendering-postmortem | 13 |
+| `1494-pm-no-actions` | No actions: the Follow-up actions heading is drawn with the words none written and no table; each factor is a warning (factor with no follow-up action) | rendering-postmortem | 12 |
+| `1495-pm-two-addresses` | An action that addresses two factors: the Addresses cell shows both numbers, F1, F3, in rising order | rendering-postmortem | 12 |
+| `1496-pm-action-nothing` | An action that addresses no factor is a warning (it addresses no factor): the Addresses cell is empty | rendering-postmortem | 10 |
+| `1497-pm-address-unmatched` | An address that matches no factor is an error: the Addresses cell holds the numbers of the factors that did match and never the unmatched text (the first action has one match and one miss, the second has only a miss) | rendering-postmortem | 11 |
+| `1498-pm-address-case` | An address written in other capitals and with spaces at both ends ( THE PRICE RULES WERE RELEASED WITHOUT A LOAD TEST. , the alarm sent only one page, at the end of a long delay.) matches the factor: no diagnostic, F1 and F2 are drawn | rendering-postmortem | 11 |
+| `1499-pm-unaddressed` | A factor that no action addresses is a warning (factor with no follow-up action): the factor is drawn as the others | rendering-postmortem | 11 |
+| `1500-pm-factor-no-evidence` | A factor with no evidence is a warning: the card has no evidence line | rendering-postmortem | 11 |
+| `1501-pm-event-no-time` | An event with no time is a warning: the time column is empty for that row and the dot is drawn as the others | rendering-postmortem | 10 |
+| `1502-pm-done-no-evidence` | A done action with no evidence is a warning (done without follow-up evidence): the Evidence cell is empty | rendering-postmortem | 11 |
+| `1503-pm-action-no-owner` | An action with no owner is a warning: the Owner cell is empty | rendering-postmortem | 11 |
+| `1504-pm-status-unknown` | An unknown status word is an error: the word is drawn as written in a grey chip and the action is left out of the status counts (the status Done with a capital is also unknown; a missing status draws no chip) | rendering-postmortem | 13 |
+| `1505-pm-kind-missing` | An element with no kind is a warning while drafting and an error in a review: it is listed under the last heading Kind missing or unknown, and it is not counted in the caption | rendering-postmortem | 11 |
+| `1506-pm-kind-unknown` | An element with an unknown kind is an error: it is listed under the last heading with the kind as written | rendering-postmortem | 12 |
+| `1507-pm-duplicates` | Two factors with the same title (compared ignoring capitals and spaces at both ends) and two actions with the same title are a warning each: both are drawn as written, an address matches the first factor with that title and the second factor is a warning (no follow-up action) | rendering-postmortem | 11 |
+| `1508-pm-no-title` | No title is a warning while drafting and an error in a review: the band holds the incident, the summary, the impact and the note only | rendering-postmortem | 9 |
+| `1509-pm-empty` | A record with no events, factors or actions is a warning: the three headings are drawn, each with the words none written, and the caption 0 events, 0 factors, 0 actions (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-postmortem | 7 |
+| `1510-pm-long-text` | Long text wraps at spaces in every field (title, incident, summary, impact, note, event time, text, source and note, factor category, text, evidence and note, action text, note, owner, due, addresses and evidence) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-postmortem | 14 |
+| `1511-pm-many` | Twenty events, eight factors and twelve actions with all four statuses: the sections grow downward row by row, the rule runs through all twenty dots, the Addresses cells grow to hold several numbers and the caption counts all of them | rendering-postmortem | 48 |
+| `1512-pm-note-element` | A note element of the drawing stands to the right of the band and the sections (the widest block sets the position) | rendering-postmortem | 13 |
+| `1513-pm-dark` | The record under the night theme: the band, the dots and the rule of the timeline, the factor cards, the table cells and the status chips (white chip, coloured outline and dot) keep their contrast | rendering-postmortem | 27 |
+| `1514-req-full` | A full record: the band with the record name, the ladder of four stage names and the note, eight requests across all four stages with ticked and empty information boxes, owners, evidence, a request with no needs (no tally) and the caption | rendering-request-management | 12 |
+| `1515-req-worked` | The worked example of the chapter: three stages (new, working, done), three requests with a ticked and an empty information box, one request with no needs and the caption | rendering-request-management | 7 |
+| `1516-req-no-needs` | A request with no needs items: the Information cell is empty and no tally is drawn; a request with needs items has its tally | rendering-request-management | 6 |
+| `1517-req-all-provided` | A request with every needs item provided: all boxes are filled with a tick and the tally is 3 of 3; nothing says that the request is complete | rendering-request-management | 5 |
+| `1518-req-provided-extra` | A provided item that matches no needs item is a warning: it is drawn on its own line after the needs items with a filled ticked box and the words (not in needs); it is not counted in the tally | rendering-request-management | 6 |
+| `1519-req-item-case` | Items written in other capitals and with spaces at both ends ( START DATE , manager approval) match the needs items: no diagnostic, the needs items are drawn as written in needs | rendering-request-management | 5 |
+| `1520-req-stage-missing` | A request with no stage is a warning: the Progress cell is empty apart from a strip of empty boxes, and the request is counted in the first number of the caption only | rendering-request-management | 6 |
+| `1521-req-stage-unknown` | A stage that is not one of the stages is an error: the text is drawn as written, the strip is empty and the request is counted in the first number of the caption only | rendering-request-management | 6 |
+| `1522-req-stages-one` | req_stages with one name is an error: the ladder has one box and the strip has one box | rendering-request-management | 5 |
+| `1523-req-stages-repeat` | A stage name written twice (also in other capitals) is an error: both names are drawn in the ladder and the first one is used when a stage is read | rendering-request-management | 6 |
+| `1524-req-stages-missing` | No req_stages is a warning while drafting and an error in a review: no stage can be read, so the stages are drawn as written without a ladder or a strip and the caption has the number of requests only | rendering-request-management | 6 |
+| `1525-req-no-board` | No record name is a warning while drafting and an error in a review: the band holds the ladder and the note only | rendering-request-management | 5 |
+| `1526-req-kind-unknown` | A kind other than request is an error: the request is drawn like any other | rendering-request-management | 6 |
+| `1527-req-kind-missing` | A request with no kind is accepted: no diagnostic, it is drawn like any other request | rendering-request-management | 5 |
+| `1528-req-fulfilled-outstanding` | A request at the last stage with information outstanding is a warning (fulfilled with information outstanding): the empty box and the tally 1 of 2 show what is missing | rendering-request-management | 5 |
+| `1529-req-fulfilled-no-evidence` | A request at the last stage with no evidence is a warning (fulfilled without evidence): the Evidence cell is empty | rendering-request-management | 5 |
+| `1530-req-no-owner` | A request with no owner is a warning: the Owner cell is empty | rendering-request-management | 6 |
+| `1531-req-duplicate-ids` | Two requests with the same id text (compared ignoring capitals and spaces at both ends) are a warning: both are drawn as written | rendering-request-management | 6 |
+| `1532-req-empty` | A record with no requests is a warning: the band and the table head are drawn and the caption is 0 requests (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-request-management | 5 |
+| `1533-req-two-stages` | A ladder of two stages: two boxes in the band and two small boxes in each strip | rendering-request-management | 6 |
+| `1534-req-eight-stages` | A ladder of eight stages with long names: the chips wrap onto a second line of the band and each strip has eight small boxes, the Progress column widens to hold the strip | rendering-request-management | 7 |
+| `1535-req-long-text` | Long text wraps at spaces in every column (record name, note, stage names, id, request, note, requester, owner, needs items, provided items, stage and evidence) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-request-management | 6 |
+| `1536-req-many` | Sixteen requests with all four stages and several needs items: the table grows downward row by row, the tallies count the matched items and the caption counts all of them | rendering-request-management | 20 |
+| `1537-req-note-element` | A note element of the drawing stands to the right of the band and the table (the widest block sets the position) | rendering-request-management | 7 |
+| `1538-req-dark` | The record under the night theme: the band, the ladder, the information boxes with their ticks (a filled box takes the accent of the theme and the tick the surface colour), the empty boxes, the progress strips and the table cells keep their contrast | rendering-request-management | 13 |
+| `1539-mon-full` | A full snapshot: the band with the name, the as-of moment, the stale limit and the note; eight sources with all three states (ok, warning, critical), both freshness words, bad above and bad below, a source with no thresholds, labels that move to a second line; six events across all severities, one that matches no source and one with no severity; the caption | rendering-monitoring | 21 |
+| `1540-mon-worked` | The worked example of the chapter: stale after 10 minutes, a source that is ok and fresh with a gauge from 0 to the nice maximum 100, a source with bad below that is warning and stale on a gauge from 0 to 25, and one event | rendering-monitoring | 10 |
+| `1541-mon-no-threshold` | A source with a value and no threshold has no state chip: the gauge is drawn with its marker and the end labels only | rendering-monitoring | 8 |
+| `1542-mon-warn-only` | Only warn written: the state is ok below it and warning from it (never critical) | rendering-monitoring | 8 |
+| `1543-mon-crit-only` | Only crit written: the state is ok below it and critical from it (never warning) | rendering-monitoring | 8 |
+| `1544-mon-on-threshold` | A value exactly on a threshold is the worse state: 70 on warn 70 is warning, 90 on crit 90 is critical, and with bad below 30 on warn 30 is warning and 10 on crit 10 is critical | rendering-monitoring | 10 |
+| `1545-mon-off-scale` | A value outside the gauge range is drawn clamped at the end of the bar with the words off scale beside the marker (high and low); a threshold outside the range has no tick and its label ends with (off scale) | rendering-monitoring | 9 |
+| `1546-mon-range-error` | min not less than max is an error: the source has no bar, the words no scale are drawn and the state is still worked out | rendering-monitoring | 8 |
+| `1547-mon-warn-above-crit` | With bad above, warn greater than crit is an error: both ticks and the state (the crit test comes first) are still drawn | rendering-monitoring | 7 |
+| `1548-mon-warn-below-reversed` | With bad below, warn less than crit is an error: both ticks are still drawn | rendering-monitoring | 7 |
+| `1549-mon-bad-word` | A bad word that is not above or below is an error: no state chip is drawn, the gauge is drawn | rendering-monitoring | 7 |
+| `1550-mon-value-text` | A value that is not a finite number is an error: the text is drawn as written in the Value cell, no marker and no state | rendering-monitoring | 8 |
+| `1551-mon-no-value` | A source with no value is a warning: the Value cell is empty, the gauge has its ticks and no marker, and there is no state | rendering-monitoring | 8 |
+| `1552-mon-negative-age` | A negative age is an error: the age is drawn as written and no freshness chip is drawn | rendering-monitoring | 8 |
+| `1553-mon-stale-zero` | mon_stale 0 is an error: no freshness chip is drawn and the band has no stale line | rendering-monitoring | 7 |
+| `1554-mon-no-stale` | No mon_stale: no freshness chip is drawn and the band has no stale line; the age is still drawn | rendering-monitoring | 8 |
+| `1555-mon-float-noise` | Float noise does not flip a state: 0.1 + 0.2 (0.30000000000000004) on warn 0.3 is warning and 0.7 - 0.4 on crit 0.3 with bad below is critical, because numbers are rounded to 12 significant digits first | rendering-monitoring | 9 |
+| `1556-mon-severity-unknown` | An unknown severity is an error: the word is drawn as written in a grey chip; a missing severity is drawn blank | rendering-monitoring | 10 |
+| `1557-mon-event-no-source` | An event whose source matches no source title is a warning: the source text is drawn as written; a match ignores capital letters and spaces at both ends | rendering-monitoring | 10 |
+| `1558-mon-no-events` | No event: the Events section is drawn with its heading and the words none written | rendering-monitoring | 7 |
+| `1559-mon-no-sources` | No source: the Sources section is drawn with its heading and the words none written | rendering-monitoring | 7 |
+| `1560-mon-empty` | A snapshot with no source and no event is a warning: the band is drawn, both sections say none written and the caption is 0 sources (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-monitoring | 6 |
+| `1561-mon-duplicate-titles` | Two sources with the same title (compared ignoring capital letters and spaces at both ends) are a warning: both are drawn as written | rendering-monitoring | 8 |
+| `1562-mon-no-board` | No snapshot name is a warning while drafting and an error in a review: the band holds the as-of moment, the stale line and the note | rendering-monitoring | 7 |
+| `1563-mon-no-asof` | No as-of moment is a warning while drafting and an error in a review: the band holds the name and the note | rendering-monitoring | 7 |
+| `1564-mon-kind-unknown` | A kind that is neither source nor event is an error: the element is listed under Kind not understood with the kind as written and is counted nowhere | rendering-monitoring | 9 |
+| `1565-mon-kind-missing` | A source with no kind is accepted: no diagnostic, it is drawn like any other source | rendering-monitoring | 7 |
+| `1566-mon-long-text` | Long text wraps at spaces in every column (name, as-of, note, source title, observed time, unit, note, event time, source, text and note) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-monitoring | 10 |
+| `1567-mon-many` | Fourteen sources and twelve events: the tables grow downward row by row and the caption counts all of them | rendering-monitoring | 33 |
+| `1568-mon-note-element` | A note element of the drawing stands to the right of the band and the tables (the widest block sets the position) | rendering-monitoring | 12 |
+| `1569-mon-dark` | The snapshot under the night theme: the band, the chips (white chip, coloured outline and dot), the bars, their filled parts, the markers, the ticks and the labels keep their contrast | rendering-monitoring | 21 |
+| `1570-chg-full` | A full log: the band with the log name and the note, eight changes across all six statuses and all four outcomes, criteria ticked and empty with their tallies, approval records with all three decisions, affected lists, results and the caption | rendering-change-enablement | 12 |
+| `1571-chg-worked` | The worked example of the chapter: three changes with a ticked and an empty criterion box, an approval record with its chip, a status chip and an outcome with its result, and the caption | rendering-change-enablement | 7 |
+| `1572-chg-no-criteria` | A change with no criteria: the Review criteria cell is empty and no tally is drawn; a change with criteria has its tally | rendering-change-enablement | 6 |
+| `1573-chg-all-met` | A change with every criterion met: all boxes are filled with a tick and the tally is 3 of 3; nothing says that the change was good | rendering-change-enablement | 5 |
+| `1574-chg-met-extra` | A met item that matches no criterion is a warning: it is drawn on its own line after the criteria with a filled ticked box and the words (not in criteria); it is not counted in the tally | rendering-change-enablement | 5 |
+| `1575-chg-criteria-case` | Items written in other capitals and with spaces at both ends ( SIGNAL SURVEY PASSED , guest network works) match the criteria: no diagnostic, the criteria are drawn as written in criteria | rendering-change-enablement | 5 |
+| `1576-chg-approval-no-colon` | An approval record with no colon is an error: it is drawn as written, without a chip; the record that parses has its chip | rendering-change-enablement | 5 |
+| `1577-chg-decision-unknown` | A decision that is not approved, rejected or deferred is an error (also approved in capitals): the word is drawn as written in a grey chip | rendering-change-enablement | 5 |
+| `1578-chg-who-colon` | A Who text with a colon is split at the last colon: Change board: night shift is the person and deferred the decision | rendering-change-enablement | 5 |
+| `1579-chg-no-approval` | A scheduled, implemented or closed change with no approved record is a warning (status without a recorded approval): the Approval records cell holds only what was written (here a deferred record, none and none) | rendering-change-enablement | 7 |
+| `1580-chg-rejected-scheduled` | A rejected record on a change whose status is scheduled is a warning; the same record on a proposed change is not | rendering-change-enablement | 6 |
+| `1581-chg-outcome-early` | An outcome on a proposed change is a warning (an outcome too early): the chip and the result are drawn as written | rendering-change-enablement | 5 |
+| `1582-chg-closed-no-outcome` | A closed change with no outcome is a warning: the Outcome cell is empty | rendering-change-enablement | 5 |
+| `1583-chg-no-plan` | A change with no plan is a warning: the Plan cell is empty | rendering-change-enablement | 6 |
+| `1584-chg-no-affected` | A change with no affected objects is a warning: the Affected cell is empty | rendering-change-enablement | 6 |
+| `1585-chg-status-unknown` | A status that is not one of the six words is an error (also Closed in capitals): the word is drawn as written in a grey chip and the change is counted in the first number of the caption only | rendering-change-enablement | 7 |
+| `1586-chg-status-missing` | A change with no status is accepted: the Status cell is blank and the change is counted in the first number of the caption only | rendering-change-enablement | 6 |
+| `1587-chg-outcome-unknown` | An outcome that is not one of the four words is an error: the word is drawn as written in a grey chip with the result under it | rendering-change-enablement | 5 |
+| `1588-chg-kind-unknown` | A kind other than change is an error: the change is drawn like any other | rendering-change-enablement | 6 |
+| `1589-chg-kind-missing` | A change with no kind is accepted: no diagnostic, it is drawn like any other change | rendering-change-enablement | 5 |
+| `1590-chg-duplicate-ids` | Two changes with the same id text (compared ignoring capitals and spaces at both ends) are a warning: both are drawn as written | rendering-change-enablement | 6 |
+| `1591-chg-no-log` | No log name is a warning while drafting and an error in a review: the band holds the note only | rendering-change-enablement | 5 |
+| `1592-chg-empty` | A log with no changes is a warning: the band and the table head are drawn and the caption is 0 changes (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-change-enablement | 5 |
+| `1593-chg-long-text` | Long text wraps at spaces in every column (log name, note, id, change, note, type, affected, plan, criteria, met, approval person, status chip and outcome with its result) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-change-enablement | 6 |
+| `1594-chg-many` | Fourteen changes with all six statuses and all four outcomes: the table grows downward row by row and the caption counts all of them | rendering-change-enablement | 18 |
+| `1595-chg-many-approvals` | One change with six approval records (all three decisions, one person with a long name, one record split at the last colon): every record is on its own line and the row grows to hold them all | rendering-change-enablement | 5 |
+| `1596-chg-note-element` | A note element of the drawing stands to the right of the band and the table (the widest block sets the position) | rendering-change-enablement | 7 |
+| `1597-chg-dark` | The log under the night theme: the band, the chips (white chip, coloured outline and dot), the criteria boxes with their ticks (a filled box takes the accent of the theme and the tick the surface colour), the empty boxes and the table cells keep their contrast | rendering-change-enablement | 12 |
+| `1598-slr-full` | A full review: the band with the review name, the agreement and the note, eight objectives (availability computed from good and total, latency, error rate, both goals, met and missed, one exactly on its target) with the gauge, the result chip and the signed margin, and the caption | rendering-service-level-review | 12 |
+| `1599-slr-worked` | The worked example of the chapter: three objectives, one computed from good and total with a written range, one at most and met, one at most and missed, the margins with their signs, and the caption | rendering-service-level-review | 7 |
+| `1600-slr-no-observation` | An objective with a target and no observation is a warning: no observation, no marker, no result and no margin; the gauge shows the target tick; the caption counts the objective in n only | rendering-service-level-review | 6 |
+| `1601-slr-observed-and-good` | An observed number written together with good and total is an error: the observation is not used, so there is no marker, no result and no margin; the written numbers are drawn as written (the observed number in the Observed cell and under it good and total in small type, without the words computed from) | rendering-service-level-review | 5 |
+| `1602-slr-only-good` | Only good, without total (and only total, without good), is an error: no observation, no marker and no result; the written number is drawn as written in small type in the Observed cell | rendering-service-level-review | 6 |
+| `1603-slr-total-zero` | A total of 0 is an error (the total must be greater than 0): no observation and no result; the written good and total are drawn as written | rendering-service-level-review | 5 |
+| `1604-slr-good-over-total` | A good number greater than the total is an error: no observation and no result; the written good and total are drawn as written | rendering-service-level-review | 5 |
+| `1605-slr-good-negative` | A negative good number is an error: no observation and no result; the written good and total are drawn as written | rendering-service-level-review | 5 |
+| `1606-slr-target-not-number` | A target that is not a finite number is an error: the text is drawn as written in the Target cell, with no symbol, no tick, no result and no margin; an observed that is not a number is drawn as written in the Observed cell | rendering-service-level-review | 6 |
+| `1607-slr-no-goal` | A target with no goal is a warning: the number is drawn with no symbol, there is no result, and the margin is still drawn (it needs only the target and the observation) | rendering-service-level-review | 5 |
+| `1608-slr-goal-unknown` | A goal that is not atleast or atmost is an error (also AtLeast in capitals): the word is drawn as written in place of the symbol, and there is no result | rendering-service-level-review | 6 |
+| `1609-slr-no-window` | An objective with no window is a warning: the Window cell is empty and everything else is drawn | rendering-service-level-review | 5 |
+| `1610-slr-range-error` | A minimum that is not below the maximum is an error: no gauge range, the words no scale and the target label; the result and the margin are still computed | rendering-service-level-review | 6 |
+| `1611-slr-off-scale` | An observation outside the written range is drawn at the nearest end with the words off scale (above the maximum, below the minimum); a target outside the range is labelled (off scale) and has no tick | rendering-service-level-review | 8 |
+| `1612-slr-float-noise` | The 12 significant digit rule: 0.1 + 0.2 is written as 0.30000000000000004 and is met against an at most target of 0.3 and an at least target of 0.3 (the margin is 0); one third of a hundred is computed as 33.3333333333 and meets a target of 33.3333333333 exactly | rendering-service-level-review | 7 |
+| `1613-slr-display-rounding` | Display rounds to at most 4 decimals but the comparison does not: 2 of 3 is 66.6666666667 and is drawn as 66.6667, the target 66.6667 is missed, and the margin of -0.0000333333 is drawn as -0 (the sign is kept); an observation of 12.3 against 12.3 is met with margin 0 | rendering-service-level-review | 7 |
+| `1614-slr-computed-unit` | A computed observation takes the unit % unless a unit is written (here pct is kept); an observed number takes only the unit written | rendering-service-level-review | 7 |
+| `1615-slr-kind-unknown` | A kind other than objective is an error: the objective is drawn like any other | rendering-service-level-review | 5 |
+| `1616-slr-kind-missing` | An objective with no kind is accepted: no diagnostic, drawn like any other | rendering-service-level-review | 5 |
+| `1617-slr-duplicate-ids` | Two objectives with the same id text (compared ignoring capitals and spaces at both ends) are a warning: both are drawn as written | rendering-service-level-review | 6 |
+| `1618-slr-no-review` | No review name is a warning while drafting and an error in a review: the band holds the agreement and the note only | rendering-service-level-review | 5 |
+| `1619-slr-empty` | A review with no objectives is a warning: the band and the table head are drawn and the caption is 0 objectives (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-service-level-review | 5 |
+| `1620-slr-long-text` | Long text wraps at spaces in every column (review name, agreement, note, id, objective, service, measure, window, unit, target, observed, margin and note) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-service-level-review | 6 |
+| `1621-slr-many` | Fourteen objectives, goals both ways, computed and typed observations, met and missed: the table grows downward row by row and the caption counts all of them | rendering-service-level-review | 18 |
+| `1622-slr-note-element` | A note element of the drawing stands to the right of the band and the table (the widest block sets the position) | rendering-service-level-review | 7 |
+| `1623-slr-dark` | The review under the night theme: the band, the chips (white chip, coloured outline and dot), the gauge bar, its filled part, the target tick (a filled shape) and the observation marker take colours that stay readable, and the table cells keep their contrast | rendering-service-level-review | 12 |
+| `1624-sup-full` | A full record: the band with the record name, the two party boxes and the note, five commitments across all four statuses, four issues across all three statuses concerning commitments, four handoffs, all four agreed words with their ticks, the Concerns matches and the caption | rendering-supplier-collaboration | 22 |
+| `1625-sup-worked` | The worked example of the chapter: two commitments (one accepted and confirmed by both, one open and confirmed by the supplier), one issue concerning the first (open, confirmed by the buyer) and one handoff of the second, with the numbers, the Concerns matches, the ticks and the caption | rendering-supplier-collaboration | 13 |
+| `1626-sup-no-commitments` | No commitments: the Commitments heading is drawn with the words none written, the other two sections are drawn as usual and the caption starts with 0 commitments | rendering-supplier-collaboration | 12 |
+| `1627-sup-no-issues` | No issues: the Issues heading is drawn with the words none written | rendering-supplier-collaboration | 13 |
+| `1628-sup-no-handoffs` | No handoffs: the Handoffs heading is drawn with the words none written | rendering-supplier-collaboration | 13 |
+| `1629-sup-concerns-missing` | An issue and a handoff that concern a commitment id nobody wrote are warnings: the Concerns cell holds the text as written, with no C number; an issue with no commitment text has an empty cell | rendering-supplier-collaboration | 13 |
+| `1630-sup-concerns-first` | Two commitments with the same id text (a warning): an issue that concerns that id is matched to the first, ignoring capital letters and spaces at both ends, and drawn as C1 followed by the id as written on the commitment | rendering-supplier-collaboration | 11 |
+| `1631-sup-party-case` | A party text that differs from the name only in capital letters or in spaces at both ends matches (no diagnostic) and is drawn as written | rendering-supplier-collaboration | 12 |
+| `1632-sup-party-unmatched` | A party, raised, from or to text that matches neither party is a warning: it is drawn as written | rendering-supplier-collaboration | 12 |
+| `1633-sup-from-equals-to` | A handoff whose from equals its to (ignoring capital letters and spaces at both ends) is a warning: it is drawn as written | rendering-supplier-collaboration | 10 |
+| `1634-sup-disputed-both` | A disputed commitment confirmed by both is a warning (disputed but confirmed by both): both boxes are ticked and the chip says disputed | rendering-supplier-collaboration | 9 |
+| `1635-sup-no-evidence` | A delivered or accepted commitment with no evidence is a warning: the Evidence cell is empty; an open commitment with no evidence is not | rendering-supplier-collaboration | 10 |
+| `1636-sup-status-commitment` | A commitment status that is not open, delivered, accepted or disputed (also Open with a capital, and resolved, which belongs to issues) is an error: the word is drawn as written in a grey chip and is not counted | rendering-supplier-collaboration | 11 |
+| `1637-sup-status-issue` | An issue status that is not open, resolved or withdrawn (delivered belongs to commitments) is an error: the word is drawn as written in a grey chip and is not counted | rendering-supplier-collaboration | 12 |
+| `1638-sup-status-missing` | A missing status is allowed: no chip is drawn and the entry is not counted in a status | rendering-supplier-collaboration | 10 |
+| `1639-sup-agreed-words` | The four agreed words one after the other (both, buyer, supplier, none) and a missing word: both ticked, the first ticked, the second ticked, neither, and neither with no word | rendering-supplier-collaboration | 12 |
+| `1640-sup-agreed-unknown` | An agreed word that is not both, buyer, supplier or none (also Both with a capital) is an error: the word is drawn as written and neither box is ticked | rendering-supplier-collaboration | 11 |
+| `1641-sup-kind-unknown` | A kind that is not commitment, issue or handoff is an error: the element is listed under the last heading Kind missing or unknown with the kind written, and is not counted | rendering-supplier-collaboration | 12 |
+| `1642-sup-kind-missing` | An element with no kind is a warning while drafting and an error in a review: it is listed under the last heading and is not counted | rendering-supplier-collaboration | 12 |
+| `1643-sup-duplicate-ids` | Two commitments with the same id text and two issues with the same id text (compared ignoring capital letters and spaces at both ends) are warnings: all four are drawn; two handoffs with the same id are not a diagnostic | rendering-supplier-collaboration | 15 |
+| `1644-sup-no-record` | No record name is a warning while drafting and an error in a review: the band holds the two party boxes and the note only | rendering-supplier-collaboration | 10 |
+| `1645-sup-no-parties` | Missing party names are warnings while drafting and errors in a review: the two boxes are drawn with their labels Buyer and Supplier and no name; a party text then matches nothing and is a warning | rendering-supplier-collaboration | 10 |
+| `1646-sup-empty` | A record with no entries is a warning: the band, three headings with the words none written and the caption 0 commitments, 0 issues, 0 handoffs: 0 confirmed by both (the only element is a note, which is unavoidable because a picture needs one element to belong to) | rendering-supplier-collaboration | 7 |
+| `1647-sup-long-text` | Long text wraps at spaces in every column of the three tables (record, buyer, supplier, note, id, entry, note, party, due, status word, evidence, raised by, concerns, from, to, time and agreed word) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-supplier-collaboration | 13 |
+| `1648-sup-many-commitments` | Twelve commitments, all four statuses and all four agreed words: the table grows downward row by row, the numbers run C1 to C12 and the caption counts them | rendering-supplier-collaboration | 19 |
+| `1649-sup-many-issues` | Eight issues across all three statuses, each concerning one of three commitments: the numbers run I1 to I8 and every Concerns cell holds a C number and the id | rendering-supplier-collaboration | 19 |
+| `1650-sup-many-handoffs` | Eight handoffs in both directions, each concerning one of three commitments: the numbers run H1 to H8 | rendering-supplier-collaboration | 19 |
+| `1651-sup-note-element` | A note element of the drawing stands to the right of the band and the tables (the widest block sets the position) | rendering-supplier-collaboration | 12 |
+| `1652-sup-dark` | The record under the night theme: the band and the two party boxes, the chips (white chip, coloured outline and dot), the boxes B and S (a ticked box takes the accent of the theme and the tick, a filled shape, the surface colour), the empty boxes and the table cells keep their contrast | rendering-supplier-collaboration | 22 |
+| `1653-val-full` | A full plan: the band with the plan name, the intended use and the note, four stakeholder chips with their concerns, eight scenarios across all four results with criteria ticked and not, the matched stakeholder titles, the tallies, the observations and the caption | rendering-validation-plan | 17 |
+| `1654-val-worked` | The worked example of the chapter: two stakeholders and two scenarios (one passed with every criterion met, one failed with one of two criteria met), with the chips, the boxes, the ticks, the tallies and the caption | rendering-validation-plan | 9 |
+| `1655-val-no-criteria` | A scenario with no criteria is a warning: the cell is empty and there is no tally | rendering-validation-plan | 9 |
+| `1656-val-all-met` | Every criterion of a scenario is recorded as met: all boxes are ticked and the tally is n of n | rendering-validation-plan | 9 |
+| `1657-val-met-extra` | A met item that matches no criterion is a warning: it is drawn after the criteria with a ticked box and the words (not in criteria), and is not counted in the tally | rendering-validation-plan | 7 |
+| `1658-val-case-match` | Stakeholder and met texts that differ from the written ones only in capital letters or in spaces at both ends match (no diagnostic): the matched title is drawn as the stakeholder element wrote it | rendering-validation-plan | 8 |
+| `1659-val-no-stakeholders` | A scenario with no stakeholders is a warning: the cell is empty | rendering-validation-plan | 8 |
+| `1660-val-stakeholder-unknown` | A scenario that names a stakeholder that no element has is an error: the text is drawn as written next to the matched title | rendering-validation-plan | 7 |
+| `1661-val-unused-stakeholder` | A stakeholder named by no scenario is a warning: its chip is still drawn | rendering-validation-plan | 11 |
+| `1662-val-passed-outstanding` | A passed scenario with a criterion not recorded as met is a warning (passed with criteria outstanding): the box stays empty, the tally is 1 of 2 and the chip says passed | rendering-validation-plan | 7 |
+| `1663-val-passed-no-observation` | A passed scenario with no observation is a warning: the Observed cell is empty; a failed scenario with no observation is not | rendering-validation-plan | 8 |
+| `1664-val-result-unknown` | A result that is not not run, passed, failed or inconclusive (also Passed with a capital) is an error: the word is drawn as written in a grey chip and is not counted | rendering-validation-plan | 9 |
+| `1665-val-result-missing` | A missing result is allowed: no chip is drawn and the scenario is counted in the first number of the caption only | rendering-validation-plan | 8 |
+| `1666-val-kind-missing` | An element with no kind is a warning while drafting and an error in a review: it is listed under the last heading and is not counted | rendering-validation-plan | 9 |
+| `1667-val-kind-unknown` | A kind that is not stakeholder or scenario is an error: the element is listed under the last heading Kind missing or unknown with the kind written, and is not counted | rendering-validation-plan | 9 |
+| `1668-val-duplicates` | Two scenarios with the same id text (compared ignoring capital letters and spaces at both ends) and two stakeholders with the same title are warnings: all of them are drawn | rendering-validation-plan | 9 |
+| `1669-val-no-plan` | No plan name is a warning while drafting and an error in a review: the band holds the intended use and the note only | rendering-validation-plan | 11 |
+| `1670-val-no-use` | No intended use is a warning while drafting and an error in a review: the band holds the plan name only, with no Intended use heading | rendering-validation-plan | 11 |
+| `1671-val-empty` | A plan with no scenarios is a warning (and the stakeholder is named by no scenario, a second warning): the band, the chip, the table head and the caption 0 scenarios; 1 stakeholder | rendering-validation-plan | 6 |
+| `1672-val-long-text` | Long text wraps at spaces in every column and in the chips (plan, intended use, note, stakeholder, concern, id, scenario, note, criteria, observed and result word) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-validation-plan | 8 |
+| `1673-val-many-scenarios` | Fourteen scenarios, all four results and a different number of criteria: the table grows downward row by row, the numbers run 1 to 14 and the caption counts them | rendering-validation-plan | 21 |
+| `1674-val-many-stakeholders` | Eight stakeholders: the chips run left to right and a chip that would pass the right edge of the band starts a new line | rendering-validation-plan | 14 |
+| `1675-val-note-element` | A note element of the drawing stands to the right of the band and the table (the widest block sets the position) | rendering-validation-plan | 10 |
+| `1676-val-dark` | The plan under the night theme: the band, the chips, the result chips (white chip, coloured outline and dot), the boxes (a ticked box takes the accent of the theme and the tick, a filled shape, the surface colour), the empty boxes and the table cells keep their contrast | rendering-validation-plan | 17 |
+| `1677-rbac-full` | A full record: the band with the record name, the scope and the note, five roles with holders (two with inheritance), five resources, twelve grants across all six actions with allow and deny, the matrix with its chips and the caption | rendering-role-based-access | 22 |
+| `1678-rbac-worked` | The worked example of the chapter: two roles (one inheriting from the other), two resources and three grants (one deny), with the roles list, the matrix cells, the chips, the square and the caption | rendering-role-based-access | 13 |
+| `1679-rbac-unmatched-role` | A grant that names a role that no element has is a warning: it is drawn under Grants not placed as written text and in no cell | rendering-role-based-access | 14 |
+| `1680-rbac-unmatched-resource` | A grant that names a resource that no element has is a warning: it is drawn under Grants not placed as written text and in no cell | rendering-role-based-access | 14 |
+| `1681-rbac-no-role-named` | A grant that names no role and no resource gets two warnings: Grants not placed shows no role written and no resource written | rendering-role-based-access | 12 |
+| `1682-rbac-case-match` | Role and resource texts that differ from the written titles only in capital letters or in spaces at both ends match (no diagnostic): the grant is placed in the cell of the role and resource as the elements wrote them | rendering-role-based-access | 13 |
+| `1683-rbac-merged-cell` | Two grants for the same role and resource stand in the same cell, one block under the other in the order written, each with its chips and its title and note | rendering-role-based-access | 11 |
+| `1684-rbac-conflict` | An allow and a deny for the same role, resource and action are a warning (recorded both allow and deny): both chips are drawn, the allow chip and the deny chip with its square | rendering-role-based-access | 10 |
+| `1685-rbac-action-unknown` | An action word that is not read, write, delete, admin, approve or none (also Read with a capital) is an error: the word is drawn as written in a grey chip | rendering-role-based-access | 10 |
+| `1686-rbac-none-with-other` | none written with another action is a warning: both chips are drawn; none alone is not | rendering-role-based-access | 13 |
+| `1687-rbac-no-actions` | A grant with no action is a warning: its title is drawn in the cell without a chip | rendering-role-based-access | 10 |
+| `1688-rbac-effect-unknown` | An effect other than allow or deny is an error: the chip is grey with the effect as written in front of the action, and the grant is counted in the grants only | rendering-role-based-access | 10 |
+| `1689-rbac-inherit-unmatched` | An inherits title that matches no role is a warning: the title is drawn as written after inherits: | rendering-role-based-access | 12 |
+| `1690-rbac-inherit-self` | A role that inherits from itself is a warning: the title is drawn as recorded | rendering-role-based-access | 10 |
+| `1691-rbac-inherit-cycle` | Roles that inherit from each other in a cycle are one warning: the inherits lines are drawn as recorded and never resolved | rendering-role-based-access | 16 |
+| `1692-rbac-no-holders` | A role with no holders is a warning: the Holders cell is empty | rendering-role-based-access | 12 |
+| `1693-rbac-kind-missing` | An element with no kind is a warning while drafting and an error in a review: it is listed under the last heading and is not counted | rendering-role-based-access | 12 |
+| `1694-rbac-kind-unknown` | A kind that is not role, resource or grant is an error: the element is listed under the last heading Kind missing or unknown with the kind written, and is not counted | rendering-role-based-access | 12 |
+| `1695-rbac-duplicates` | Two roles and two resources with the same title (compared ignoring capital letters and spaces at both ends) are warnings: all of them are drawn and a grant is placed against the first | rendering-role-based-access | 13 |
+| `1696-rbac-no-record` | No record name is a warning while drafting and an error in a review: the band holds the scope and the note only | rendering-role-based-access | 21 |
+| `1697-rbac-no-scope` | No scope: the band holds the record name only, with no Scope heading | rendering-role-based-access | 21 |
+| `1698-rbac-empty` | A record with no roles is a warning: the band, the head of the matrix (the corner and the resource) and the caption 0 roles, 1 resource | rendering-role-based-access | 6 |
+| `1699-rbac-no-resources` | Roles but no resources: the roles list and a matrix of the corner and the role rows only; every grant is under Grants not placed | rendering-role-based-access | 13 |
+| `1700-rbac-long-text` | Long text wraps at spaces in every part (record, scope, note, role, id, note, holders, inherits, resource, id, note, grant title and note, the unplaced grant) and a word wider than its column widens the column; rows grow and nothing is cut | rendering-role-based-access | 15 |
+| `1701-rbac-wide-matrix` | Twelve roles and eight resources with grants spread across the cells: a wide matrix, the numbers run R1 to R12 and S1 to S8, rows grow with the chips and the caption counts them | rendering-role-based-access | 39 |
+| `1702-rbac-note-element` | A note element of the drawing stands to the right of the band and the tables (the widest block sets the position) | rendering-role-based-access | 14 |
+| `1703-rbac-dark` | The record under the night theme: the band, the chips (white chip, coloured outline and dot), the deny squares (filled shapes, never stroked-only marks), the head cells and the matrix cells keep their contrast | rendering-role-based-access | 22 |
+| `1704-runlin-full` | A full record: the band with the record name, the namespace and the note, three jobs, six runs across all five states, six datasets (a dataset used by several runs is drawn once for each use), eight events across all six types and the caption | rendering-run-lineage | 22 |
+| `1705-runlin-worked` | The worked example of the chapter: one job with two runs (one completed, one failed), three datasets, two events, with the dataset boxes, the arrows and their heads, the run boxes with the chips, the events table and the caption | rendering-run-lineage | 10 |
+| `1706-runlin-no-runs` | A job with no runs draws the job strip and the words no runs written (no diagnostic); the next job follows | rendering-run-lineage | 10 |
+| `1707-runlin-run-without-job` | A run that names no job, and a run whose job matches no job (the text is drawn as written), is a warning: both stand under the heading Runs without a job, after the job sections | rendering-run-lineage | 10 |
+| `1708-runlin-job-by-id` | A run whose job text matches only the id of a job (spaces and capital letters ignored) is placed in that job: no diagnostic | rendering-run-lineage | 7 |
+| `1709-runlin-case-match` | Job, dataset and run texts that differ from the written titles only in capital letters or in spaces at both ends match (no diagnostic); the boxes show the titles as the elements wrote them | rendering-run-lineage | 10 |
+| `1710-runlin-input-unmatched` | An input or output that names no dataset is a warning: it is drawn as the text as written in a box with a dashed outline, with an arrow like any other | rendering-run-lineage | 5 |
+| `1711-runlin-unused-datasets` | Datasets named by no run are a warning for each: they stand under the heading Datasets not used, in rows, in the order written | rendering-run-lineage | 11 |
+| `1712-runlin-event-no-run` | An event that names no run, and an event whose run matches no run, are warnings: the table draws the text as written (or no run written) in the Run column | rendering-run-lineage | 12 |
+| `1713-runlin-event-state` | A run whose state is completed but that has a fail event (and a run that is failed but has a complete event) is a warning, once for each run: state and events disagree; both are drawn as written | rendering-run-lineage | 13 |
+| `1714-runlin-no-io` | A run with no inputs and no outputs is a warning: the run box stands alone in its row, with no arrow | rendering-run-lineage | 6 |
+| `1715-runlin-state-unknown` | A run state that is not running, completed, failed, aborted or unknown (also Completed with a capital) is an error: the word is drawn as written in a grey chip and the run is counted in no state; a run with no state is drawn as unknown and counted | rendering-run-lineage | 9 |
+| `1716-runlin-type-unknown` | An event type that is not start, running, complete, fail, abort or other is an error: the word is drawn as written in a grey chip; an event with no type is drawn as other | rendering-run-lineage | 12 |
+| `1717-runlin-kind-unknown` | A kind that is not dataset, job, run or event is an error: the element is listed under the last heading Kind missing or unknown with the kind written, and is not counted | rendering-run-lineage | 9 |
+| `1718-runlin-kind-missing` | An element with no kind is a warning while drafting and an error in a review: it is listed under the last heading and is not counted | rendering-run-lineage | 9 |
+| `1719-runlin-duplicates` | Two jobs, two datasets and two runs with the same title (compared ignoring capital letters and spaces at both ends) are warnings: all of them are drawn and a text is matched to the first | rendering-run-lineage | 10 |
+| `1720-runlin-no-record` | No record name is a warning while drafting and an error in a review: the band holds the namespace and the note only | rendering-run-lineage | 12 |
+| `1721-runlin-no-namespace` | No namespace: the band holds the record name only, with no Namespace heading | rendering-run-lineage | 12 |
+| `1722-runlin-empty` | A record with no job is a warning: the band, the datasets under Datasets not used and the caption 0 jobs | rendering-run-lineage | 6 |
+| `1723-runlin-long-text` | Long text wraps at spaces in every part (record, namespace, note, job, id, note, dataset, id, note, run label, id, note, start, end, job text, unmatched input, event, event note and time) and a word wider than its box widens the column; rows grow and nothing is cut | rendering-run-lineage | 11 |
+| `1724-runlin-many-runs` | Twelve runs of three jobs, some with six inputs, some with six outputs and one (R5) with six of each, and fourteen events: rows grow with the boxes, the arrows end 1/(2n), 3/(2n), ... of the run box from its top and never cross, and the caption counts them | rendering-run-lineage | 34 |
+| `1725-runlin-note-element` | A note element of the drawing stands to the right of the sections and the table (the widest block sets the position) | rendering-run-lineage | 11 |
+| `1726-runlin-dark` | The record under the night theme: the band, the job strips, the dataset and run boxes, the chips (white chip, coloured outline and dot), the arrows and their filled heads, the dashed box of an unmatched dataset and the table keep their contrast | rendering-run-lineage | 23 |
+| `1727-chebcon-entity-keys` | One entity: key attributes (two of them) are underlined, the others are not; the attributes hang below the entity in a row | rendering-chebotko-conceptual | 6 |
+| `1728-chebcon-one-to-many` | A one-to-many relationship between neighbours: the diamond stands between the two entities with the cardinality at each end | rendering-chebotko-conceptual | 10 |
+| `1729-chebcon-many-to-many` | A many-to-many relationship between neighbours | rendering-chebotko-conceptual | 9 |
+| `1730-chebcon-cardinality-forms` | Cardinality as written: (0,1), (1,1), (1,many), a count such as (2,5) and none written (a relationship with no cardinality has no text beside its lines) | rendering-chebotko-conceptual | 12 |
+| `1731-chebcon-triangle` | Three entities and three relationships: the user-tag relationship is a diamond above the row, joined to the tops of its two entities, so no link passes through Video | rendering-chebotko-conceptual | 15 |
+| `1732-chebcon-order-by-relations` | The entities are written in the order Tag, User, Video but the row is User, Video, Tag: the order with the smallest sum of distances between the ends of the relationships | rendering-chebotko-conceptual | 14 |
+| `1733-chebcon-arcs` | Five entities in a chain with three longer relationships (A to C, B to D, A to E): each longer one is a diamond above the row on the lowest level where its range is free, and the lines meet the entity tops side by side | rendering-chebotko-conceptual | 23 |
+| `1734-chebcon-parallel-and-self` | Two relationships between the same two entities (the second stands above the row) and a relationship of an entity with itself (a diamond above it with two lines to its top) | rendering-chebotko-conceptual | 12 |
+| `1735-chebcon-eight-entities` | Eight entities: more than seven are ordered by a walk along the relationships from the first one written, in one row | rendering-chebotko-conceptual | 23 |
+| `1736-chebcon-long-names` | Long names: an entity title wraps in its box, a relationship caption widens its diamond, long attribute names stay in their ovals row and the entities keep their gaps | rendering-chebotko-conceptual | 13 |
+| `1737-chebcon-bare` | Two entities with no attributes and no relationship: two boxes in a row with only their titles | rendering-chebotko-conceptual | 3 |
+| `1738-chebcon-dark` | The triangle under the night theme: the entities, attributes, diamonds, lines and cardinality texts | rendering-chebotko-conceptual | 15 |
+| `1739-chebtab-keys` | One table with queries: a partition key (K), clustering columns with their direction (C down, C up), regular columns, and the one query under the heading QUERIES | rendering-chebotko-logical | 2 |
+| `1740-chebtab-static-collections` | A static column (S) and collection columns (set, list, map) are shown by their declared type; the name cell is as wide as the widest name: type | rendering-chebotko-logical | 2 |
+| `1741-chebtab-two-tables` | Two tables, each with the queries it serves (one query, two queries); the second card is as high as its own rows and queries | rendering-chebotko-logical | 3 |
+| `1742-chebtab-no-queries` | A table with no query is incomplete (a warning in a review): its card has no QUERIES part and the rows end the card; the table beside it has its query | rendering-chebotko-logical | 3 |
+| `1743-chebtab-composite-partition` | A composite partition key (two K columns) and three clustering columns | rendering-chebotko-logical | 2 |
+| `1744-chebtab-long-columns` | Long column names and types: the name cell grows with its text so that added: timestamp never meets the marker cell, and a long type is not cut | rendering-chebotko-logical | 2 |
+| `1745-chebtab-many-columns` | Sixteen columns: the card is as high as its rows, with no empty band under them | rendering-chebotko-logical | 2 |
+| `1746-chebtab-long-title` | A long view title and a long table title: the view is at least as wide as its title, and the table title wraps in the card header | rendering-chebotko-logical | 2 |
+| `1747-chebtab-dark` | The two tables under the night theme: the cells, the markers, the QUERIES heading and the bullets | rendering-chebotko-logical | 3 |
+| `1748-prov-full` | A full record: the band with the record name and the note, four entities, three activities, three agents, ten relations across all six types (each a straight line with a filled head and a badge), the key, the Relations table and the caption | rendering-provenance | 49 |
+| `1749-prov-worked` | The worked example of the chapter: two entities, one activity, one agent and three relations; the band, the three rows, the boxes with their markers, the three lines with their heads and badges (the second line leaves the activity at another place on the edge), the key, the table and the caption | rendering-provenance | 22 |
+| `1750-prov-used` | A relation of type used goes from an activity to an entity: a line from the bottom edge of the activity box to the top edge of the entity box, the head at the entity | rendering-provenance | 15 |
+| `1751-prov-generated` | A relation of type generated goes from an entity to an activity: the head is at the activity | rendering-provenance | 15 |
+| `1752-prov-derived` | A relation of type derived goes from an entity to an entity in the same row: a straight line from the right edge of the left box to the left edge of the right box, the head at the box it was derived from | rendering-provenance | 16 |
+| `1753-prov-attributed` | A relation of type attributed goes from an entity to an agent (two bands apart: the line stays clear of the activity row where it can) | rendering-provenance | 15 |
+| `1754-prov-associated` | A relation of type associated goes from an activity to an agent: the head is at the agent | rendering-provenance | 15 |
+| `1755-prov-delegated` | A relation of type delegated goes from an agent to an agent in the same row: the head is at the agent that was acted for | rendering-provenance | 16 |
+| `1756-prov-end-unmatched` | A relation end that matches no element (and an end that is not written) is a warning: the line is not drawn, there is no badge, and the row of the table shows the text as written with the words no element and the words line not drawn | rendering-provenance | 19 |
+| `1757-prov-wrong-kinds` | A relation whose ends are of the wrong kinds for its type is a warning and is kept: it is drawn as written, a used from an entity to an activity, a derived from an activity to an entity, an attributed from an entity to an activity | rendering-provenance | 26 |
+| `1758-prov-self` | A relation from an element to itself is a warning: no line can be drawn, so the row of the table says line not drawn | rendering-provenance | 17 |
+| `1759-prov-cycle` | Derived relations that form a cycle (the draft from the cleaned data, the cleaned data from the sales data, the sales data from the draft) are one warning, reported once; all three lines are drawn | rendering-provenance | 23 |
+| `1760-prov-case-match` | Ends that differ from the written titles only in capital letters or in spaces at both ends, and ends that name an id, match (no diagnostic); the table shows the title of the element that matched | rendering-provenance | 22 |
+| `1761-prov-duplicates` | Two elements with the same title (ignoring capital letters and spaces at both ends) and two identical relations are warnings: all are drawn, a text is matched to the first element | rendering-provenance | 19 |
+| `1762-prov-unused` | An element named by no relation is a warning for each: the box is drawn like any other | rendering-provenance | 17 |
+| `1763-prov-type-unknown` | A relation type that is not used, generated, derived, attributed, associated or delegated (also Used with a capital) is an error: the word is drawn as written, the line is drawn and the relation is counted under no type | rendering-provenance | 18 |
+| `1764-prov-type-missing` | A relation with no type is a warning: the row of the table says no type written, the line is drawn and the relation is counted under no type | rendering-provenance | 15 |
+| `1765-prov-kind-unknown` | A kind that is not entity, activity, agent or relation is an error: the element is listed under the last heading Kind missing or unknown with the kind written, and is not counted | rendering-provenance | 17 |
+| `1766-prov-kind-missing` | An element with no kind is a warning while drafting and an error in a review: it is listed under the last heading and is not counted | rendering-provenance | 17 |
+| `1767-prov-no-record` | No record name is a warning while drafting and an error in a review: the band holds the note only | rendering-provenance | 22 |
+| `1768-prov-no-agents` | A band with nothing written shows its name and the words none written; relations to agents that do not exist are drawn as written in the table | rendering-provenance | 18 |
+| `1769-prov-no-relations` | Elements and no relation: every element is a warning for being named by no relation, there is no Relations table and the caption counts 0 relations | rendering-provenance | 11 |
+| `1770-prov-empty` | A record with no entity, activity, agent or relation is a warning: the band, the three empty bands with the words none written and the caption 0 entities (the only element is a note, which stands to the right) | rendering-provenance | 10 |
+| `1771-prov-long-text` | Long text wraps at spaces in every part (record, note, title, id, started, ended and note of the boxes, type, ends, role, time, title and note of a relation) and a word wider than a box widens every box; rows grow and nothing is cut | rendering-provenance | 15 |
+| `1772-prov-many` | Six elements in each band and eighteen relations (used 4, generated 4, derived 3, attributed 3, associated 2, delegated 2): the rows are centred, each end is one of five places, and the badges stand clear of the boxes, the other lines and each other | rendering-provenance | 81 |
+| `1773-prov-crossing` | Relations between boxes that are not next to each other: attributed lines from the entity row to the agent row cross the activity row (two agents only, so that the agent row is shifted: a line keeps to a gap between the activity boxes where one exists, else it passes behind a box) and a derived line joins two entities with two boxes between them and passes behind them | rendering-provenance | 42 |
+| `1774-prov-note-element` | A note element of the drawing stands to the right of the bands and the table (the widest block sets the position) | rendering-provenance | 19 |
+| `1775-prov-dark` | The record under the night theme: the band, the three box shapes and the corner marker, the lines with their filled heads, the badges, the key and the table keep their contrast | rendering-provenance | 49 |
+| `1776-term-full` | A full glossary: the band with the glossary name, the scope and the note, ten terms across the three statuses with aliases, definitions, scopes, sources and notes, broader, narrower and related links, a deprecated term replaced by another, the outline with a three-level hierarchy and the roots Food safety, Allergen and Date marking, and the caption | rendering-terminology | 26 |
+| `1777-term-worked` | The worked example of the chapter: three terms, a broader and a narrower link, one related link and the caption; the band, the table with its rows, the outline and the caption | rendering-terminology | 12 |
+| `1778-term-outline` | The outline Broader and narrower with three levels and two roots: the children of a term stand under it one level further in, in the order written; a parent named only by a narrower link counts too | rendering-terminology | 18 |
+| `1779-term-multi-parent` | A term with two broader terms is shown under each of them in the outline; its own children are repeated under both | rendering-terminology | 16 |
+| `1780-term-link-unmatched` | A link that names no term is a warning: it is drawn as written in a dashed box with the words not in this glossary, it is counted under unmatched, and it is not in the outline | rendering-terminology | 10 |
+| `1781-term-case-match` | Links that differ from the written label only in capital letters or in spaces at both ends, and links that name an id, match (no diagnostic); the Links cell shows the number and the label of the term that matched | rendering-terminology | 13 |
+| `1782-term-self` | A link from a term to itself is a warning: it matches that term (the line shows its own number) and is not used in the outline | rendering-terminology | 10 |
+| `1783-term-cycle` | Broader and narrower links that form a cycle (A is broader than B, B than C and C than A) are one warning, reported once; no term has a parent outside the cycle, so the outline takes the first term as a root and shows each repeat with the word (repeats) | rendering-terminology | 15 |
+| `1784-term-both` | A term that is both broader and narrower of the same other term is a warning (and, because the two links point at each other, also a cycle warning) | rendering-terminology | 11 |
+| `1785-term-deprecated-no-replacement` | A deprecated term with no replaced_by is a warning; the chip is red and the Links cell has no replaced by line | rendering-terminology | 10 |
+| `1786-term-replaced-not-deprecated` | replaced_by on a term that is not deprecated (approved, draft or no status) is a warning; the replaced by line is still drawn | rendering-terminology | 12 |
+| `1787-term-no-definition` | A term with no definition is a warning: the Definition cell is empty (the source and the note, when written, still stand there) | rendering-terminology | 10 |
+| `1788-term-duplicates` | Two terms with the same label (ignoring capital letters and spaces at both ends) and a label that is the alias of another term are warnings: all are drawn, a link is matched to the first term | rendering-terminology | 14 |
+| `1789-term-alias-repeated` | An alias repeated within a term (ignoring capital letters) is a warning; every alias is drawn, one on each line | rendering-terminology | 8 |
+| `1790-term-status-unknown` | A status that is not draft, approved or deprecated (also Approved with a capital) is an error: the word is drawn as written in a grey chip and the term is counted under no status | rendering-terminology | 12 |
+| `1791-term-no-status` | Terms with no status word have no chip and are counted under no status: the caption has no colon | rendering-terminology | 10 |
+| `1792-term-kind-unknown` | A kind that is not term is an error: the element is listed under the last heading Kind missing or unknown with the kind written, and is not counted | rendering-terminology | 10 |
+| `1793-term-kind-missing` | An element with no kind is a warning while drafting and an error in a review: it is listed under the last heading and is not counted | rendering-terminology | 10 |
+| `1794-term-no-record` | No glossary name is a warning while drafting and an error in a review: the band holds the scope and the note only | rendering-terminology | 14 |
+| `1795-term-no-band` | No glossary name, scope or note: there is no band, and the table starts under the heading Terms | rendering-terminology | 9 |
+| `1796-term-no-links` | Terms with no links at all: the outline is a flat list of roots in the order written and the caption says 0 links, 0 unmatched | rendering-terminology | 10 |
+| `1797-term-one-term` | One term: the caption uses the singular words (1 term, 1 link) | rendering-terminology | 8 |
+| `1798-term-empty` | A glossary with no term is a warning: the heading Terms and the words none written, the heading Broader and narrower and the words none written, and the caption 0 terms (the only element is a note, which stands to the right) | rendering-terminology | 6 |
+| `1799-term-long-text` | Long text wraps at spaces in every column (name, scope, note, label, id, alias, definition, scope, source, note and links) and a word wider than a column widens the column; rows grow and nothing is cut | rendering-terminology | 11 |
+| `1800-term-many` | Sixteen terms with many links (broader, narrower, related, replaced by and three unmatched): the rows grow, the outline has two roots and four levels, and the caption counts the links | rendering-terminology | 47 |
+| `1801-term-note-element` | A note element of the drawing stands to the right of the table (the widest block sets the position) | rendering-terminology | 11 |
+| `1802-term-dark` | The glossary under the night theme: the band, the table, the chips, the dashed boxes of the unmatched links, the outline and the caption keep their contrast | rendering-terminology | 18 |
+| `1803-handsource-shapes` | Thirteen named shapes in three rows | rendering-handdrawn | 14 |
+| `1804-handsource-usecase` | Use cases (ellipses), an actor, a decision and two processes joined by connectors | rendering-handdrawn | 10 |
+| `1805-handplain-shapes` | Thirteen named shapes with the hand-drawn look: rectangle, rounded box, ellipses, polygons, curves and a figure | rendering-handdrawn | 14 |
+| `1806-hand-shapes` | Thirteen named shapes with the hand-drawn look: rectangle, rounded box, ellipses, polygons, curves and a figure | rendering-handdrawn | 14 |
+| `1807-handplain-usecase` | A graph with ellipse nodes and connectors: the connectors end where they end in the plain drawing | rendering-handdrawn | 10 |
+| `1808-hand-usecase` | A graph with ellipse nodes and connectors: the connectors end where they end in the plain drawing | rendering-handdrawn | 10 |
+| `1809-handplain-table` | A table: its outline and its row and column lines | rendering-handdrawn | 2 |
+| `1810-hand-table` | A table: its outline and its row and column lines | rendering-handdrawn | 2 |
+| `1811-handplain-dense-table` | A grid table with many cell borders: each border is its own wobbling line | rendering-handdrawn | 2 |
+| `1812-hand-dense-table` | A grid table with many cell borders: each border is its own wobbling line | rendering-handdrawn | 2 |
+| `1813-handplain-chart` | A bar chart: bars, axes and gridlines | rendering-handdrawn | 5 |
+| `1814-hand-chart` | A bar chart: bars, axes and gridlines | rendering-handdrawn | 5 |
+| `1815-handplain-matrix` | A matrix of chips | rendering-handdrawn | 18 |
+| `1816-hand-matrix` | A matrix of chips | rendering-handdrawn | 18 |
+| `1817-handplain-canvas` | A canvas of panels | rendering-handdrawn | 10 |
+| `1818-hand-canvas` | A canvas of panels | rendering-handdrawn | 10 |
+| `1819-handplain-record` | A record type (provenance): bands, boxes, arrows, chips and a table | rendering-handdrawn | 49 |
+| `1820-hand-record` | A record type (provenance): bands, boxes, arrows, chips and a table | rendering-handdrawn | 49 |
+| `1821-handplain-kanban` | A Kanban board | rendering-handdrawn | 8 |
+| `1822-hand-kanban` | A Kanban board | rendering-handdrawn | 8 |
+| `1823-handplain-gantt` | A Gantt chart: bars, dependency arrows and a time scale | rendering-handdrawn | 13 |
+| `1824-hand-gantt` | A Gantt chart: bars, dependency arrows and a time scale | rendering-handdrawn | 13 |
+| `1825-handplain-tree` | An organisation chart | rendering-handdrawn | 8 |
+| `1826-hand-tree` | An organisation chart | rendering-handdrawn | 8 |
+| `1827-handplain-mindmap` | A mind map: curved branches | rendering-handdrawn | 6 |
+| `1828-hand-mindmap` | A mind map: curved branches | rendering-handdrawn | 6 |
+| `1829-handplain-fishbone` | A fishbone diagram: slanted lines | rendering-handdrawn | 12 |
+| `1830-hand-fishbone` | A fishbone diagram: slanted lines | rendering-handdrawn | 12 |
+| `1831-handplain-sequence` | A sequence diagram: lifelines and messages | rendering-handdrawn | 6 |
+| `1832-hand-sequence` | A sequence diagram: lifelines and messages | rendering-handdrawn | 6 |
+| `1833-handplain-route-curved` | A curved connector | rendering-handdrawn | 4 |
+| `1834-hand-route-curved` | A curved connector | rendering-handdrawn | 4 |
+| `1835-handplain-route-crossing` | Two connectors that cross | rendering-handdrawn | 7 |
+| `1836-hand-route-crossing` | Two connectors that cross | rendering-handdrawn | 7 |
+| `1837-handplain-chen` | A Chen entity diagram: rectangles, ellipses and diamonds | rendering-handdrawn | 6 |
+| `1838-hand-chen` | A Chen entity diagram: rectangles, ellipses and diamonds | rendering-handdrawn | 6 |
+| `1839-handplain-map` | Map outlines: paths with very short segments keep their shape | rendering-handdrawn | 5 |
+| `1840-hand-map` | Map outlines: paths with very short segments keep their shape | rendering-handdrawn | 5 |
+| `1841-handplain-pyramid` | A pyramid of stacked polygons | rendering-handdrawn | 7 |
+| `1842-hand-pyramid` | A pyramid of stacked polygons | rendering-handdrawn | 7 |
+| `1843-handplain-venn` | A Venn diagram: overlapping circles | rendering-handdrawn | 6 |
+| `1844-hand-venn` | A Venn diagram: overlapping circles | rendering-handdrawn | 6 |
+| `1845-handplain-night` | A table under the night theme: the colours the theme chose stay, the lines wobble | rendering-handdrawn | 2 |
+| `1846-hand-night` | A table under the night theme: the colours the theme chose stay, the lines wobble | rendering-handdrawn | 2 |
+| `1847-handplain-high-contrast` | A matrix under the high-contrast dark theme: the thick lines and the hatching stay, the lines wobble | rendering-handdrawn | 11 |
+| `1848-hand-high-contrast` | A matrix under the high-contrast dark theme: the thick lines and the hatching stay, the lines wobble | rendering-handdrawn | 11 |
+| `1849-handplain-seed-7` | The same table with style.seed 7: the wobble is different, nothing else is | rendering-handdrawn | 2 |
+| `1850-hand-seed-7` | The same table with style.seed 7: the wobble is different, nothing else is | rendering-handdrawn | 2 |
+| `1851-handplain-rough-2` | The same table with style.roughness 2: the wobble is twice as large | rendering-handdrawn | 2 |
+| `1852-hand-rough-2` | The same table with style.roughness 2: the wobble is twice as large | rendering-handdrawn | 2 |
+| `1853-handplain-rough-0` | The same table with style.roughness 0: the drawing is the plain drawing | rendering-handdrawn | 2 |
+| `1854-hand-rough-0` | The same table with style.roughness 0: the drawing is the plain drawing | rendering-handdrawn | 2 |
+| `1855-handplain-panels` | A panel that holds another view: the chart inside the panel is drawn by hand too | rendering-handdrawn | 9 |
+| `1856-hand-panels` | A panel that holds another view: the chart inside the panel is drawn by hand too | rendering-handdrawn | 9 |
 
 The files are in [`standard/conformance`](https://github.com/scratchbird-software-inc/Diagram-Design-Notation/tree/main/standard/conformance)  in the repository: the DDN files, the scenes, `widths.json` and the generator.
 

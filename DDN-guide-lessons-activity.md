@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Activity flow, newer rules: The same, checked against newer rules.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/uml-activity-2.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # UML activity — pins, decisions and interrupts
 

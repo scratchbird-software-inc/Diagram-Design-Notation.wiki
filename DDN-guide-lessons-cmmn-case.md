@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Standards families
+![Case work, full: The full set of case-work symbols.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/cmmn-complete-1.svg)
 
-Standards families
+[Field guide](DDN-guide)  / Standards families
 
 # CMMN case model
 

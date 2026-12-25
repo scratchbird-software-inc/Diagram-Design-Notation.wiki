@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Architecture, distribution and integration
+![Inside one application: Shows the main building blocks of one application.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/c4-component-1.svg)
 
-Architecture, distribution and integration
+[Field guide](DDN-guide)  / Architecture, distribution and integration
 
 # Component responsibility map — C4-style
 

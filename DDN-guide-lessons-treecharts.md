@@ -1,6 +1,6 @@
-[Field guide](DDN-guide)  / Charts, distributions and measurement
+![Sunburst: Shows groups inside groups as rings.](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/gallery/profiles/chart-sunburst-1.svg)
 
-Charts, distributions and measurement
+[Field guide](DDN-guide)  / Charts, distributions and measurement
 
 # Tree and radial chart pack
 
