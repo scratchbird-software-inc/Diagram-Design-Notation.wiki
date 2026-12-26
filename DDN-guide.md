@@ -25,6 +25,10 @@ Browse examples by profile, process or presentation variation.
 
 Display a diagram on its own, with no buttons or panels: in a link, a web page or a dashboard.
 
+### [Put a diagram on your page](DDN-guide-embed)
+
+The smallest working embed, checking a file from Node, and the converter command line.
+
 ### [Bring your diagrams with you](DDN-guide-bring-your-diagrams)
 
 Convert Mermaid, Graphviz, PlantUML, Structurizr, BPMN, GraphML and draw.io files to DDN, with a guide for each.

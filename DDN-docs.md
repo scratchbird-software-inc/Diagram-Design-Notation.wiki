@@ -8,6 +8,10 @@ The model, language and rule modules are independent of the browser. DOM adapter
 
 Create a complete runtime, open source files and mount the read-only browser adapter.
 
+### [Put a diagram on your page](DDN-guide-embed)
+
+The shortest way: about nine lines, then check a file in Node, then convert a file.
+
 ### [Load only the required tools](DDN-docs-modular)
 
 Offline packs, shared modules and automatic diagram-family loading.

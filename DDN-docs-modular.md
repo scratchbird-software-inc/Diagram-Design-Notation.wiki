@@ -12,7 +12,6 @@ Extract [the offline ZIP](https://scratchbird-software-inc.github.io/Diagram-Des
 <script src="./download/modular/ddn-loader.js"></script>
 <script>
 (async () => {
-  await DDN_LOADER.prepareEntry('worker');
   const DDN = await DDN_LOADER.loadEntry('api:viewer');
   const runtime = DDN.createRuntime(DDN.createBrowserRuntimeOptions());
   const viewer = DDN.createViewer(document.querySelector('#diagram'), { runtime });

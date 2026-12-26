@@ -28,7 +28,9 @@ runtime.destroy();
 
 Pass `controls: 'host'` to `createViewer` to show the diagram with no toolbar or navigator; your page provides any buttons it needs. The diagram keeps keyboard focus and its screen-reader text. See [Show only the finished diagram](DDN-guide-diagram-only) .
 
-' + code("const viewer = createViewer(document.querySelector('#diagram'), { runtime, controls: 'host' });") + '
+```
+const viewer = createViewer(document.querySelector('#diagram'), { runtime, controls: 'host' });
+```
 
 ## Add editing deliberately
 
@@ -44,6 +46,6 @@ The verifier module exports `createVerifier`, `createCompletePack` and `createCo
 
 Distribute the JavaScript facades with their shared `modules/` directory. Supply the document’s included source files, stylesheets and local assets explicitly. A missing file remains an unresolved dependency until the host supplies it.
 
-[Download the complete tools](DDN-download)
+[Download the complete tools](DDN-download)  · [The shortest embed](DDN-guide-embed)
 
 Source: [DDN website](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/docs/embedding.html). Current contract: `ddn-next-1`, utility API 1.0.

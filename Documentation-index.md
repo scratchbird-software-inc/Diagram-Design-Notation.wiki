@@ -14,6 +14,7 @@
 - [gallery](DDN-gallery)
 - [guide/bring-your-diagrams](DDN-guide-bring-your-diagrams)
 - [guide/diagram-only](DDN-guide-diagram-only)
+- [guide/embed](DDN-guide-embed)
 - [guide/free-fonts-and-icons](DDN-guide-free-fonts-and-icons)
 - [guide/from-bpmn](DDN-guide-from-bpmn)
 - [guide/from-dot](DDN-guide-from-dot)

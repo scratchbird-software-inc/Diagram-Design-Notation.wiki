@@ -34,7 +34,7 @@ Turn a file from another tool (Mermaid, Graphviz, PlantUML, Structurizr, BPMN, G
 
 ## Command-line converter
 
-The same converters run in Node with no dependencies: [ddn-convert.mjs](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-convert.mjs) . Try `node ddn-convert.mjs mermaid diagram.mmd > diagram.ddn` (the formats are `mermaid`, `dot`, `plantuml`, `structurizr`, `bpmn`, `graphml` and `drawio`); the report goes to standard error, and `--list` shows what each format reads. [A guide for each format](DDN-guide-bring-your-diagrams) .
+The same converters run in Node 18 or newer with no dependencies: [ddn-convert.mjs](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-convert.mjs) . Try `node ddn-convert.mjs mermaid diagram.mmd > diagram.ddn` (you can leave out the format when the file name ends in `.mmd`, `.gv`, `.puml`, `.dsl`, `.bpmn`, `.graphml` or `.drawio`; the formats are `mermaid`, `dot`, `plantuml`, `structurizr`, `bpmn`, `graphml` and `drawio`); the report goes to standard error, and `--list` shows what each format reads. `--help` shows all the options and `--version` the version. The exit code is 0 when it converted, 1 when nothing converted, 2 for wrong use and 3 when a file could not be read or written. [A guide for each format](DDN-guide-bring-your-diagrams)  · [Put a diagram on your page](DDN-guide-embed) .
 
 ## JavaScript modules
 

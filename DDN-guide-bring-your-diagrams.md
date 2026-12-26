@@ -50,7 +50,7 @@ Becomes a boxes-and-connections diagram, with your layout kept
 
 - **The converter page:** open [DDN converter](https://scratchbird-software-inc.github.io/Diagram-Design-Notation/download/ddn-converter.html) , choose the format, paste the text or open the file, and press Convert. You get DDN text and a short report of anything that was approximated or left out. Nothing is uploaded.
 
-- **The command line:** `node ddn-convert.mjs <format> <file> > out.ddn`, where the format is `mermaid`, `dot`, `plantuml`, `structurizr`, `bpmn`, `graphml` or `drawio`. The report goes to standard error, and `--list` shows what each format reads. Get the file on the [download page](DDN-download) .
+- **The command line:** `node ddn-convert.mjs <format> <file> > out.ddn` (Node 18 or newer), where the format is `mermaid`, `dot`, `plantuml`, `structurizr`, `bpmn`, `graphml` or `drawio`. The report goes to standard error, and `--list` shows what each format reads. Get the file on the [download page](DDN-download) .
 
 - **In the designer:** for Mermaid, **File › Import from Mermaid…**.
 
